@@ -777,7 +777,7 @@
     "_lpos": {
       "__type__": "cc.Vec3",
       "x": 0,
-      "y": 0,
+      "y": 4.3,
       "z": 0
     },
     "_lrot": {
@@ -840,9 +840,9 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 219,
-      "g": 99,
-      "b": 99,
+      "r": 0,
+      "g": 0,
+      "b": 0,
       "a": 255
     },
     "_string": "Login",
@@ -902,7 +902,7 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 200,
+      "width": 250,
       "height": 80
     },
     "_anchorPoint": {
@@ -933,7 +933,7 @@
       "a": 255
     },
     "_spriteFrame": {
-      "__uuid__": "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+      "__uuid__": "1a25e0bf-ea39-45c4-a50d-04731e1a32ef@f9941",
       "__expectedType__": "cc.SpriteFrame"
     },
     "_type": 1,
@@ -993,7 +993,7 @@
       "a": 255
     },
     "_normalSprite": {
-      "__uuid__": "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+      "__uuid__": "1a25e0bf-ea39-45c4-a50d-04731e1a32ef@f9941",
       "__expectedType__": "cc.SpriteFrame"
     },
     "_hoverSprite": {
@@ -1092,7 +1092,7 @@
     "_lpos": {
       "__type__": "cc.Vec3",
       "x": 0,
-      "y": 0,
+      "y": 4.3,
       "z": 0
     },
     "_lrot": {
@@ -1155,9 +1155,9 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 219,
-      "g": 99,
-      "b": 99,
+      "r": 0,
+      "g": 0,
+      "b": 0,
       "a": 255
     },
     "_string": "Sign Up",
@@ -1217,7 +1217,7 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 200,
+      "width": 250,
       "height": 80
     },
     "_anchorPoint": {
@@ -1248,7 +1248,7 @@
       "a": 255
     },
     "_spriteFrame": {
-      "__uuid__": "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+      "__uuid__": "621df185-09eb-4b65-8abc-658ec907434e@f9941",
       "__expectedType__": "cc.SpriteFrame"
     },
     "_type": 1,
@@ -1308,7 +1308,7 @@
       "a": 255
     },
     "_normalSprite": {
-      "__uuid__": "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+      "__uuid__": "621df185-09eb-4b65-8abc-658ec907434e@f9941",
       "__expectedType__": "cc.SpriteFrame"
     },
     "_hoverSprite": {
