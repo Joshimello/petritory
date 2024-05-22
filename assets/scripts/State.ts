@@ -222,7 +222,6 @@ export class State extends Component {
                     }
                 }
                 console.log("You can build a house at site " + houseString + ", please choose a site using a, b, c, or d.");
-                console.log(this.possibleHouse);
                 await this.chooseHouse();
                 this.printState();
                 return;
