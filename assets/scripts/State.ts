@@ -449,10 +449,20 @@ export class State extends Component {
         
     }
 
+    getState(): state{
+        return this.state;
+    }
+
     start() {
         console.log("Game Start!");
         this.play();
-        
+    }
+
+    update(dt: number): void {
+        const boardRef = firebase.database().ref("board");
+        boardRef.on("value", (snapshot: any) => {
+            this.state = snapshot.val();
+        });  
     }
 
 }
