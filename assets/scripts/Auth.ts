@@ -1,62 +1,56 @@
 import { _decorator, Component, find, Node } from "cc";
 import { State } from "./State";
-import { StateMachine } from "./StateMachine";
 const { ccclass, property } = _decorator;
-
-type BoxContent = {
-    p: number, //player
-    f: number, //footprint
-    h: number //house
-}
-
-//state is an array of 16 elements, each element is an BoxContent object
-type state = BoxContent[][];
 
 @ccclass("Auth")
 export class Auth extends Component {
-    @property(State)
-    state: State = null!;
-
-    private db: any = firebase.database();
-
+    private isGameReady: any;
+    private playerId: number;
     private activePlayers: number = 0;
-    public playerId: number;
-    private boardState: state = [];
 
-    protected onLoad(): any {
-        const activePlayersRef = this.db.ref("activePlayers/");
-        const playersRef = this.db.ref("players/");
+    // database
+    private db: any = firebase.database();
+    private activePlayersRef: any = this.db.ref("activePlayers/");
+    private playersRef: any = this.db.ref("players/");
+    private gameReadyRef: any = this.db.ref("game/isReady");
 
-        // update number of active players
-        playersRef.on("value", (snapshot: any) => {
+    onLoad(): void {
+        // database listeners
+        this.gameReadyRef.on("value", (snapshot: any) => {
+            this.isGameReady = snapshot.val();
+            console.log((this.isGameReady ? "Game ready." : "Waiting for another player to join."));
+        });
+
+        this.playersRef.on("value", (snapshot: any) => {
             const players = snapshot.val();
-            if (!players) this.activePlayers = 0;
-            else this.activePlayers = Object.keys(players).length;
-            activePlayersRef.set(this.activePlayers);
+            this.activePlayers = Object.keys(players).length - 1; // exclude dummy
+            this.activePlayersRef.set(this.activePlayers);
+
+            // players left
+            this.isGameReady = this.activePlayers == 2 ? true : false;
+            this.gameReadyRef.set(this.isGameReady);
         });
 
         // login
         firebase.auth().onAuthStateChanged(async (user: any) => {
             if (user) {
-                const playerRef = this.db.ref("players/" + user.uid);
-
                 // check if room is full (limit to 2 players)
-                await activePlayersRef.once("value", (snapshot: any) => {
+                await this.activePlayersRef.once("value", (snapshot: any) => {
                     this.activePlayers = snapshot.val();
                 });
+
+                const playerRef = this.db.ref("players/" + user.uid);
                 if (this.activePlayers < 2) {
+                    this.playerId = this.activePlayers;
+                    console.log(`Player${this.playerId} has signed in.`);
                     playerRef.set({
                         name: "Player" + this.activePlayers,
                         id: this.activePlayers,
                     });
-                    this.playerId = this.activePlayers - 1;
-                    console.log(`Player${this.playerId} is signed in.`);
                 } else console.log("Room is full.");
 
                 playerRef.onDisconnect().remove();
-            } else {
-                console.log("No user is signed in.");
-            }
+            } else console.log("No user is signed in.");
         });
 
         firebase
@@ -70,21 +64,7 @@ export class Auth extends Component {
             });
     }
 
-    update(dt: number) {
-        this.boardState = this.state.getState();
-
-        const boardRef = this.db.ref("board");
-        boardRef.set(this.boardState);
-    }
-
     getPlayerId(): number {
         return this.playerId;
-    }
-
-    getActivePlayers(): number {
-        return this.activePlayers;
-    }
-    getBoardState(): state {
-        return this.boardState;
     }
 }

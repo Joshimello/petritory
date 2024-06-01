@@ -19,8 +19,6 @@ const posTable = [-3.75, -1.25, 1.25, 3.75];
 export class ActorController extends Component {
     @property(Auth)
     auth: Auth = null!;
-    @property(State)
-    state: State = null!;
     // char nodes
     @property(Node)
     plane: Node = null!;
@@ -36,6 +34,16 @@ export class ActorController extends Component {
     private playerId: number = 0;
     private tileList: Node[] = [];
     private curState: state = [];
+
+    // database
+    private db: any = firebase.database();
+    private gameRef: any = this.db.ref("game");
+
+    onLoad(): void {
+        this.gameRef.on("value", (snapshot: any) => {
+            this.curState = snapshot.val().board;
+        });    
+    }
 
     start() {
         if (!this.auth) {
@@ -55,8 +63,6 @@ export class ActorController extends Component {
     }
 
     update(deltaTime: number) {
-        this.curState = this.auth.getBoardState();
-
         for (let j = 0; j < 4; j++) {
             // console.log(JSON.stringify(this.state[i])+" "+ i); // stringify是將物件轉成字串，可以印在同一行，+i 是為了不要讓一樣的兩行被省
             for (let i = 0; i < 4; i++) {
