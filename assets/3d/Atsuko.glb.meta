@@ -1,0 +1,2222 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6",
+  "files": [
+    "__original-animation-0.cconb",
+    "__original-animation-1.cconb",
+    "__original-animation-10.cconb",
+    "__original-animation-11.cconb",
+    "__original-animation-12.cconb",
+    "__original-animation-13.cconb",
+    "__original-animation-14.cconb",
+    "__original-animation-15.cconb",
+    "__original-animation-16.cconb",
+    "__original-animation-17.cconb",
+    "__original-animation-18.cconb",
+    "__original-animation-19.cconb",
+    "__original-animation-2.cconb",
+    "__original-animation-20.cconb",
+    "__original-animation-21.cconb",
+    "__original-animation-22.cconb",
+    "__original-animation-23.cconb",
+    "__original-animation-24.cconb",
+    "__original-animation-25.cconb",
+    "__original-animation-26.cconb",
+    "__original-animation-27.cconb",
+    "__original-animation-28.cconb",
+    "__original-animation-29.cconb",
+    "__original-animation-3.cconb",
+    "__original-animation-30.cconb",
+    "__original-animation-31.cconb",
+    "__original-animation-32.cconb",
+    "__original-animation-33.cconb",
+    "__original-animation-34.cconb",
+    "__original-animation-35.cconb",
+    "__original-animation-36.cconb",
+    "__original-animation-37.cconb",
+    "__original-animation-38.cconb",
+    "__original-animation-39.cconb",
+    "__original-animation-4.cconb",
+    "__original-animation-40.cconb",
+    "__original-animation-41.cconb",
+    "__original-animation-42.cconb",
+    "__original-animation-43.cconb",
+    "__original-animation-44.cconb",
+    "__original-animation-45.cconb",
+    "__original-animation-46.cconb",
+    "__original-animation-47.cconb",
+    "__original-animation-5.cconb",
+    "__original-animation-6.cconb",
+    "__original-animation-7.cconb",
+    "__original-animation-8.cconb",
+    "__original-animation-9.cconb"
+  ],
+  "subMetas": {
+    "10451": {
+      "importer": "gltf-material",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@10451",
+      "displayName": "",
+      "id": "10451",
+      "name": "Atsuko_Original_Body.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "12984": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@12984",
+      "displayName": "",
+      "id": "12984",
+      "name": "Bip001 Xtra_eyeblowR2|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 31,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "13771": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@13771",
+      "displayName": "",
+      "id": "13771",
+      "name": "Bip001 eye_L_2|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 38,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "53198": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@53198",
+      "displayName": "",
+      "id": "53198",
+      "name": "Bip001 eye_R_2|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 42,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "55428": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@55428",
+      "displayName": "",
+      "id": "55428",
+      "name": "Normal_Attack_Start.animation",
+      "userData": {
+        "gltfIndex": 18,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5600000023841858
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "62464": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@62464",
+      "displayName": "",
+      "id": "62464",
+      "name": "Bip001 Xtra_eyeblowL1|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 28,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "67371": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@67371",
+      "displayName": "",
+      "id": "67371",
+      "name": "Normal_Idle.animation",
+      "userData": {
+        "gltfIndex": 20,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "70324": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@70324",
+      "displayName": "",
+      "id": "70324",
+      "name": "Vital_Dying_Ing.animation",
+      "userData": {
+        "gltfIndex": 23,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.440000057220459
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "98799": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@98799",
+      "displayName": "",
+      "id": "98799",
+      "name": "Vital_Panic.animation",
+      "userData": {
+        "gltfIndex": 24,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.3600000143051147
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "b5acf": {
+      "importer": "gltf-mesh",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@b5acf",
+      "displayName": "",
+      "id": "b5acf",
+      "name": "Atsuko_Original_Body.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 8024
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71f6b": {
+      "importer": "gltf-mesh",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@71f6b",
+      "displayName": "",
+      "id": "71f6b",
+      "name": "Atsuko_Original_Weapon.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 2761
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6b7c7": {
+      "importer": "gltf-mesh",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@6b7c7",
+      "displayName": "",
+      "id": "6b7c7",
+      "name": "Atsuko_Original_Halo.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "97afe": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@97afe",
+      "displayName": "",
+      "id": "97afe",
+      "name": "Cafe_Idle.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.3600000143051147
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "3ce82": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@3ce82",
+      "displayName": "",
+      "id": "3ce82",
+      "name": "Cafe_Reaction.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.319999933242798
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "fd8dc": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@fd8dc",
+      "displayName": "",
+      "id": "fd8dc",
+      "name": "Cafe_Walk.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.3600000143051147
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "eb200": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@eb200",
+      "displayName": "",
+      "id": "eb200",
+      "name": "Formation_Idle.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "4c57f": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@4c57f",
+      "displayName": "",
+      "id": "4c57f",
+      "name": "Formation_Pickup.animation",
+      "userData": {
+        "gltfIndex": 4,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 9.359999656677246
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "476de": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@476de",
+      "displayName": "",
+      "id": "476de",
+      "name": "Kneel_Attack_Delay.animation",
+      "userData": {
+        "gltfIndex": 5,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "4b52a": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@4b52a",
+      "displayName": "",
+      "id": "4b52a",
+      "name": "Kneel_Attack_End.animation",
+      "userData": {
+        "gltfIndex": 6,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5600000023841858
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "c318c": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@c318c",
+      "displayName": "",
+      "id": "c318c",
+      "name": "Kneel_Attack_Ing.animation",
+      "userData": {
+        "gltfIndex": 7,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.6399999856948853
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "3cb94": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@3cb94",
+      "displayName": "",
+      "id": "3cb94",
+      "name": "Kneel_Attack_Start.animation",
+      "userData": {
+        "gltfIndex": 8,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5600000023841858
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "6d3b5": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@6d3b5",
+      "displayName": "",
+      "id": "6d3b5",
+      "name": "Kneel_Idle.animation",
+      "userData": {
+        "gltfIndex": 9,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.3600000143051147
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "5c23e": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@5c23e",
+      "displayName": "",
+      "id": "5c23e",
+      "name": "Kneel_Reload.animation",
+      "userData": {
+        "gltfIndex": 10,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.9600000381469727
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "c0f07": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@c0f07",
+      "displayName": "",
+      "id": "c0f07",
+      "name": "Move_End_Kneel.animation",
+      "userData": {
+        "gltfIndex": 11,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.5199999809265137
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "f6344": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@f6344",
+      "displayName": "",
+      "id": "f6344",
+      "name": "Move_End_Normal.animation",
+      "userData": {
+        "gltfIndex": 12,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.5199999809265137
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "1fac2": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@1fac2",
+      "displayName": "",
+      "id": "1fac2",
+      "name": "Move_Ing.animation",
+      "userData": {
+        "gltfIndex": 13,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.6399999856948853
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "52de1": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@52de1",
+      "displayName": "",
+      "id": "52de1",
+      "name": "Move_Jump.animation",
+      "userData": {
+        "gltfIndex": 14,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "0baca": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@0baca",
+      "displayName": "",
+      "id": "0baca",
+      "name": "Normal_Attack_Delay.animation",
+      "userData": {
+        "gltfIndex": 15,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "58dea": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@58dea",
+      "displayName": "",
+      "id": "58dea",
+      "name": "Normal_Attack_End.animation",
+      "userData": {
+        "gltfIndex": 16,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5600000023841858
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "ecb60": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@ecb60",
+      "displayName": "",
+      "id": "ecb60",
+      "name": "Normal_Attack_Ing.animation",
+      "userData": {
+        "gltfIndex": 17,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.6399999856948853
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "8e1e0": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@8e1e0",
+      "displayName": "",
+      "id": "8e1e0",
+      "name": "Normal_Callsign.animation",
+      "userData": {
+        "gltfIndex": 19,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.5199999809265137
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "c03ef": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@c03ef",
+      "displayName": "",
+      "id": "c03ef",
+      "name": "Normal_Reload.animation",
+      "userData": {
+        "gltfIndex": 21,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.9600000381469727
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "1887d": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@1887d",
+      "displayName": "",
+      "id": "1887d",
+      "name": "Vital_Death.animation",
+      "userData": {
+        "gltfIndex": 22,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.5199999809265137
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "3ab00": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@3ab00",
+      "displayName": "",
+      "id": "3ab00",
+      "name": "Vital_Retreat.animation",
+      "userData": {
+        "gltfIndex": 25,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.6799999475479126
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "f480d": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@f480d",
+      "displayName": "",
+      "id": "f480d",
+      "name": "Bip001 Xtra_eyeL|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 26,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "0ed21": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@0ed21",
+      "displayName": "",
+      "id": "0ed21",
+      "name": "Bip001 Xtra_eyeR|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 27,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "14d73": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@14d73",
+      "displayName": "",
+      "id": "14d73",
+      "name": "Bip001 Xtra_eyeblowL2|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 29,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "5c0ae": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@5c0ae",
+      "displayName": "",
+      "id": "5c0ae",
+      "name": "Bip001 Xtra_eyeblowR1|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 30,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "fe993": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@fe993",
+      "displayName": "",
+      "id": "fe993",
+      "name": "Bip001 bone_eye_D_L_01|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 32,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "ae613": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@ae613",
+      "displayName": "",
+      "id": "ae613",
+      "name": "Bip001 bone_eye_D_L_02|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 33,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "5538c": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@5538c",
+      "displayName": "",
+      "id": "5538c",
+      "name": "Bip001 bone_eye_D_L|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 34,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "c9135": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@c9135",
+      "displayName": "",
+      "id": "c9135",
+      "name": "Bip001 bone_eye_D_R_01|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 35,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "2293b": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@2293b",
+      "displayName": "",
+      "id": "2293b",
+      "name": "Bip001 bone_eye_D_R_02|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 36,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "9b64f": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@9b64f",
+      "displayName": "",
+      "id": "9b64f",
+      "name": "Bip001 bone_eye_D_R|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 37,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "a79a2": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@a79a2",
+      "displayName": "",
+      "id": "a79a2",
+      "name": "Bip001 eye_L_1|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 39,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "5409b": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@5409b",
+      "displayName": "",
+      "id": "5409b",
+      "name": "Bip001 eye_L|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 40,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "8af77": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@8af77",
+      "displayName": "",
+      "id": "8af77",
+      "name": "Bip001 eye_R_1|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 41,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "9dca9": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@9dca9",
+      "displayName": "",
+      "id": "9dca9",
+      "name": "Bip001 eye_R|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 43,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "ba6ff": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@ba6ff",
+      "displayName": "",
+      "id": "ba6ff",
+      "name": "fire_01|Atsuko_Original_Formation_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 44,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "d7716": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@d7716",
+      "displayName": "",
+      "id": "d7716",
+      "name": "fire_02|Atsuko_Original_Normal_Callsign|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 45,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.5199999809265137
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "a2f90": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@a2f90",
+      "displayName": "",
+      "id": "a2f90",
+      "name": "second_fire_01|Atsuko_Original_Normal_Callsign|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 46,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.5199999809265137
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "9cca2": {
+      "importer": "gltf-animation",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@9cca2",
+      "displayName": "",
+      "id": "9cca2",
+      "name": "Bip001_Weapon_02|Atsuko_Original_Normal_Idle|Base Layer.animation",
+      "userData": {
+        "gltfIndex": 47,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.0399999618530273
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "b78b1": {
+      "importer": "gltf-skeleton",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@b78b1",
+      "displayName": "",
+      "id": "b78b1",
+      "name": "bone_root.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 92
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8a8ee": {
+      "importer": "gltf-embeded-image",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@8a8ee",
+      "displayName": "",
+      "id": "8a8ee",
+      "name": "Atsuko_Original_Body.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "9321d": {
+      "importer": "gltf-embeded-image",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@9321d",
+      "displayName": "",
+      "id": "9321d",
+      "name": "Atsuko_Original_Hair.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "e3ff6": {
+      "importer": "gltf-embeded-image",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@e3ff6",
+      "displayName": "",
+      "id": "e3ff6",
+      "name": "Atsuko_Original_Weapon.image",
+      "userData": {
+        "gltfIndex": 2,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "7808f": {
+      "importer": "gltf-embeded-image",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@7808f",
+      "displayName": "",
+      "id": "7808f",
+      "name": "Atsuko_Original_Halo.image",
+      "userData": {
+        "gltfIndex": 3,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "3effa": {
+      "importer": "texture",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@3effa",
+      "displayName": "",
+      "id": "3effa",
+      "name": "UnnamedTexture-0.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@8a8ee"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "221a5": {
+      "importer": "texture",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@221a5",
+      "displayName": "",
+      "id": "221a5",
+      "name": "UnnamedTexture-1.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@9321d"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0089c": {
+      "importer": "texture",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@0089c",
+      "displayName": "",
+      "id": "0089c",
+      "name": "UnnamedTexture-2.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@e3ff6"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b633": {
+      "importer": "texture",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@9b633",
+      "displayName": "",
+      "id": "9b633",
+      "name": "UnnamedTexture-3.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@7808f"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "769b6": {
+      "importer": "gltf-material",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@769b6",
+      "displayName": "",
+      "id": "769b6",
+      "name": "Atsuko_Original_Hair.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a83b3": {
+      "importer": "gltf-material",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@a83b3",
+      "displayName": "",
+      "id": "a83b3",
+      "name": "Atsuko_Original_Weapon.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f02da": {
+      "importer": "gltf-material",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@f02da",
+      "displayName": "",
+      "id": "f02da",
+      "name": "Atsuko_Original_Halo.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4baaf": {
+      "importer": "gltf-scene",
+      "uuid": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@4baaf",
+      "displayName": "",
+      "id": "4baaf",
+      "name": "Atsuko.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Atsuko_Original_Body",
+        "uri": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@8a8ee"
+      },
+      {
+        "name": "Atsuko_Original_Hair",
+        "uri": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@9321d"
+      },
+      {
+        "name": "Atsuko_Original_Weapon",
+        "uri": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@e3ff6"
+      },
+      {
+        "name": "Atsuko_Original_Halo",
+        "uri": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@7808f"
+      }
+    ],
+    "animationImportSettings": [
+      {
+        "name": "Cafe_Idle",
+        "duration": 1.3600000143051147,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Cafe_Idle",
+            "from": 0,
+            "to": 1.3600000143051147,
+            "wrapMode": 2,
+            "previousId": "97afe"
+          }
+        ]
+      },
+      {
+        "name": "Cafe_Reaction",
+        "duration": 2.319999933242798,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Cafe_Reaction",
+            "from": 0,
+            "to": 2.319999933242798,
+            "wrapMode": 2,
+            "previousId": "3ce82"
+          }
+        ]
+      },
+      {
+        "name": "Cafe_Walk",
+        "duration": 1.3600000143051147,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Cafe_Walk",
+            "from": 0,
+            "to": 1.3600000143051147,
+            "wrapMode": 2,
+            "previousId": "fd8dc"
+          }
+        ]
+      },
+      {
+        "name": "Formation_Idle",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Formation_Idle",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "eb200"
+          }
+        ]
+      },
+      {
+        "name": "Formation_Pickup",
+        "duration": 9.359999656677246,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Formation_Pickup",
+            "from": 0,
+            "to": 9.359999656677246,
+            "wrapMode": 2,
+            "previousId": "4c57f"
+          }
+        ]
+      },
+      {
+        "name": "Kneel_Attack_Delay",
+        "duration": 1.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Kneel_Attack_Delay",
+            "from": 0,
+            "to": 1.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "476de"
+          }
+        ]
+      },
+      {
+        "name": "Kneel_Attack_End",
+        "duration": 0.5600000023841858,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Kneel_Attack_End",
+            "from": 0,
+            "to": 0.5600000023841858,
+            "wrapMode": 2,
+            "previousId": "4b52a"
+          }
+        ]
+      },
+      {
+        "name": "Kneel_Attack_Ing",
+        "duration": 0.6399999856948853,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Kneel_Attack_Ing",
+            "from": 0,
+            "to": 0.6399999856948853,
+            "wrapMode": 2,
+            "previousId": "c318c"
+          }
+        ]
+      },
+      {
+        "name": "Kneel_Attack_Start",
+        "duration": 0.5600000023841858,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Kneel_Attack_Start",
+            "from": 0,
+            "to": 0.5600000023841858,
+            "wrapMode": 2,
+            "previousId": "3cb94"
+          }
+        ]
+      },
+      {
+        "name": "Kneel_Idle",
+        "duration": 1.3600000143051147,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Kneel_Idle",
+            "from": 0,
+            "to": 1.3600000143051147,
+            "wrapMode": 2,
+            "previousId": "6d3b5"
+          }
+        ]
+      },
+      {
+        "name": "Kneel_Reload",
+        "duration": 1.9600000381469727,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Kneel_Reload",
+            "from": 0,
+            "to": 1.9600000381469727,
+            "wrapMode": 2,
+            "previousId": "5c23e"
+          }
+        ]
+      },
+      {
+        "name": "Move_End_Kneel",
+        "duration": 1.5199999809265137,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Move_End_Kneel",
+            "from": 0,
+            "to": 1.5199999809265137,
+            "wrapMode": 2,
+            "previousId": "c0f07"
+          }
+        ]
+      },
+      {
+        "name": "Move_End_Normal",
+        "duration": 1.5199999809265137,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Move_End_Normal",
+            "from": 0,
+            "to": 1.5199999809265137,
+            "wrapMode": 2,
+            "previousId": "f6344"
+          }
+        ]
+      },
+      {
+        "name": "Move_Ing",
+        "duration": 0.6399999856948853,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Move_Ing",
+            "from": 0,
+            "to": 0.6399999856948853,
+            "wrapMode": 2,
+            "previousId": "1fac2"
+          }
+        ]
+      },
+      {
+        "name": "Move_Jump",
+        "duration": 1.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Move_Jump",
+            "from": 0,
+            "to": 1.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "52de1"
+          }
+        ]
+      },
+      {
+        "name": "Normal_Attack_Delay",
+        "duration": 1.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Normal_Attack_Delay",
+            "from": 0,
+            "to": 1.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "0baca"
+          }
+        ]
+      },
+      {
+        "name": "Normal_Attack_End",
+        "duration": 0.5600000023841858,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Normal_Attack_End",
+            "from": 0,
+            "to": 0.5600000023841858,
+            "wrapMode": 2,
+            "previousId": "58dea"
+          }
+        ]
+      },
+      {
+        "name": "Normal_Attack_Ing",
+        "duration": 0.6399999856948853,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Normal_Attack_Ing",
+            "from": 0,
+            "to": 0.6399999856948853,
+            "wrapMode": 2,
+            "previousId": "ecb60"
+          }
+        ]
+      },
+      {
+        "name": "Normal_Attack_Start",
+        "duration": 0.5600000023841858,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Normal_Attack_Start",
+            "from": 0,
+            "to": 0.5600000023841858,
+            "wrapMode": 2,
+            "previousId": "55428"
+          }
+        ]
+      },
+      {
+        "name": "Normal_Callsign",
+        "duration": 1.5199999809265137,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Normal_Callsign",
+            "from": 0,
+            "to": 1.5199999809265137,
+            "wrapMode": 2,
+            "previousId": "8e1e0"
+          }
+        ]
+      },
+      {
+        "name": "Normal_Idle",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Normal_Idle",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "67371"
+          }
+        ]
+      },
+      {
+        "name": "Normal_Reload",
+        "duration": 1.9600000381469727,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Normal_Reload",
+            "from": 0,
+            "to": 1.9600000381469727,
+            "wrapMode": 2,
+            "previousId": "c03ef"
+          }
+        ]
+      },
+      {
+        "name": "Vital_Death",
+        "duration": 1.5199999809265137,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vital_Death",
+            "from": 0,
+            "to": 1.5199999809265137,
+            "wrapMode": 2,
+            "previousId": "1887d"
+          }
+        ]
+      },
+      {
+        "name": "Vital_Dying_Ing",
+        "duration": 1.440000057220459,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vital_Dying_Ing",
+            "from": 0,
+            "to": 1.440000057220459,
+            "wrapMode": 2,
+            "previousId": "70324"
+          }
+        ]
+      },
+      {
+        "name": "Vital_Panic",
+        "duration": 1.3600000143051147,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vital_Panic",
+            "from": 0,
+            "to": 1.3600000143051147,
+            "wrapMode": 2,
+            "previousId": "98799"
+          }
+        ]
+      },
+      {
+        "name": "Vital_Retreat",
+        "duration": 1.6799999475479126,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vital_Retreat",
+            "from": 0,
+            "to": 1.6799999475479126,
+            "wrapMode": 2,
+            "previousId": "3ab00"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 Xtra_eyeL|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 Xtra_eyeL|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "f480d"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 Xtra_eyeR|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 Xtra_eyeR|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "0ed21"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 Xtra_eyeblowL1|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 Xtra_eyeblowL1|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "62464"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 Xtra_eyeblowL2|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 Xtra_eyeblowL2|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "14d73"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 Xtra_eyeblowR1|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 Xtra_eyeblowR1|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "5c0ae"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 Xtra_eyeblowR2|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 Xtra_eyeblowR2|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "12984"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 bone_eye_D_L_01|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 bone_eye_D_L_01|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "fe993"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 bone_eye_D_L_02|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 bone_eye_D_L_02|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "ae613"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 bone_eye_D_L|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 bone_eye_D_L|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "5538c"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 bone_eye_D_R_01|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 bone_eye_D_R_01|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "c9135"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 bone_eye_D_R_02|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 bone_eye_D_R_02|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "2293b"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 bone_eye_D_R|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 bone_eye_D_R|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "9b64f"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 eye_L_2|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 eye_L_2|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "13771"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 eye_L_1|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 eye_L_1|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "a79a2"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 eye_L|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 eye_L|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "5409b"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 eye_R_1|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 eye_R_1|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "8af77"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 eye_R_2|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 eye_R_2|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "53198"
+          }
+        ]
+      },
+      {
+        "name": "Bip001 eye_R|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001 eye_R|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "9dca9"
+          }
+        ]
+      },
+      {
+        "name": "fire_01|Atsuko_Original_Formation_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "fire_01|Atsuko_Original_Formation_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "ba6ff"
+          }
+        ]
+      },
+      {
+        "name": "fire_02|Atsuko_Original_Normal_Callsign|Base Layer",
+        "duration": 1.5199999809265137,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "fire_02|Atsuko_Original_Normal_Callsign|Base Layer",
+            "from": 0,
+            "to": 1.5199999809265137,
+            "wrapMode": 2,
+            "previousId": "d7716"
+          }
+        ]
+      },
+      {
+        "name": "second_fire_01|Atsuko_Original_Normal_Callsign|Base Layer",
+        "duration": 1.5199999809265137,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "second_fire_01|Atsuko_Original_Normal_Callsign|Base Layer",
+            "from": 0,
+            "to": 1.5199999809265137,
+            "wrapMode": 2,
+            "previousId": "a2f90"
+          }
+        ]
+      },
+      {
+        "name": "Bip001_Weapon_02|Atsuko_Original_Normal_Idle|Base Layer",
+        "duration": 2.0399999618530273,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Bip001_Weapon_02|Atsuko_Original_Normal_Idle|Base Layer",
+            "from": 0,
+            "to": 2.0399999618530273,
+            "wrapMode": 2,
+            "previousId": "9cca2"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@b5acf",
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@71f6b",
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@6b7c7"
+      ],
+      "skeletons": [
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@b78b1"
+      ],
+      "textures": [
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@3effa",
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@221a5",
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@0089c",
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@9b633"
+      ],
+      "materials": [
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@10451",
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@769b6",
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@a83b3",
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@f02da"
+      ],
+      "scenes": [
+        "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@4baaf"
+      ]
+    }
+  }
+}
