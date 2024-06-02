@@ -288,16 +288,17 @@ export class StateMachine extends Component {
 
     checkGameEnd() {
         //when a player has no more footprints or houses, the game ends
-        if (this.footprint[this.player] == 0) {
-            console.log((this.player == this.cat ? "Cat wins " : "Dog wins ") + "by placing all footprints!");
+        if (this.footprint[this.player] == 0 || this.house[this.player] == 0) {
             this.gameState.isEnd = true;
+            this.gameState.winner = this.player;
             this.gameRef.set(this.gameState);
-        } else if (this.house[this.player] == 0) {
-            console.log((this.player == this.cat ? "Cat wins " : "Dog wins ") + "by placing all houses!");
-            this.gameState.isEnd = true;
-            this.gameRef.set(this.gameState);
-        }
+            this.gameEnding();
+        } 
     }
+    gameEnding() {
+        console.log((this.gameState.winner == this.cat ? "Cat wins " : "Dog wins "));
+    }
+
     async chooseAction() {
         //wait until the player chooses an action
         return new Promise<void>(async (resolve) => {
@@ -438,15 +439,14 @@ export class StateMachine extends Component {
     async turn() {
         //turn for one player, switch player after the turn
         if (this.player == this.gameState.playerTurn) {
-            this.printState();
             await this.chooseAction();
             while (this.stepLeft > 0) {
+                this.printState();
                 console.log("You have " + this.stepLeft + " steps left, please choose a direction using arrow keys.");
                 this.findPossibleDir();
                 await this.chooseDir(); //這會記錄玩家選擇的方向, 下一步 findPossibleDir 時不能走回頭路
                 this.movePawn(this.dirChosen);
                 this.stepLeft -= 1;
-                this.printState();
             }
             if (this.gameState.isEnd == true) {
                 //如果在移動的過程中遊戲結束，就不用再檢查是否可以建房子
@@ -468,7 +468,11 @@ export class StateMachine extends Component {
             await new Promise<void>((resolve) => {
                 this.gameRef.on("value", (snapshot: any) => {
                     const tmp = snapshot.val();
-                    if (snapshot.val().playerTurn == this.player) {
+                    if (tmp.playerTurn == this.player){
+                        resolve();
+                    }
+                    else if (tmp.isEnd == true) {
+                        this.gameEnding();
                         resolve();
                     }
                 });
@@ -514,6 +518,7 @@ export class StateMachine extends Component {
             isEnd: false,
             isReady: false,
             isStarted: false,
+            winner: -1,
             playerTurn: 0,
         };
         this.gameRef.set(this.gameState);
