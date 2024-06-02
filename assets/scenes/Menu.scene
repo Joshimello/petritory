@@ -1,7 +1,7 @@
 [
   {
     "__type__": "cc.SceneAsset",
-    "_name": "MainMenu",
+    "_name": "Menu",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_native": "",
@@ -11,7 +11,7 @@
   },
   {
     "__type__": "cc.Scene",
-    "_name": "MainMenu",
+    "_name": "Menu",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": null,
@@ -58,7 +58,7 @@
     },
     "autoReleaseAssets": false,
     "_globals": {
-      "__id__": 35
+      "__id__": 37
     },
     "_id": "3a9ec9e2-4960-4b0f-9075-780e7bdc1c88"
   },
@@ -268,13 +268,13 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 32
-      },
-      {
-        "__id__": 33
-      },
-      {
         "__id__": 34
+      },
+      {
+        "__id__": 35
+      },
+      {
+        "__id__": 36
       }
     ],
     "_prefab": null,
@@ -366,7 +366,7 @@
     "_priority": 1073741824,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 422.15962441314554,
+    "_orthoHeight": 831.356783919598,
     "_near": 1,
     "_far": 2000,
     "_color": {
@@ -400,7 +400,7 @@
   },
   {
     "__type__": "cc.Node",
-    "_name": "StartMenu",
+    "_name": "Start Menu",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -417,13 +417,13 @@
         "__id__": 17
       },
       {
-        "__id__": 24
+        "__id__": 25
       }
     ],
     "_active": true,
     "_components": [
       {
-        "__id__": 31
+        "__id__": 33
       }
     ],
     "_prefab": null,
@@ -547,7 +547,7 @@
       "a": 255
     },
     "_spriteFrame": {
-      "__uuid__": "f61b06c1-4528-498d-916f-4f5a68860577@f9941",
+      "__uuid__": "94a32f90-2733-4654-8eb7-769f4a66072b@f9941",
       "__expectedType__": "cc.SpriteFrame"
     },
     "_type": 0,
@@ -702,7 +702,7 @@
   },
   {
     "__type__": "cc.Node",
-    "_name": "LoginButton",
+    "_name": "Sign In Button",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -723,6 +723,9 @@
       },
       {
         "__id__": 23
+      },
+      {
+        "__id__": 24
       }
     ],
     "_prefab": null,
@@ -815,7 +818,7 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 139.990234375,
+      "width": 176.7822265625,
       "height": 126
     },
     "_anchorPoint": {
@@ -845,7 +848,7 @@
       "b": 0,
       "a": 255
     },
-    "_string": "Login",
+    "_string": "Sign In",
     "_horizontalAlign": 1,
     "_verticalAlign": 1,
     "_actualFontSize": 50,
@@ -927,9 +930,9 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
+      "r": 250,
+      "g": 250,
+      "b": 250,
       "a": 255
     },
     "_spriteFrame": {
@@ -963,12 +966,12 @@
     "__prefab": null,
     "clickEvents": [],
     "_interactable": true,
-    "_transition": 2,
+    "_transition": 1,
     "_normalColor": {
       "__type__": "cc.Color",
-      "r": 214,
-      "g": 214,
-      "b": 214,
+      "r": 250,
+      "g": 250,
+      "b": 250,
       "a": 255
     },
     "_hoverColor": {
@@ -1016,8 +1019,24 @@
     "_id": "3fm3+y0zpBwaOlyUqoxWv2"
   },
   {
+    "__type__": "14883mdrwFI6bDxD9Fo82Q4",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 17
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "EmailInput": null,
+    "PasswordInput": null,
+    "UserInput": null,
+    "BGM": null,
+    "_id": "daQGQKS9tFzrQURrq0pvhf"
+  },
+  {
     "__type__": "cc.Node",
-    "_name": "SignupButton",
+    "_name": "Sign Up Button",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -1025,19 +1044,22 @@
     },
     "_children": [
       {
-        "__id__": 25
+        "__id__": 26
       }
     ],
     "_active": true,
     "_components": [
       {
-        "__id__": 28
-      },
-      {
         "__id__": 29
       },
       {
         "__id__": 30
+      },
+      {
+        "__id__": 31
+      },
+      {
+        "__id__": 32
       }
     ],
     "_prefab": null,
@@ -1076,16 +1098,16 @@
     "_objFlags": 512,
     "__editorExtras__": {},
     "_parent": {
-      "__id__": 24
+      "__id__": 25
     },
     "_children": [],
     "_active": true,
     "_components": [
       {
-        "__id__": 26
+        "__id__": 27
       },
       {
-        "__id__": 27
+        "__id__": 28
       }
     ],
     "_prefab": null,
@@ -1124,7 +1146,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 25
+      "__id__": 26
     },
     "_enabled": true,
     "__prefab": null,
@@ -1146,7 +1168,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 25
+      "__id__": 26
     },
     "_enabled": true,
     "__prefab": null,
@@ -1211,7 +1233,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 24
+      "__id__": 25
     },
     "_enabled": true,
     "__prefab": null,
@@ -1233,7 +1255,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 24
+      "__id__": 25
     },
     "_enabled": true,
     "__prefab": null,
@@ -1242,9 +1264,9 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
+      "r": 250,
+      "g": 250,
+      "b": 250,
       "a": 255
     },
     "_spriteFrame": {
@@ -1272,18 +1294,18 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 24
+      "__id__": 25
     },
     "_enabled": true,
     "__prefab": null,
     "clickEvents": [],
     "_interactable": true,
-    "_transition": 2,
+    "_transition": 1,
     "_normalColor": {
       "__type__": "cc.Color",
-      "r": 214,
-      "g": 214,
-      "b": 214,
+      "r": 250,
+      "g": 250,
+      "b": 250,
       "a": 255
     },
     "_hoverColor": {
@@ -1326,9 +1348,25 @@
     "_duration": 0.1,
     "_zoomScale": 1.2,
     "_target": {
-      "__id__": 24
+      "__id__": 25
     },
     "_id": "09tFQjqk9Lc5k58131QDV0"
+  },
+  {
+    "__type__": "14883mdrwFI6bDxD9Fo82Q4",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 25
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "EmailInput": null,
+    "PasswordInput": null,
+    "UserInput": null,
+    "BGM": null,
+    "_id": "36WUpO/jdM3aq9kF1Ewy9a"
   },
   {
     "__type__": "cc.UITransform",
@@ -1423,28 +1461,28 @@
   {
     "__type__": "cc.SceneGlobals",
     "ambient": {
-      "__id__": 36
-    },
-    "shadows": {
-      "__id__": 37
-    },
-    "_skybox": {
       "__id__": 38
     },
-    "fog": {
+    "shadows": {
       "__id__": 39
     },
-    "octree": {
+    "_skybox": {
       "__id__": 40
     },
-    "skin": {
+    "fog": {
       "__id__": 41
     },
-    "lightProbeInfo": {
+    "octree": {
       "__id__": 42
     },
-    "postSettings": {
+    "skin": {
       "__id__": 43
+    },
+    "lightProbeInfo": {
+      "__id__": 44
+    },
+    "postSettings": {
+      "__id__": 45
     },
     "bakedWithStationaryMainLight": false,
     "bakedWithHighpLightmap": false

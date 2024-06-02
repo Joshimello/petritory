@@ -58,7 +58,7 @@
     },
     "autoReleaseAssets": false,
     "_globals": {
-      "__id__": 66
+      "__id__": 68
     },
     "_id": "31d988fc-8c1d-4f24-a812-b1f11a247475"
   },
@@ -271,13 +271,13 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 63
-      },
-      {
-        "__id__": 64
-      },
-      {
         "__id__": 65
+      },
+      {
+        "__id__": 66
+      },
+      {
+        "__id__": 67
       }
     ],
     "_prefab": null,
@@ -369,7 +369,7 @@
     "_priority": 1073741824,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 808.9975550122249,
+    "_orthoHeight": 831.356783919598,
     "_near": 1,
     "_far": 2000,
     "_color": {
@@ -403,7 +403,7 @@
   },
   {
     "__type__": "cc.Node",
-    "_name": "Background",
+    "_name": "Sprite",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -447,7 +447,7 @@
       "y": 0,
       "z": 0
     },
-    "_id": "c5mWZ4tplJe6CpMuHlYEpN"
+    "_id": "2d2iZWe9xMEZienUe4bIq7"
   },
   {
     "__type__": "cc.UITransform",
@@ -469,7 +469,7 @@
       "x": 0.5,
       "y": 0.5
     },
-    "_id": "d9iQW5JElKH6HYyJYirOWp"
+    "_id": "d3HP4zepRMVKsLN912aH3Z"
   },
   {
     "__type__": "cc.Sprite",
@@ -492,7 +492,7 @@
       "a": 255
     },
     "_spriteFrame": {
-      "__uuid__": "f61b06c1-4528-498d-916f-4f5a68860577@f9941",
+      "__uuid__": "94a32f90-2733-4654-8eb7-769f4a66072b@f9941",
       "__expectedType__": "cc.SpriteFrame"
     },
     "_type": 0,
@@ -508,7 +508,7 @@
     "_isTrimmedMode": true,
     "_useGrayscale": false,
     "_atlas": null,
-    "_id": "83WGmBXshATKwZSXy7NsS1"
+    "_id": "a2OnG04V5FeYyrrMKqpuHC"
   },
   {
     "__type__": "cc.Node",
@@ -535,16 +535,16 @@
         "__id__": 47
       },
       {
-        "__id__": 54
+        "__id__": 55
       }
     ],
     "_active": true,
     "_components": [
       {
-        "__id__": 61
+        "__id__": 63
       },
       {
-        "__id__": 62
+        "__id__": 64
       }
     ],
     "_prefab": null,
@@ -1980,6 +1980,9 @@
       },
       {
         "__id__": 53
+      },
+      {
+        "__id__": 54
       }
     ],
     "_prefab": null,
@@ -2181,9 +2184,9 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 214,
-      "g": 214,
-      "b": 214,
+      "r": 250,
+      "g": 250,
+      "b": 250,
       "a": 255
     },
     "_spriteFrame": {
@@ -2220,9 +2223,9 @@
     "_transition": 1,
     "_normalColor": {
       "__type__": "cc.Color",
-      "r": 214,
-      "g": 214,
-      "b": 214,
+      "r": 250,
+      "g": 250,
+      "b": 250,
       "a": 255
     },
     "_hoverColor": {
@@ -2267,8 +2270,30 @@
     "_id": "b7+kw3bSZB3p/3TRDF9bN5"
   },
   {
+    "__type__": "14883mdrwFI6bDxD9Fo82Q4",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 47
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "EmailInput": {
+      "__id__": 30
+    },
+    "PasswordInput": {
+      "__id__": 40
+    },
+    "UserInput": {
+      "__id__": 20
+    },
+    "BGM": null,
+    "_id": "67s09A885OKp025KkZQPPv"
+  },
+  {
     "__type__": "cc.Node",
-    "_name": "cross button",
+    "_name": "close button 3",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -2276,19 +2301,22 @@
     },
     "_children": [
       {
-        "__id__": 55
+        "__id__": 56
       }
     ],
     "_active": true,
     "_components": [
       {
-        "__id__": 58
-      },
-      {
         "__id__": 59
       },
       {
         "__id__": 60
+      },
+      {
+        "__id__": 61
+      },
+      {
+        "__id__": 62
       }
     ],
     "_prefab": null,
@@ -2327,16 +2355,16 @@
     "_objFlags": 512,
     "__editorExtras__": {},
     "_parent": {
-      "__id__": 54
+      "__id__": 55
     },
     "_children": [],
     "_active": true,
     "_components": [
       {
-        "__id__": 56
+        "__id__": 57
       },
       {
-        "__id__": 57
+        "__id__": 58
       }
     ],
     "_prefab": null,
@@ -2375,7 +2403,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 55
+      "__id__": 56
     },
     "_enabled": true,
     "__prefab": null,
@@ -2397,7 +2425,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 55
+      "__id__": 56
     },
     "_enabled": true,
     "__prefab": null,
@@ -2459,7 +2487,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 54
+      "__id__": 55
     },
     "_enabled": true,
     "__prefab": null,
@@ -2481,7 +2509,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 54
+      "__id__": 55
     },
     "_enabled": true,
     "__prefab": null,
@@ -2490,9 +2518,9 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 214,
-      "g": 214,
-      "b": 214,
+      "r": 250,
+      "g": 250,
+      "b": 250,
       "a": 255
     },
     "_spriteFrame": {
@@ -2520,7 +2548,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 54
+      "__id__": 55
     },
     "_enabled": true,
     "__prefab": null,
@@ -2529,9 +2557,9 @@
     "_transition": 1,
     "_normalColor": {
       "__type__": "cc.Color",
-      "r": 214,
-      "g": 214,
-      "b": 214,
+      "r": 250,
+      "g": 250,
+      "b": 250,
       "a": 255
     },
     "_hoverColor": {
@@ -2574,9 +2602,25 @@
     "_duration": 0.1,
     "_zoomScale": 1.2,
     "_target": {
-      "__id__": 54
+      "__id__": 55
     },
     "_id": "65xCmCvrZPJpTvc7BRh2ue"
+  },
+  {
+    "__type__": "14883mdrwFI6bDxD9Fo82Q4",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 55
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "EmailInput": null,
+    "PasswordInput": null,
+    "UserInput": null,
+    "BGM": null,
+    "_id": "92ZZwfArhELZiuJsGmLWw0"
   },
   {
     "__type__": "cc.UITransform",
@@ -2710,28 +2754,28 @@
   {
     "__type__": "cc.SceneGlobals",
     "ambient": {
-      "__id__": 67
-    },
-    "shadows": {
-      "__id__": 68
-    },
-    "_skybox": {
       "__id__": 69
     },
-    "fog": {
+    "shadows": {
       "__id__": 70
     },
-    "octree": {
+    "_skybox": {
       "__id__": 71
     },
-    "skin": {
+    "fog": {
       "__id__": 72
     },
-    "lightProbeInfo": {
+    "octree": {
       "__id__": 73
     },
-    "postSettings": {
+    "skin": {
       "__id__": 74
+    },
+    "lightProbeInfo": {
+      "__id__": 75
+    },
+    "postSettings": {
+      "__id__": 76
     },
     "bakedWithStationaryMainLight": false,
     "bakedWithHighpLightmap": false
