@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5ceb1015-913a-42d1-ad3c-4060668532eb",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "5ceb1015-913a-42d1-ad3c-4060668532eb@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "374f4": {
+      "importer": "gltf-mesh",
+      "uuid": "5ceb1015-913a-42d1-ad3c-4060668532eb@374f4",
+      "displayName": "",
+      "id": "374f4",
+      "name": "tribune-streight.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1852
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "5ceb1015-913a-42d1-ad3c-4060668532eb@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "5ceb1015-913a-42d1-ad3c-4060668532eb@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "5ceb1015-913a-42d1-ad3c-4060668532eb@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "5ceb1015-913a-42d1-ad3c-4060668532eb@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "73dc1": {
+      "importer": "gltf-scene",
+      "uuid": "5ceb1015-913a-42d1-ad3c-4060668532eb@73dc1",
+      "displayName": "",
+      "id": "73dc1",
+      "name": "tribune-streight.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5ceb1015-913a-42d1-ad3c-4060668532eb@374f4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5ceb1015-913a-42d1-ad3c-4060668532eb@ee087",
+        "5ceb1015-913a-42d1-ad3c-4060668532eb@b3d93",
+        "5ceb1015-913a-42d1-ad3c-4060668532eb@17976",
+        "5ceb1015-913a-42d1-ad3c-4060668532eb@c9bb8",
+        "5ceb1015-913a-42d1-ad3c-4060668532eb@e3080"
+      ],
+      "scenes": [
+        "5ceb1015-913a-42d1-ad3c-4060668532eb@73dc1"
+      ]
+    }
+  }
+}

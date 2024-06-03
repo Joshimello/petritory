@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "45ab62a5-a6b9-4a4f-a072-93bc093510b8",
+  "files": [],
+  "subMetas": {
+    "09a49": {
+      "importer": "gltf-mesh",
+      "uuid": "45ab62a5-a6b9-4a4f-a072-93bc093510b8@09a49",
+      "displayName": "",
+      "id": "09a49",
+      "name": "hotel-western.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "45ab62a5-a6b9-4a4f-a072-93bc093510b8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b15d": {
+      "importer": "gltf-scene",
+      "uuid": "45ab62a5-a6b9-4a4f-a072-93bc093510b8@5b15d",
+      "displayName": "",
+      "id": "5b15d",
+      "name": "hotel-western.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "45ab62a5-a6b9-4a4f-a072-93bc093510b8@09a49"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "45ab62a5-a6b9-4a4f-a072-93bc093510b8@ccd45"
+      ],
+      "scenes": [
+        "45ab62a5-a6b9-4a4f-a072-93bc093510b8@5b15d"
+      ]
+    }
+  }
+}

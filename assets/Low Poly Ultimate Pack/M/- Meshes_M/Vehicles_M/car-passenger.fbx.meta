@@ -1,0 +1,274 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "326a8102-917f-42db-b550-42e251adf5b5",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d23f3": {
+      "importer": "gltf-mesh",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@d23f3",
+      "displayName": "",
+      "id": "d23f3",
+      "name": "car-passenger-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "951f8": {
+      "importer": "gltf-mesh",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@951f8",
+      "displayName": "",
+      "id": "951f8",
+      "name": "car-passenger-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5c230": {
+      "importer": "gltf-mesh",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@5c230",
+      "displayName": "",
+      "id": "5c230",
+      "name": "car-passenger-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5714": {
+      "importer": "gltf-mesh",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@a5714",
+      "displayName": "",
+      "id": "a5714",
+      "name": "car-passenger-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cbd4b": {
+      "importer": "gltf-mesh",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@cbd4b",
+      "displayName": "",
+      "id": "cbd4b",
+      "name": "car-passenger-base.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 472
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0ff16": {
+      "importer": "gltf-scene",
+      "uuid": "326a8102-917f-42db-b550-42e251adf5b5@0ff16",
+      "displayName": "",
+      "id": "0ff16",
+      "name": "car-passenger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "326a8102-917f-42db-b550-42e251adf5b5@d23f3",
+        "326a8102-917f-42db-b550-42e251adf5b5@951f8",
+        "326a8102-917f-42db-b550-42e251adf5b5@5c230",
+        "326a8102-917f-42db-b550-42e251adf5b5@a5714",
+        "326a8102-917f-42db-b550-42e251adf5b5@cbd4b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "326a8102-917f-42db-b550-42e251adf5b5@3759b",
+        "326a8102-917f-42db-b550-42e251adf5b5@e3080",
+        "326a8102-917f-42db-b550-42e251adf5b5@2cb9c",
+        "326a8102-917f-42db-b550-42e251adf5b5@17976",
+        "326a8102-917f-42db-b550-42e251adf5b5@76e16",
+        "326a8102-917f-42db-b550-42e251adf5b5@eafeb",
+        "326a8102-917f-42db-b550-42e251adf5b5@1a94b"
+      ],
+      "scenes": [
+        "326a8102-917f-42db-b550-42e251adf5b5@0ff16"
+      ]
+    }
+  }
+}

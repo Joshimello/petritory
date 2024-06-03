@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a211dadf-4afd-450e-aa86-022a03263475",
+  "files": [],
+  "subMetas": {
+    "7348b": {
+      "importer": "gltf-mesh",
+      "uuid": "a211dadf-4afd-450e-aa86-022a03263475@7348b",
+      "displayName": "",
+      "id": "7348b",
+      "name": "tile-mainroad-tunnel-entrance.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 194
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a211dadf-4afd-450e-aa86-022a03263475@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f4853": {
+      "importer": "gltf-scene",
+      "uuid": "a211dadf-4afd-450e-aa86-022a03263475@f4853",
+      "displayName": "",
+      "id": "f4853",
+      "name": "tile-mainroad-tunnel-entrance.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a211dadf-4afd-450e-aa86-022a03263475@7348b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a211dadf-4afd-450e-aa86-022a03263475@ccd45"
+      ],
+      "scenes": [
+        "a211dadf-4afd-450e-aa86-022a03263475@f4853"
+      ]
+    }
+  }
+}

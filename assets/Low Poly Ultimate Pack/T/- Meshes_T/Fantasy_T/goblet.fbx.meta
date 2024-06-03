@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ee185ee1-8942-4428-8e1e-ec4b4866a86a",
+  "files": [],
+  "subMetas": {
+    "1da3b": {
+      "importer": "gltf-mesh",
+      "uuid": "ee185ee1-8942-4428-8e1e-ec4b4866a86a@1da3b",
+      "displayName": "",
+      "id": "1da3b",
+      "name": "goblet.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ee185ee1-8942-4428-8e1e-ec4b4866a86a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5c496": {
+      "importer": "gltf-scene",
+      "uuid": "ee185ee1-8942-4428-8e1e-ec4b4866a86a@5c496",
+      "displayName": "",
+      "id": "5c496",
+      "name": "goblet.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ee185ee1-8942-4428-8e1e-ec4b4866a86a@1da3b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ee185ee1-8942-4428-8e1e-ec4b4866a86a@ccd45"
+      ],
+      "scenes": [
+        "ee185ee1-8942-4428-8e1e-ec4b4866a86a@5c496"
+      ]
+    }
+  }
+}

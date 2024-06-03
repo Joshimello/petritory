@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "09b1b7ab-77cd-4ae9-90ac-58d156833122",
+  "files": [],
+  "subMetas": {
+    "08bfb": {
+      "importer": "gltf-mesh",
+      "uuid": "09b1b7ab-77cd-4ae9-90ac-58d156833122@08bfb",
+      "displayName": "",
+      "id": "08bfb",
+      "name": "mountains.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 795
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "09b1b7ab-77cd-4ae9-90ac-58d156833122@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40c58": {
+      "importer": "gltf-scene",
+      "uuid": "09b1b7ab-77cd-4ae9-90ac-58d156833122@40c58",
+      "displayName": "",
+      "id": "40c58",
+      "name": "mountains.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "09b1b7ab-77cd-4ae9-90ac-58d156833122@08bfb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "09b1b7ab-77cd-4ae9-90ac-58d156833122@ccd45"
+      ],
+      "scenes": [
+        "09b1b7ab-77cd-4ae9-90ac-58d156833122@40c58"
+      ]
+    }
+  }
+}

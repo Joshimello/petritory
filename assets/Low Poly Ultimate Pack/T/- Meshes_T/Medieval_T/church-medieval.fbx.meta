@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a4848e89-5113-4fbc-99ca-3843605df216",
+  "files": [],
+  "subMetas": {
+    "ab370": {
+      "importer": "gltf-mesh",
+      "uuid": "a4848e89-5113-4fbc-99ca-3843605df216@ab370",
+      "displayName": "",
+      "id": "ab370",
+      "name": "church-medieval.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2046
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a4848e89-5113-4fbc-99ca-3843605df216@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b0495": {
+      "importer": "gltf-scene",
+      "uuid": "a4848e89-5113-4fbc-99ca-3843605df216@b0495",
+      "displayName": "",
+      "id": "b0495",
+      "name": "church-medieval.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a4848e89-5113-4fbc-99ca-3843605df216@ab370"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a4848e89-5113-4fbc-99ca-3843605df216@ccd45"
+      ],
+      "scenes": [
+        "a4848e89-5113-4fbc-99ca-3843605df216@b0495"
+      ]
+    }
+  }
+}

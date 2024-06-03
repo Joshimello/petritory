@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6a03b8ab-ed35-4570-b753-0cf28520cdb7",
+  "files": [],
+  "subMetas": {
+    "eddd3": {
+      "importer": "gltf-mesh",
+      "uuid": "6a03b8ab-ed35-4570-b753-0cf28520cdb7@eddd3",
+      "displayName": "",
+      "id": "eddd3",
+      "name": "guidepost.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 58
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "6a03b8ab-ed35-4570-b753-0cf28520cdb7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "adaa4": {
+      "importer": "gltf-scene",
+      "uuid": "6a03b8ab-ed35-4570-b753-0cf28520cdb7@adaa4",
+      "displayName": "",
+      "id": "adaa4",
+      "name": "guidepost.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6a03b8ab-ed35-4570-b753-0cf28520cdb7@eddd3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6a03b8ab-ed35-4570-b753-0cf28520cdb7@ccd45"
+      ],
+      "scenes": [
+        "6a03b8ab-ed35-4570-b753-0cf28520cdb7@adaa4"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "77bd24ed-c1e7-4a53-93bd-0d612dfe39f7",
+  "files": [],
+  "subMetas": {
+    "e7e1d": {
+      "importer": "gltf-mesh",
+      "uuid": "77bd24ed-c1e7-4a53-93bd-0d612dfe39f7@e7e1d",
+      "displayName": "",
+      "id": "e7e1d",
+      "name": "hot-dog-stand.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 742
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "77bd24ed-c1e7-4a53-93bd-0d612dfe39f7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e5bb": {
+      "importer": "gltf-scene",
+      "uuid": "77bd24ed-c1e7-4a53-93bd-0d612dfe39f7@3e5bb",
+      "displayName": "",
+      "id": "3e5bb",
+      "name": "hot-dog-stand.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "77bd24ed-c1e7-4a53-93bd-0d612dfe39f7@e7e1d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "77bd24ed-c1e7-4a53-93bd-0d612dfe39f7@ccd45"
+      ],
+      "scenes": [
+        "77bd24ed-c1e7-4a53-93bd-0d612dfe39f7@3e5bb"
+      ]
+    }
+  }
+}

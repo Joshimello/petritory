@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "152a0fbb-6f3e-4740-86ca-a4fce4324994",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "152a0fbb-6f3e-4740-86ca-a4fce4324994@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e4ff2": {
+      "importer": "gltf-mesh",
+      "uuid": "152a0fbb-6f3e-4740-86ca-a4fce4324994@e4ff2",
+      "displayName": "",
+      "id": "e4ff2",
+      "name": "house-wall-window.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 50
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "152a0fbb-6f3e-4740-86ca-a4fce4324994@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "152a0fbb-6f3e-4740-86ca-a4fce4324994@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "152a0fbb-6f3e-4740-86ca-a4fce4324994@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3c251": {
+      "importer": "gltf-scene",
+      "uuid": "152a0fbb-6f3e-4740-86ca-a4fce4324994@3c251",
+      "displayName": "",
+      "id": "3c251",
+      "name": "house-wall-window.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "152a0fbb-6f3e-4740-86ca-a4fce4324994@e4ff2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "152a0fbb-6f3e-4740-86ca-a4fce4324994@2cb9c",
+        "152a0fbb-6f3e-4740-86ca-a4fce4324994@17976",
+        "152a0fbb-6f3e-4740-86ca-a4fce4324994@7564b",
+        "152a0fbb-6f3e-4740-86ca-a4fce4324994@76e16"
+      ],
+      "scenes": [
+        "152a0fbb-6f3e-4740-86ca-a4fce4324994@3c251"
+      ]
+    }
+  }
+}

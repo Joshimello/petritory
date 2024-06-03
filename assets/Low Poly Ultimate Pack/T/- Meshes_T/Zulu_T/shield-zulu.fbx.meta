@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9c4ecdb4-5517-4cbe-89b7-287e95ce9e07",
+  "files": [],
+  "subMetas": {
+    "77230": {
+      "importer": "gltf-mesh",
+      "uuid": "9c4ecdb4-5517-4cbe-89b7-287e95ce9e07@77230",
+      "displayName": "",
+      "id": "77230",
+      "name": "shield-zulu.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "9c4ecdb4-5517-4cbe-89b7-287e95ce9e07@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d41d": {
+      "importer": "gltf-scene",
+      "uuid": "9c4ecdb4-5517-4cbe-89b7-287e95ce9e07@9d41d",
+      "displayName": "",
+      "id": "9d41d",
+      "name": "shield-zulu.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9c4ecdb4-5517-4cbe-89b7-287e95ce9e07@77230"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9c4ecdb4-5517-4cbe-89b7-287e95ce9e07@ccd45"
+      ],
+      "scenes": [
+        "9c4ecdb4-5517-4cbe-89b7-287e95ce9e07@9d41d"
+      ]
+    }
+  }
+}

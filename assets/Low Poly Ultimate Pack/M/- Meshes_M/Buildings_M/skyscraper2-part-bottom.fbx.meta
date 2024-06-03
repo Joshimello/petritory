@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d397d": {
+      "importer": "gltf-mesh",
+      "uuid": "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@d397d",
+      "displayName": "",
+      "id": "d397d",
+      "name": "skyscraper2-part-bottom.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1422
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d3bec": {
+      "importer": "gltf-scene",
+      "uuid": "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@d3bec",
+      "displayName": "",
+      "id": "d3bec",
+      "name": "skyscraper2-part-bottom.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@d397d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@a33b3",
+        "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@17976",
+        "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@ee087",
+        "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@3759b"
+      ],
+      "scenes": [
+        "6d62ef98-f4ec-4ed2-a2c6-b3bdacdfdeb8@d3bec"
+      ]
+    }
+  }
+}

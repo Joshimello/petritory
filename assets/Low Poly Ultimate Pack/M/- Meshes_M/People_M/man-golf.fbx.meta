@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4f6a01a0-a54e-4080-8bfd-6df138a0facb",
+  "files": [],
+  "subMetas": {
+    "554bb": {
+      "importer": "gltf-mesh",
+      "uuid": "4f6a01a0-a54e-4080-8bfd-6df138a0facb@554bb",
+      "displayName": "",
+      "id": "554bb",
+      "name": "man-golf.002.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 508
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "4f6a01a0-a54e-4080-8bfd-6df138a0facb@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "4f6a01a0-a54e-4080-8bfd-6df138a0facb@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "4f6a01a0-a54e-4080-8bfd-6df138a0facb@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "4f6a01a0-a54e-4080-8bfd-6df138a0facb@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "805a6": {
+      "importer": "gltf-scene",
+      "uuid": "4f6a01a0-a54e-4080-8bfd-6df138a0facb@805a6",
+      "displayName": "",
+      "id": "805a6",
+      "name": "man-golf.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4f6a01a0-a54e-4080-8bfd-6df138a0facb@554bb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4f6a01a0-a54e-4080-8bfd-6df138a0facb@4276f",
+        "4f6a01a0-a54e-4080-8bfd-6df138a0facb@f542f",
+        "4f6a01a0-a54e-4080-8bfd-6df138a0facb@3759b",
+        "4f6a01a0-a54e-4080-8bfd-6df138a0facb@1a94b"
+      ],
+      "scenes": [
+        "4f6a01a0-a54e-4080-8bfd-6df138a0facb@805a6"
+      ]
+    }
+  }
+}

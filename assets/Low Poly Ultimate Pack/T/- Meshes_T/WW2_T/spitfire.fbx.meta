@@ -1,0 +1,191 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e",
+  "files": [],
+  "subMetas": {
+    "8d79c": {
+      "importer": "gltf-mesh",
+      "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e@8d79c",
+      "displayName": "",
+      "id": "8d79c",
+      "name": "spitfire-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 844
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f642c": {
+      "importer": "gltf-mesh",
+      "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e@f642c",
+      "displayName": "",
+      "id": "f642c",
+      "name": "spitfire-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 138
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "524bd": {
+      "importer": "gltf-mesh",
+      "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e@524bd",
+      "displayName": "",
+      "id": "524bd",
+      "name": "spitfire-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 138
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ed59": {
+      "importer": "gltf-mesh",
+      "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e@9ed59",
+      "displayName": "",
+      "id": "9ed59",
+      "name": "spitfire-propeller.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea231": {
+      "importer": "gltf-mesh",
+      "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e@ea231",
+      "displayName": "",
+      "id": "ea231",
+      "name": "spitfire-cockpit.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 90
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e202a": {
+      "importer": "gltf-mesh",
+      "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e@e202a",
+      "displayName": "",
+      "id": "e202a",
+      "name": "spitfire-door.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 10
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "73d38": {
+      "importer": "gltf-scene",
+      "uuid": "395923dc-5f78-49dc-808e-0e24b002de6e@73d38",
+      "displayName": "",
+      "id": "73d38",
+      "name": "spitfire.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "395923dc-5f78-49dc-808e-0e24b002de6e@8d79c",
+        "395923dc-5f78-49dc-808e-0e24b002de6e@f642c",
+        "395923dc-5f78-49dc-808e-0e24b002de6e@524bd",
+        "395923dc-5f78-49dc-808e-0e24b002de6e@9ed59",
+        "395923dc-5f78-49dc-808e-0e24b002de6e@ea231",
+        "395923dc-5f78-49dc-808e-0e24b002de6e@e202a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "395923dc-5f78-49dc-808e-0e24b002de6e@ccd45"
+      ],
+      "scenes": [
+        "395923dc-5f78-49dc-808e-0e24b002de6e@73d38"
+      ]
+    }
+  }
+}

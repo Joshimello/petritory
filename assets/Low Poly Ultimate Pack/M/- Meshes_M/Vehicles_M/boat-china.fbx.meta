@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0598f": {
+      "importer": "gltf-mesh",
+      "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b@0598f",
+      "displayName": "",
+      "id": "0598f",
+      "name": "boat-china.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2550
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cc5f9": {
+      "importer": "gltf-scene",
+      "uuid": "91df123d-82ce-4e7d-9176-878a32298b2b@cc5f9",
+      "displayName": "",
+      "id": "cc5f9",
+      "name": "boat-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "91df123d-82ce-4e7d-9176-878a32298b2b@0598f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "91df123d-82ce-4e7d-9176-878a32298b2b@70f6b",
+        "91df123d-82ce-4e7d-9176-878a32298b2b@17976",
+        "91df123d-82ce-4e7d-9176-878a32298b2b@1a94b",
+        "91df123d-82ce-4e7d-9176-878a32298b2b@d8a54",
+        "91df123d-82ce-4e7d-9176-878a32298b2b@d9c22",
+        "91df123d-82ce-4e7d-9176-878a32298b2b@3759b"
+      ],
+      "scenes": [
+        "91df123d-82ce-4e7d-9176-878a32298b2b@cc5f9"
+      ]
+    }
+  }
+}

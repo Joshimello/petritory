@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5abbb5ce-5b37-43de-a160-9e41d1a77503",
+  "files": [],
+  "subMetas": {
+    "54486": {
+      "importer": "gltf-scene",
+      "uuid": "5abbb5ce-5b37-43de-a160-9e41d1a77503@54486",
+      "displayName": "",
+      "id": "54486",
+      "name": "cap-baseball.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "496a1": {
+      "importer": "gltf-mesh",
+      "uuid": "5abbb5ce-5b37-43de-a160-9e41d1a77503@496a1",
+      "displayName": "",
+      "id": "496a1",
+      "name": "cap-baseball.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 90
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "5abbb5ce-5b37-43de-a160-9e41d1a77503@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5abbb5ce-5b37-43de-a160-9e41d1a77503@496a1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5abbb5ce-5b37-43de-a160-9e41d1a77503@1a94b"
+      ],
+      "scenes": [
+        "5abbb5ce-5b37-43de-a160-9e41d1a77503@54486"
+      ]
+    }
+  }
+}

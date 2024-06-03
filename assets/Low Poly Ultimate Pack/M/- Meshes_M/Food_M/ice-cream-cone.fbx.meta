@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1bddc7b8-9955-4d03-8d05-89b5d1a0e070",
+  "files": [],
+  "subMetas": {
+    "63668": {
+      "importer": "gltf-mesh",
+      "uuid": "1bddc7b8-9955-4d03-8d05-89b5d1a0e070@63668",
+      "displayName": "",
+      "id": "63668",
+      "name": "ice-cream-cone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "1bddc7b8-9955-4d03-8d05-89b5d1a0e070@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "1bddc7b8-9955-4d03-8d05-89b5d1a0e070@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2745d": {
+      "importer": "gltf-scene",
+      "uuid": "1bddc7b8-9955-4d03-8d05-89b5d1a0e070@2745d",
+      "displayName": "",
+      "id": "2745d",
+      "name": "ice-cream-cone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1bddc7b8-9955-4d03-8d05-89b5d1a0e070@63668"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1bddc7b8-9955-4d03-8d05-89b5d1a0e070@e79de",
+        "1bddc7b8-9955-4d03-8d05-89b5d1a0e070@1a94b"
+      ],
+      "scenes": [
+        "1bddc7b8-9955-4d03-8d05-89b5d1a0e070@2745d"
+      ]
+    }
+  }
+}

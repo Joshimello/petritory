@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "83968c77-c28e-494d-bf5f-6b8c5d3cfbb4",
+  "files": [],
+  "subMetas": {
+    "fe77a": {
+      "importer": "gltf-mesh",
+      "uuid": "83968c77-c28e-494d-bf5f-6b8c5d3cfbb4@fe77a",
+      "displayName": "",
+      "id": "fe77a",
+      "name": "marketplace-stand_simple.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 386
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "83968c77-c28e-494d-bf5f-6b8c5d3cfbb4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "51eee": {
+      "importer": "gltf-scene",
+      "uuid": "83968c77-c28e-494d-bf5f-6b8c5d3cfbb4@51eee",
+      "displayName": "",
+      "id": "51eee",
+      "name": "marketplace-stand_simple.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "83968c77-c28e-494d-bf5f-6b8c5d3cfbb4@fe77a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "83968c77-c28e-494d-bf5f-6b8c5d3cfbb4@ccd45"
+      ],
+      "scenes": [
+        "83968c77-c28e-494d-bf5f-6b8c5d3cfbb4@51eee"
+      ]
+    }
+  }
+}

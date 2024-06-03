@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5cf6601f-8c11-447a-ac29-4404e816d33d",
+  "files": [],
+  "subMetas": {
+    "15eeb": {
+      "importer": "gltf-mesh",
+      "uuid": "5cf6601f-8c11-447a-ac29-4404e816d33d@15eeb",
+      "displayName": "",
+      "id": "15eeb",
+      "name": "fence-start.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "5cf6601f-8c11-447a-ac29-4404e816d33d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a30f0": {
+      "importer": "gltf-scene",
+      "uuid": "5cf6601f-8c11-447a-ac29-4404e816d33d@a30f0",
+      "displayName": "",
+      "id": "a30f0",
+      "name": "fence-start.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5cf6601f-8c11-447a-ac29-4404e816d33d@15eeb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5cf6601f-8c11-447a-ac29-4404e816d33d@ccd45"
+      ],
+      "scenes": [
+        "5cf6601f-8c11-447a-ac29-4404e816d33d@a30f0"
+      ]
+    }
+  }
+}

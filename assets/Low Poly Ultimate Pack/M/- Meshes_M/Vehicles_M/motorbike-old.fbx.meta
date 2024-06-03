@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "92ddaf88-56eb-4f1c-834a-b12e0db4de8e",
+  "files": [],
+  "subMetas": {
+    "dd139": {
+      "importer": "gltf-mesh",
+      "uuid": "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@dd139",
+      "displayName": "",
+      "id": "dd139",
+      "name": "motorbike-old.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1022
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc608": {
+      "importer": "gltf-scene",
+      "uuid": "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@bc608",
+      "displayName": "",
+      "id": "bc608",
+      "name": "motorbike-old.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@dd139"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@3759b",
+        "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@e3080",
+        "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@1a94b",
+        "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@2cb9c",
+        "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@fc633"
+      ],
+      "scenes": [
+        "92ddaf88-56eb-4f1c-834a-b12e0db4de8e@bc608"
+      ]
+    }
+  }
+}

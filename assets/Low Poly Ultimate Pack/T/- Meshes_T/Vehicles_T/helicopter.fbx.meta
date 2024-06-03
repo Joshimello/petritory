@@ -1,0 +1,134 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "88ca1e62-71ca-43ab-9d4a-178c8b975648",
+  "files": [],
+  "subMetas": {
+    "62377": {
+      "importer": "gltf-scene",
+      "uuid": "88ca1e62-71ca-43ab-9d4a-178c8b975648@62377",
+      "displayName": "",
+      "id": "62377",
+      "name": "helicopter.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1691": {
+      "importer": "gltf-mesh",
+      "uuid": "88ca1e62-71ca-43ab-9d4a-178c8b975648@f1691",
+      "displayName": "",
+      "id": "f1691",
+      "name": "helicopter-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 474
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8b7f": {
+      "importer": "gltf-mesh",
+      "uuid": "88ca1e62-71ca-43ab-9d4a-178c8b975648@b8b7f",
+      "displayName": "",
+      "id": "b8b7f",
+      "name": "helicopter-propeller-main.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 94
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "590e8": {
+      "importer": "gltf-mesh",
+      "uuid": "88ca1e62-71ca-43ab-9d4a-178c8b975648@590e8",
+      "displayName": "",
+      "id": "590e8",
+      "name": "helicopter-propeller-small.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 60
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "88ca1e62-71ca-43ab-9d4a-178c8b975648@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "88ca1e62-71ca-43ab-9d4a-178c8b975648@f1691",
+        "88ca1e62-71ca-43ab-9d4a-178c8b975648@b8b7f",
+        "88ca1e62-71ca-43ab-9d4a-178c8b975648@590e8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "88ca1e62-71ca-43ab-9d4a-178c8b975648@ccd45"
+      ],
+      "scenes": [
+        "88ca1e62-71ca-43ab-9d4a-178c8b975648@62377"
+      ]
+    }
+  }
+}

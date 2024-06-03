@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "247cf678-2a6b-4667-8bcc-fab321379a60",
+  "files": [],
+  "subMetas": {
+    "afdab": {
+      "importer": "gltf-mesh",
+      "uuid": "247cf678-2a6b-4667-8bcc-fab321379a60@afdab",
+      "displayName": "",
+      "id": "afdab",
+      "name": "helmet-us.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "247cf678-2a6b-4667-8bcc-fab321379a60@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e24c6": {
+      "importer": "gltf-scene",
+      "uuid": "247cf678-2a6b-4667-8bcc-fab321379a60@e24c6",
+      "displayName": "",
+      "id": "e24c6",
+      "name": "helmet-us.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "247cf678-2a6b-4667-8bcc-fab321379a60@afdab"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "247cf678-2a6b-4667-8bcc-fab321379a60@ccd45"
+      ],
+      "scenes": [
+        "247cf678-2a6b-4667-8bcc-fab321379a60@e24c6"
+      ]
+    }
+  }
+}

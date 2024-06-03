@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bee12e13-ce22-4bc5-9591-09566aeb4752",
+  "files": [],
+  "subMetas": {
+    "faf42": {
+      "importer": "gltf-mesh",
+      "uuid": "bee12e13-ce22-4bc5-9591-09566aeb4752@faf42",
+      "displayName": "",
+      "id": "faf42",
+      "name": "dam-branch.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 326
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bee12e13-ce22-4bc5-9591-09566aeb4752@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7c64a": {
+      "importer": "gltf-scene",
+      "uuid": "bee12e13-ce22-4bc5-9591-09566aeb4752@7c64a",
+      "displayName": "",
+      "id": "7c64a",
+      "name": "dam-branch.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bee12e13-ce22-4bc5-9591-09566aeb4752@faf42"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bee12e13-ce22-4bc5-9591-09566aeb4752@ccd45"
+      ],
+      "scenes": [
+        "bee12e13-ce22-4bc5-9591-09566aeb4752@7c64a"
+      ]
+    }
+  }
+}

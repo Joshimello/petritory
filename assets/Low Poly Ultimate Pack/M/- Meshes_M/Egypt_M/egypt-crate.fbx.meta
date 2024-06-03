@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "84472edf-2162-40e2-91fa-0c3b479c03ec",
+  "files": [],
+  "subMetas": {
+    "1a2bf": {
+      "importer": "gltf-mesh",
+      "uuid": "84472edf-2162-40e2-91fa-0c3b479c03ec@1a2bf",
+      "displayName": "",
+      "id": "1a2bf",
+      "name": "Plane.032.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 356
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "02b51": {
+      "importer": "gltf-material",
+      "uuid": "84472edf-2162-40e2-91fa-0c3b479c03ec@02b51",
+      "displayName": "",
+      "id": "02b51",
+      "name": "12 BROWN.006.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "338ae": {
+      "importer": "gltf-scene",
+      "uuid": "84472edf-2162-40e2-91fa-0c3b479c03ec@338ae",
+      "displayName": "",
+      "id": "338ae",
+      "name": "egypt-crate.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "84472edf-2162-40e2-91fa-0c3b479c03ec@1a2bf"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "84472edf-2162-40e2-91fa-0c3b479c03ec@02b51"
+      ],
+      "scenes": [
+        "84472edf-2162-40e2-91fa-0c3b479c03ec@338ae"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dd7af894-115a-4492-8fd9-1f1e70512b91",
+  "files": [],
+  "subMetas": {
+    "d1f07": {
+      "importer": "gltf-mesh",
+      "uuid": "dd7af894-115a-4492-8fd9-1f1e70512b91@d1f07",
+      "displayName": "",
+      "id": "d1f07",
+      "name": "table-dining.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "dd7af894-115a-4492-8fd9-1f1e70512b91@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a358": {
+      "importer": "gltf-scene",
+      "uuid": "dd7af894-115a-4492-8fd9-1f1e70512b91@1a358",
+      "displayName": "",
+      "id": "1a358",
+      "name": "table-dining.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dd7af894-115a-4492-8fd9-1f1e70512b91@d1f07"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dd7af894-115a-4492-8fd9-1f1e70512b91@ccd45"
+      ],
+      "scenes": [
+        "dd7af894-115a-4492-8fd9-1f1e70512b91@1a358"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c591ae15-1a6e-47be-8127-971ef5263d09",
+  "files": [],
+  "subMetas": {
+    "7cf62": {
+      "importer": "gltf-mesh",
+      "uuid": "c591ae15-1a6e-47be-8127-971ef5263d09@7cf62",
+      "displayName": "",
+      "id": "7cf62",
+      "name": "cannon-naval.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 858
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c591ae15-1a6e-47be-8127-971ef5263d09@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "60ac3": {
+      "importer": "gltf-scene",
+      "uuid": "c591ae15-1a6e-47be-8127-971ef5263d09@60ac3",
+      "displayName": "",
+      "id": "60ac3",
+      "name": "cannon-naval.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c591ae15-1a6e-47be-8127-971ef5263d09@7cf62"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c591ae15-1a6e-47be-8127-971ef5263d09@ccd45"
+      ],
+      "scenes": [
+        "c591ae15-1a6e-47be-8127-971ef5263d09@60ac3"
+      ]
+    }
+  }
+}

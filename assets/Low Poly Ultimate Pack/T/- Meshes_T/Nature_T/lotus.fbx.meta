@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f51cb206-76c1-4988-81ff-ef286475c221",
+  "files": [],
+  "subMetas": {
+    "91bd2": {
+      "importer": "gltf-mesh",
+      "uuid": "f51cb206-76c1-4988-81ff-ef286475c221@91bd2",
+      "displayName": "",
+      "id": "91bd2",
+      "name": "lotus.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f51cb206-76c1-4988-81ff-ef286475c221@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea4be": {
+      "importer": "gltf-scene",
+      "uuid": "f51cb206-76c1-4988-81ff-ef286475c221@ea4be",
+      "displayName": "",
+      "id": "ea4be",
+      "name": "lotus.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f51cb206-76c1-4988-81ff-ef286475c221@91bd2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f51cb206-76c1-4988-81ff-ef286475c221@ccd45"
+      ],
+      "scenes": [
+        "f51cb206-76c1-4988-81ff-ef286475c221@ea4be"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "df29bc42-75ce-438c-93d4-45747ba0ee58",
+  "files": [],
+  "subMetas": {
+    "c5a55": {
+      "importer": "gltf-mesh",
+      "uuid": "df29bc42-75ce-438c-93d4-45747ba0ee58@c5a55",
+      "displayName": "",
+      "id": "c5a55",
+      "name": "tile-rail-road-crossing.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 350
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "df29bc42-75ce-438c-93d4-45747ba0ee58@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e5f60": {
+      "importer": "gltf-scene",
+      "uuid": "df29bc42-75ce-438c-93d4-45747ba0ee58@e5f60",
+      "displayName": "",
+      "id": "e5f60",
+      "name": "tile-rail-road-crossing.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "df29bc42-75ce-438c-93d4-45747ba0ee58@c5a55"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "df29bc42-75ce-438c-93d4-45747ba0ee58@ccd45"
+      ],
+      "scenes": [
+        "df29bc42-75ce-438c-93d4-45747ba0ee58@e5f60"
+      ]
+    }
+  }
+}

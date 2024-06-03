@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ab350d9a-276b-4341-9e82-075941976842",
+  "files": [],
+  "subMetas": {
+    "c54cc": {
+      "importer": "gltf-mesh",
+      "uuid": "ab350d9a-276b-4341-9e82-075941976842@c54cc",
+      "displayName": "",
+      "id": "c54cc",
+      "name": "scifi-teleport.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "ab350d9a-276b-4341-9e82-075941976842@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dffd5": {
+      "importer": "gltf-material",
+      "uuid": "ab350d9a-276b-4341-9e82-075941976842@dffd5",
+      "displayName": "",
+      "id": "dffd5",
+      "name": "54 EMISSION-BLUE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b49bc": {
+      "importer": "gltf-material",
+      "uuid": "ab350d9a-276b-4341-9e82-075941976842@b49bc",
+      "displayName": "",
+      "id": "b49bc",
+      "name": "48 TRANSPARENT-BLUE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "ab350d9a-276b-4341-9e82-075941976842@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6191e": {
+      "importer": "gltf-scene",
+      "uuid": "ab350d9a-276b-4341-9e82-075941976842@6191e",
+      "displayName": "",
+      "id": "6191e",
+      "name": "scifi-teleport.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ab350d9a-276b-4341-9e82-075941976842@c54cc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ab350d9a-276b-4341-9e82-075941976842@e3080",
+        "ab350d9a-276b-4341-9e82-075941976842@dffd5",
+        "ab350d9a-276b-4341-9e82-075941976842@b49bc",
+        "ab350d9a-276b-4341-9e82-075941976842@3759b"
+      ],
+      "scenes": [
+        "ab350d9a-276b-4341-9e82-075941976842@6191e"
+      ]
+    }
+  }
+}

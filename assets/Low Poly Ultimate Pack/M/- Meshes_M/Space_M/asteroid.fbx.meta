@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e2b0898a-01ca-4b05-b76a-e03179b29b77",
+  "files": [],
+  "subMetas": {
+    "7de41": {
+      "importer": "gltf-mesh",
+      "uuid": "e2b0898a-01ca-4b05-b76a-e03179b29b77@7de41",
+      "displayName": "",
+      "id": "7de41",
+      "name": "asteroid.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 146
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "e2b0898a-01ca-4b05-b76a-e03179b29b77@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9f75": {
+      "importer": "gltf-scene",
+      "uuid": "e2b0898a-01ca-4b05-b76a-e03179b29b77@f9f75",
+      "displayName": "",
+      "id": "f9f75",
+      "name": "asteroid.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e2b0898a-01ca-4b05-b76a-e03179b29b77@7de41"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e2b0898a-01ca-4b05-b76a-e03179b29b77@70f6b"
+      ],
+      "scenes": [
+        "e2b0898a-01ca-4b05-b76a-e03179b29b77@f9f75"
+      ]
+    }
+  }
+}

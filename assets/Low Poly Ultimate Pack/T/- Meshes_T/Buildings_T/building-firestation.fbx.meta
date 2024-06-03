@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d496b2f3-1868-4199-9a33-32cd40f7100b",
+  "files": [],
+  "subMetas": {
+    "63c91": {
+      "importer": "gltf-mesh",
+      "uuid": "d496b2f3-1868-4199-9a33-32cd40f7100b@63c91",
+      "displayName": "",
+      "id": "63c91",
+      "name": "building-firestation.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2990
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d496b2f3-1868-4199-9a33-32cd40f7100b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ec368": {
+      "importer": "gltf-scene",
+      "uuid": "d496b2f3-1868-4199-9a33-32cd40f7100b@ec368",
+      "displayName": "",
+      "id": "ec368",
+      "name": "building-firestation.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d496b2f3-1868-4199-9a33-32cd40f7100b@63c91"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d496b2f3-1868-4199-9a33-32cd40f7100b@ccd45"
+      ],
+      "scenes": [
+        "d496b2f3-1868-4199-9a33-32cd40f7100b@ec368"
+      ]
+    }
+  }
+}

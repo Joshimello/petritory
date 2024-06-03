@@ -1,0 +1,266 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9",
+  "files": [],
+  "subMetas": {
+    "97912": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@97912",
+      "displayName": "",
+      "id": "97912",
+      "name": "SIDEWALK_01.001.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08eba": {
+      "importer": "gltf-mesh",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@08eba",
+      "displayName": "",
+      "id": "08eba",
+      "name": "world-baywatch.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2302
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d35b7": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@d35b7",
+      "displayName": "",
+      "id": "d35b7",
+      "name": "SAND-DESERT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cb009": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@cb009",
+      "displayName": "",
+      "id": "cb009",
+      "name": "WATER.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ce833": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@ce833",
+      "displayName": "",
+      "id": "ce833",
+      "name": "ASPHALT_ROAD.001.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "79ecd": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@79ecd",
+      "displayName": "",
+      "id": "79ecd",
+      "name": "WHITE_ROAD.001.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d64d4": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@d64d4",
+      "displayName": "",
+      "id": "d64d4",
+      "name": "GROUND-BROWN.002.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6736c": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@6736c",
+      "displayName": "",
+      "id": "6736c",
+      "name": "CAR_ORANGE1.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e7b66": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@e7b66",
+      "displayName": "",
+      "id": "e7b66",
+      "name": "CAR_ORANGE1.001.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "570af": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@570af",
+      "displayName": "",
+      "id": "570af",
+      "name": "CAR_GREEN1.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0db90": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@0db90",
+      "displayName": "",
+      "id": "0db90",
+      "name": "SAND-DESERT.2.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9193": {
+      "importer": "gltf-material",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@c9193",
+      "displayName": "",
+      "id": "c9193",
+      "name": "ANIMAL-WHITE.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8d223": {
+      "importer": "gltf-scene",
+      "uuid": "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@8d223",
+      "displayName": "",
+      "id": "8d223",
+      "name": "world-baywatch.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@08eba"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@d35b7",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@cb009",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@ce833",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@79ecd",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@97912",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@d64d4",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@6736c",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@e7b66",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@570af",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@0db90",
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@c9193"
+      ],
+      "scenes": [
+        "8c8a9609-acb5-4d0a-b2c3-c9e1a575bdd9@8d223"
+      ]
+    }
+  }
+}

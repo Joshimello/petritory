@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "05cc5f86-4600-4a39-afcb-8219baa84d85",
+  "files": [],
+  "subMetas": {
+    "36826": {
+      "importer": "gltf-scene",
+      "uuid": "05cc5f86-4600-4a39-afcb-8219baa84d85@36826",
+      "displayName": "",
+      "id": "36826",
+      "name": "traffic-sign-rhomb.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3497c": {
+      "importer": "gltf-mesh",
+      "uuid": "05cc5f86-4600-4a39-afcb-8219baa84d85@3497c",
+      "displayName": "",
+      "id": "3497c",
+      "name": "traffic-sign-rhomb.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 72
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "05cc5f86-4600-4a39-afcb-8219baa84d85@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "05cc5f86-4600-4a39-afcb-8219baa84d85@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "05cc5f86-4600-4a39-afcb-8219baa84d85@3497c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "05cc5f86-4600-4a39-afcb-8219baa84d85@780be",
+        "05cc5f86-4600-4a39-afcb-8219baa84d85@e3080"
+      ],
+      "scenes": [
+        "05cc5f86-4600-4a39-afcb-8219baa84d85@36826"
+      ]
+    }
+  }
+}

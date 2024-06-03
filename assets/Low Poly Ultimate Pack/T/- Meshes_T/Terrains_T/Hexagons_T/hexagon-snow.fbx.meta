@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "53c2ebfb-e1e2-45d9-b748-71c814ee6c0b",
+  "files": [],
+  "subMetas": {
+    "a0bc6": {
+      "importer": "gltf-mesh",
+      "uuid": "53c2ebfb-e1e2-45d9-b748-71c814ee6c0b@a0bc6",
+      "displayName": "",
+      "id": "a0bc6",
+      "name": "hexagon-snow.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 40
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "53c2ebfb-e1e2-45d9-b748-71c814ee6c0b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3675b": {
+      "importer": "gltf-scene",
+      "uuid": "53c2ebfb-e1e2-45d9-b748-71c814ee6c0b@3675b",
+      "displayName": "",
+      "id": "3675b",
+      "name": "hexagon-snow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "53c2ebfb-e1e2-45d9-b748-71c814ee6c0b@a0bc6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "53c2ebfb-e1e2-45d9-b748-71c814ee6c0b@ccd45"
+      ],
+      "scenes": [
+        "53c2ebfb-e1e2-45d9-b748-71c814ee6c0b@3675b"
+      ]
+    }
+  }
+}

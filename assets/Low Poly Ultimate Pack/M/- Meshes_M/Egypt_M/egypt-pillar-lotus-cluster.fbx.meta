@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "230c9c74-ddab-446c-b94b-df1201f40806",
+  "files": [],
+  "subMetas": {
+    "00da4": {
+      "importer": "gltf-mesh",
+      "uuid": "230c9c74-ddab-446c-b94b-df1201f40806@00da4",
+      "displayName": "",
+      "id": "00da4",
+      "name": "pilar-lotus-cluster.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bb80b": {
+      "importer": "gltf-material",
+      "uuid": "230c9c74-ddab-446c-b94b-df1201f40806@bb80b",
+      "displayName": "",
+      "id": "bb80b",
+      "name": "13 BROWN-LIGHT.007.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9e431": {
+      "importer": "gltf-scene",
+      "uuid": "230c9c74-ddab-446c-b94b-df1201f40806@9e431",
+      "displayName": "",
+      "id": "9e431",
+      "name": "egypt-pillar-lotus-cluster.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "230c9c74-ddab-446c-b94b-df1201f40806@00da4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "230c9c74-ddab-446c-b94b-df1201f40806@bb80b"
+      ],
+      "scenes": [
+        "230c9c74-ddab-446c-b94b-df1201f40806@9e431"
+      ]
+    }
+  }
+}

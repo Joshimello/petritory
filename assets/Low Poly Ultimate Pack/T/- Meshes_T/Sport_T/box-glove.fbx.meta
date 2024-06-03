@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fab953b5-5f28-49e5-b361-4bbaf38de94c",
+  "files": [],
+  "subMetas": {
+    "91a5c": {
+      "importer": "gltf-mesh",
+      "uuid": "fab953b5-5f28-49e5-b361-4bbaf38de94c@91a5c",
+      "displayName": "",
+      "id": "91a5c",
+      "name": "man-boxer.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 98
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "fab953b5-5f28-49e5-b361-4bbaf38de94c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e215": {
+      "importer": "gltf-scene",
+      "uuid": "fab953b5-5f28-49e5-b361-4bbaf38de94c@3e215",
+      "displayName": "",
+      "id": "3e215",
+      "name": "box-glove.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fab953b5-5f28-49e5-b361-4bbaf38de94c@91a5c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fab953b5-5f28-49e5-b361-4bbaf38de94c@ccd45"
+      ],
+      "scenes": [
+        "fab953b5-5f28-49e5-b361-4bbaf38de94c@3e215"
+      ]
+    }
+  }
+}

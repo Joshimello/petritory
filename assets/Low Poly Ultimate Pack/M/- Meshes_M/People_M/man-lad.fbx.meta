@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0",
+  "files": [],
+  "subMetas": {
+    "aa046": {
+      "importer": "gltf-mesh",
+      "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0@aa046",
+      "displayName": "",
+      "id": "aa046",
+      "name": "man-lad.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 450
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ab3bf": {
+      "importer": "gltf-scene",
+      "uuid": "e7508e38-5ce6-4152-b39d-5a29822e2ce0@ab3bf",
+      "displayName": "",
+      "id": "ab3bf",
+      "name": "man-lad.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e7508e38-5ce6-4152-b39d-5a29822e2ce0@aa046"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e7508e38-5ce6-4152-b39d-5a29822e2ce0@4276f",
+        "e7508e38-5ce6-4152-b39d-5a29822e2ce0@d8a54",
+        "e7508e38-5ce6-4152-b39d-5a29822e2ce0@f542f",
+        "e7508e38-5ce6-4152-b39d-5a29822e2ce0@7441f",
+        "e7508e38-5ce6-4152-b39d-5a29822e2ce0@3759b",
+        "e7508e38-5ce6-4152-b39d-5a29822e2ce0@c9bb8"
+      ],
+      "scenes": [
+        "e7508e38-5ce6-4152-b39d-5a29822e2ce0@ab3bf"
+      ]
+    }
+  }
+}

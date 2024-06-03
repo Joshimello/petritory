@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3b70d2ab-2681-40a3-aeac-962f4a8f2698",
+  "files": [],
+  "subMetas": {
+    "e2370": {
+      "importer": "gltf-mesh",
+      "uuid": "3b70d2ab-2681-40a3-aeac-962f4a8f2698@e2370",
+      "displayName": "",
+      "id": "e2370",
+      "name": "blood-spill.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 17
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "3b70d2ab-2681-40a3-aeac-962f4a8f2698@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "80a4c": {
+      "importer": "gltf-scene",
+      "uuid": "3b70d2ab-2681-40a3-aeac-962f4a8f2698@80a4c",
+      "displayName": "",
+      "id": "80a4c",
+      "name": "blood-spill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3b70d2ab-2681-40a3-aeac-962f4a8f2698@e2370"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3b70d2ab-2681-40a3-aeac-962f4a8f2698@ccd45"
+      ],
+      "scenes": [
+        "3b70d2ab-2681-40a3-aeac-962f4a8f2698@80a4c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "41054704-355e-4b11-98a5-3818c220422b",
+  "files": [],
+  "subMetas": {
+    "19797": {
+      "importer": "gltf-mesh",
+      "uuid": "41054704-355e-4b11-98a5-3818c220422b@19797",
+      "displayName": "",
+      "id": "19797",
+      "name": "egypt-market-table.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "02b51": {
+      "importer": "gltf-material",
+      "uuid": "41054704-355e-4b11-98a5-3818c220422b@02b51",
+      "displayName": "",
+      "id": "02b51",
+      "name": "12 BROWN.006.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "73e07": {
+      "importer": "gltf-scene",
+      "uuid": "41054704-355e-4b11-98a5-3818c220422b@73e07",
+      "displayName": "",
+      "id": "73e07",
+      "name": "egypt-market-table.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "41054704-355e-4b11-98a5-3818c220422b@19797"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "41054704-355e-4b11-98a5-3818c220422b@02b51"
+      ],
+      "scenes": [
+        "41054704-355e-4b11-98a5-3818c220422b@73e07"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1dbb705e-61a1-4ad4-b646-38a891bd5f2f",
+  "files": [],
+  "subMetas": {
+    "15d72": {
+      "importer": "gltf-mesh",
+      "uuid": "1dbb705e-61a1-4ad4-b646-38a891bd5f2f@15d72",
+      "displayName": "",
+      "id": "15d72",
+      "name": "hexagon-water.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 305
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "1dbb705e-61a1-4ad4-b646-38a891bd5f2f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4934f": {
+      "importer": "gltf-scene",
+      "uuid": "1dbb705e-61a1-4ad4-b646-38a891bd5f2f@4934f",
+      "displayName": "",
+      "id": "4934f",
+      "name": "hexagon-water.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1dbb705e-61a1-4ad4-b646-38a891bd5f2f@15d72"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1dbb705e-61a1-4ad4-b646-38a891bd5f2f@ccd45"
+      ],
+      "scenes": [
+        "1dbb705e-61a1-4ad4-b646-38a891bd5f2f@4934f"
+      ]
+    }
+  }
+}

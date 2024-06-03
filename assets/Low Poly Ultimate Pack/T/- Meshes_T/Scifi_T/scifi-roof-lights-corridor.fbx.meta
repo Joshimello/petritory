@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a4b4f8c0-7550-4146-a331-8d8999619552",
+  "files": [],
+  "subMetas": {
+    "3d837": {
+      "importer": "gltf-mesh",
+      "uuid": "a4b4f8c0-7550-4146-a331-8d8999619552@3d837",
+      "displayName": "",
+      "id": "3d837",
+      "name": "scifi-roof-lights-corridor.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a4b4f8c0-7550-4146-a331-8d8999619552@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "967b7": {
+      "importer": "gltf-scene",
+      "uuid": "a4b4f8c0-7550-4146-a331-8d8999619552@967b7",
+      "displayName": "",
+      "id": "967b7",
+      "name": "scifi-roof-lights-corridor.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a4b4f8c0-7550-4146-a331-8d8999619552@3d837"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a4b4f8c0-7550-4146-a331-8d8999619552@ccd45"
+      ],
+      "scenes": [
+        "a4b4f8c0-7550-4146-a331-8d8999619552@967b7"
+      ]
+    }
+  }
+}

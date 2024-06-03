@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dc04b241-49b4-4fe7-a942-9c1dec0038c4",
+  "files": [],
+  "subMetas": {
+    "c8ad6": {
+      "importer": "gltf-mesh",
+      "uuid": "dc04b241-49b4-4fe7-a942-9c1dec0038c4@c8ad6",
+      "displayName": "",
+      "id": "c8ad6",
+      "name": "stone-flat.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "dc04b241-49b4-4fe7-a942-9c1dec0038c4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fb467": {
+      "importer": "gltf-scene",
+      "uuid": "dc04b241-49b4-4fe7-a942-9c1dec0038c4@fb467",
+      "displayName": "",
+      "id": "fb467",
+      "name": "stone-flat.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dc04b241-49b4-4fe7-a942-9c1dec0038c4@c8ad6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dc04b241-49b4-4fe7-a942-9c1dec0038c4@ccd45"
+      ],
+      "scenes": [
+        "dc04b241-49b4-4fe7-a942-9c1dec0038c4@fb467"
+      ]
+    }
+  }
+}

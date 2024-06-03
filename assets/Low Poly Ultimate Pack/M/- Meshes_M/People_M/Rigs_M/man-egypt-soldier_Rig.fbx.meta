@@ -1,0 +1,166 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c3943ee3-1255-4d64-94f4-06430eac27e2",
+  "files": [],
+  "subMetas": {
+    "a2e73": {
+      "importer": "gltf-mesh",
+      "uuid": "c3943ee3-1255-4d64-94f4-06430eac27e2@a2e73",
+      "displayName": "",
+      "id": "a2e73",
+      "name": "man-egypt-soldier_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 500
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "c3943ee3-1255-4d64-94f4-06430eac27e2@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6bc85": {
+      "importer": "gltf-material",
+      "uuid": "c3943ee3-1255-4d64-94f4-06430eac27e2@6bc85",
+      "displayName": "",
+      "id": "6bc85",
+      "name": "5 SKIN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "c3943ee3-1255-4d64-94f4-06430eac27e2@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "c3943ee3-1255-4d64-94f4-06430eac27e2@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df3b8": {
+      "importer": "gltf-material",
+      "uuid": "c3943ee3-1255-4d64-94f4-06430eac27e2@df3b8",
+      "displayName": "",
+      "id": "df3b8",
+      "name": "42 BLUE-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "242c3": {
+      "importer": "gltf-scene",
+      "uuid": "c3943ee3-1255-4d64-94f4-06430eac27e2@242c3",
+      "displayName": "",
+      "id": "242c3",
+      "name": "man-egypt-soldier_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c3943ee3-1255-4d64-94f4-06430eac27e2@a2e73"
+      ],
+      "skeletons": [
+        "c3943ee3-1255-4d64-94f4-06430eac27e2@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "c3943ee3-1255-4d64-94f4-06430eac27e2@6bc85",
+        "c3943ee3-1255-4d64-94f4-06430eac27e2@f542f",
+        "c3943ee3-1255-4d64-94f4-06430eac27e2@780be",
+        "c3943ee3-1255-4d64-94f4-06430eac27e2@df3b8"
+      ],
+      "scenes": [
+        "c3943ee3-1255-4d64-94f4-06430eac27e2@242c3"
+      ]
+    }
+  }
+}

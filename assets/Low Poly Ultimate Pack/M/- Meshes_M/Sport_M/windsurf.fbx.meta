@@ -1,0 +1,166 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "71b8da87-4abc-49e6-b2d8-3055e78c3f9d",
+  "files": [],
+  "subMetas": {
+    "249ae": {
+      "importer": "gltf-mesh",
+      "uuid": "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@249ae",
+      "displayName": "",
+      "id": "249ae",
+      "name": "windsurf-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b200": {
+      "importer": "gltf-mesh",
+      "uuid": "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@9b200",
+      "displayName": "",
+      "id": "9b200",
+      "name": "windsurf.001.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 76
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df3b8": {
+      "importer": "gltf-material",
+      "uuid": "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@df3b8",
+      "displayName": "",
+      "id": "df3b8",
+      "name": "42 BLUE-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2f69": {
+      "importer": "gltf-material",
+      "uuid": "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@e2f69",
+      "displayName": "",
+      "id": "e2f69",
+      "name": "41 BLUE-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "79a1c": {
+      "importer": "gltf-scene",
+      "uuid": "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@79a1c",
+      "displayName": "",
+      "id": "79a1c",
+      "name": "windsurf.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@249ae",
+        "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@9b200"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@c9bb8",
+        "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@76e16",
+        "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@df3b8",
+        "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@e2f69"
+      ],
+      "scenes": [
+        "71b8da87-4abc-49e6-b2d8-3055e78c3f9d@79a1c"
+      ]
+    }
+  }
+}

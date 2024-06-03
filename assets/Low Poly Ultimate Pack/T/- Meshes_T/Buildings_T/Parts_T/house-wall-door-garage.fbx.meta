@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "410034f1-e280-425c-a4f8-a287fd8e8745",
+  "files": [],
+  "subMetas": {
+    "35356": {
+      "importer": "gltf-scene",
+      "uuid": "410034f1-e280-425c-a4f8-a287fd8e8745@35356",
+      "displayName": "",
+      "id": "35356",
+      "name": "house-wall-door-garage.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e1e8": {
+      "importer": "gltf-mesh",
+      "uuid": "410034f1-e280-425c-a4f8-a287fd8e8745@3e1e8",
+      "displayName": "",
+      "id": "3e1e8",
+      "name": "house-wall-door-garage.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 30
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "410034f1-e280-425c-a4f8-a287fd8e8745@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "410034f1-e280-425c-a4f8-a287fd8e8745@3e1e8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "410034f1-e280-425c-a4f8-a287fd8e8745@ccd45"
+      ],
+      "scenes": [
+        "410034f1-e280-425c-a4f8-a287fd8e8745@35356"
+      ]
+    }
+  }
+}

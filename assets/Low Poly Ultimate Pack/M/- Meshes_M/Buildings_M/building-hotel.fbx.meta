@@ -1,0 +1,249 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "822fc": {
+      "importer": "gltf-mesh",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@822fc",
+      "displayName": "",
+      "id": "822fc",
+      "name": "building-hotel.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 11028
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b49bc": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@b49bc",
+      "displayName": "",
+      "id": "b49bc",
+      "name": "48 TRANSPARENT-BLUE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "675ff": {
+      "importer": "gltf-material",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@675ff",
+      "displayName": "",
+      "id": "675ff",
+      "name": "35 GREEN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "284e7": {
+      "importer": "gltf-scene",
+      "uuid": "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@284e7",
+      "displayName": "",
+      "id": "284e7",
+      "name": "building-hotel.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@822fc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@3759b",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@b49bc",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@76e16",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@17976",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@e3080",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@ee087",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@f542f",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@7564b",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@7441f",
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@675ff"
+      ],
+      "scenes": [
+        "2f6fca8a-1235-42b6-ba9a-4ab6104e6fc5@284e7"
+      ]
+    }
+  }
+}

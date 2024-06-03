@@ -1,0 +1,185 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085",
+  "files": [],
+  "subMetas": {
+    "1450e": {
+      "importer": "gltf-mesh",
+      "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085@1450e",
+      "displayName": "",
+      "id": "1450e",
+      "name": "scifi-door-frame-metal.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8401": {
+      "importer": "gltf-mesh",
+      "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085@b8401",
+      "displayName": "",
+      "id": "b8401",
+      "name": "scifi-door-metal_L.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 82
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08fa7": {
+      "importer": "gltf-mesh",
+      "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085@08fa7",
+      "displayName": "",
+      "id": "08fa7",
+      "name": "scifi-door-metal_R.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 42
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c96cb": {
+      "importer": "gltf-scene",
+      "uuid": "2e5bfc18-7e3b-43db-a802-21a50341d085@c96cb",
+      "displayName": "",
+      "id": "c96cb",
+      "name": "scifi-door-metal.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2e5bfc18-7e3b-43db-a802-21a50341d085@1450e",
+        "2e5bfc18-7e3b-43db-a802-21a50341d085@b8401",
+        "2e5bfc18-7e3b-43db-a802-21a50341d085@08fa7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2e5bfc18-7e3b-43db-a802-21a50341d085@e3080",
+        "2e5bfc18-7e3b-43db-a802-21a50341d085@3759b",
+        "2e5bfc18-7e3b-43db-a802-21a50341d085@c9bdb",
+        "2e5bfc18-7e3b-43db-a802-21a50341d085@ee087"
+      ],
+      "scenes": [
+        "2e5bfc18-7e3b-43db-a802-21a50341d085@c96cb"
+      ]
+    }
+  }
+}

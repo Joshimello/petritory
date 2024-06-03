@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "40a6e693-6e0e-47b1-8875-83fd01d731ef",
+  "files": [],
+  "subMetas": {
+    "8a2b1": {
+      "importer": "gltf-mesh",
+      "uuid": "40a6e693-6e0e-47b1-8875-83fd01d731ef@8a2b1",
+      "displayName": "",
+      "id": "8a2b1",
+      "name": "pianino.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 318
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "40a6e693-6e0e-47b1-8875-83fd01d731ef@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "94a1f": {
+      "importer": "gltf-scene",
+      "uuid": "40a6e693-6e0e-47b1-8875-83fd01d731ef@94a1f",
+      "displayName": "",
+      "id": "94a1f",
+      "name": "pianino.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "40a6e693-6e0e-47b1-8875-83fd01d731ef@8a2b1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "40a6e693-6e0e-47b1-8875-83fd01d731ef@ccd45"
+      ],
+      "scenes": [
+        "40a6e693-6e0e-47b1-8875-83fd01d731ef@94a1f"
+      ]
+    }
+  }
+}

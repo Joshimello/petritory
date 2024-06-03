@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "925d1a21-db2c-4b18-8632-1692734ded4b",
+  "files": [],
+  "subMetas": {
+    "d467d": {
+      "importer": "gltf-mesh",
+      "uuid": "925d1a21-db2c-4b18-8632-1692734ded4b@d467d",
+      "displayName": "",
+      "id": "d467d",
+      "name": "road-roller-cylinder.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9b8c": {
+      "importer": "gltf-mesh",
+      "uuid": "925d1a21-db2c-4b18-8632-1692734ded4b@c9b8c",
+      "displayName": "",
+      "id": "c9b8c",
+      "name": "road-roller-base.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 402
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "16f64": {
+      "importer": "gltf-mesh",
+      "uuid": "925d1a21-db2c-4b18-8632-1692734ded4b@16f64",
+      "displayName": "",
+      "id": "16f64",
+      "name": "road-roller-wheel-frame_F.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 100
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2ca50": {
+      "importer": "gltf-mesh",
+      "uuid": "925d1a21-db2c-4b18-8632-1692734ded4b@2ca50",
+      "displayName": "",
+      "id": "2ca50",
+      "name": "road-roller-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "912e3": {
+      "importer": "gltf-mesh",
+      "uuid": "925d1a21-db2c-4b18-8632-1692734ded4b@912e3",
+      "displayName": "",
+      "id": "912e3",
+      "name": "road-roller-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "925d1a21-db2c-4b18-8632-1692734ded4b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3799": {
+      "importer": "gltf-scene",
+      "uuid": "925d1a21-db2c-4b18-8632-1692734ded4b@b3799",
+      "displayName": "",
+      "id": "b3799",
+      "name": "road-roller.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "925d1a21-db2c-4b18-8632-1692734ded4b@d467d",
+        "925d1a21-db2c-4b18-8632-1692734ded4b@c9b8c",
+        "925d1a21-db2c-4b18-8632-1692734ded4b@16f64",
+        "925d1a21-db2c-4b18-8632-1692734ded4b@2ca50",
+        "925d1a21-db2c-4b18-8632-1692734ded4b@912e3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "925d1a21-db2c-4b18-8632-1692734ded4b@ccd45"
+      ],
+      "scenes": [
+        "925d1a21-db2c-4b18-8632-1692734ded4b@b3799"
+      ]
+    }
+  }
+}

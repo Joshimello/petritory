@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a67eb301-3f0a-493f-80ea-544289584b4b",
+  "files": [],
+  "subMetas": {
+    "d5d8d": {
+      "importer": "gltf-mesh",
+      "uuid": "a67eb301-3f0a-493f-80ea-544289584b4b@d5d8d",
+      "displayName": "",
+      "id": "d5d8d",
+      "name": "wheel_wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 220
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "a67eb301-3f0a-493f-80ea-544289584b4b@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "203b6": {
+      "importer": "gltf-scene",
+      "uuid": "a67eb301-3f0a-493f-80ea-544289584b4b@203b6",
+      "displayName": "",
+      "id": "203b6",
+      "name": "wheel-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a67eb301-3f0a-493f-80ea-544289584b4b@d5d8d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a67eb301-3f0a-493f-80ea-544289584b4b@7441f"
+      ],
+      "scenes": [
+        "a67eb301-3f0a-493f-80ea-544289584b4b@203b6"
+      ]
+    }
+  }
+}

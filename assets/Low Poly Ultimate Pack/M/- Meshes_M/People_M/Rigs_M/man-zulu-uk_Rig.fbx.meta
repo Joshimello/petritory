@@ -1,0 +1,183 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8",
+  "files": [],
+  "subMetas": {
+    "4c6ee": {
+      "importer": "gltf-mesh",
+      "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@4c6ee",
+      "displayName": "",
+      "id": "4c6ee",
+      "name": "man-zulu-uk_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 587
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2f69": {
+      "importer": "gltf-material",
+      "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@e2f69",
+      "displayName": "",
+      "id": "e2f69",
+      "name": "41 BLUE-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1000": {
+      "importer": "gltf-scene",
+      "uuid": "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@f1000",
+      "displayName": "",
+      "id": "f1000",
+      "name": "man-zulu-uk_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@4c6ee"
+      ],
+      "skeletons": [
+        "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@e2f69",
+        "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@1a94b",
+        "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@f542f",
+        "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@4276f",
+        "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@d8a54"
+      ],
+      "scenes": [
+        "5d3a35e8-7421-4bd9-9fa4-c8580fe192e8@f1000"
+      ]
+    }
+  }
+}

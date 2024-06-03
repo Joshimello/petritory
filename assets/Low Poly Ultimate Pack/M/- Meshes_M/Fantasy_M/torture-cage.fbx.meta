@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "009f45ab-4cab-4107-82e2-db91f9d9f98e",
+  "files": [],
+  "subMetas": {
+    "34d2e": {
+      "importer": "gltf-mesh",
+      "uuid": "009f45ab-4cab-4107-82e2-db91f9d9f98e@34d2e",
+      "displayName": "",
+      "id": "34d2e",
+      "name": "torture-cage.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 688
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "009f45ab-4cab-4107-82e2-db91f9d9f98e@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "84c6b": {
+      "importer": "gltf-scene",
+      "uuid": "009f45ab-4cab-4107-82e2-db91f9d9f98e@84c6b",
+      "displayName": "",
+      "id": "84c6b",
+      "name": "torture-cage.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "009f45ab-4cab-4107-82e2-db91f9d9f98e@34d2e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "009f45ab-4cab-4107-82e2-db91f9d9f98e@3759b"
+      ],
+      "scenes": [
+        "009f45ab-4cab-4107-82e2-db91f9d9f98e@84c6b"
+      ]
+    }
+  }
+}

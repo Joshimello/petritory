@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "92e563df-b060-40fd-b25a-098aa2645659",
+  "files": [],
+  "subMetas": {
+    "7ea07": {
+      "importer": "gltf-mesh",
+      "uuid": "92e563df-b060-40fd-b25a-098aa2645659@7ea07",
+      "displayName": "",
+      "id": "7ea07",
+      "name": "tent-bloemfontein-small.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 200
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "92e563df-b060-40fd-b25a-098aa2645659@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "92e563df-b060-40fd-b25a-098aa2645659@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "92e563df-b060-40fd-b25a-098aa2645659@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "92e563df-b060-40fd-b25a-098aa2645659@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27d8d": {
+      "importer": "gltf-scene",
+      "uuid": "92e563df-b060-40fd-b25a-098aa2645659@27d8d",
+      "displayName": "",
+      "id": "27d8d",
+      "name": "tent-bloemfontein-small.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "92e563df-b060-40fd-b25a-098aa2645659@7ea07"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "92e563df-b060-40fd-b25a-098aa2645659@7564b",
+        "92e563df-b060-40fd-b25a-098aa2645659@3759b",
+        "92e563df-b060-40fd-b25a-098aa2645659@76e16",
+        "92e563df-b060-40fd-b25a-098aa2645659@e79de"
+      ],
+      "scenes": [
+        "92e563df-b060-40fd-b25a-098aa2645659@27d8d"
+      ]
+    }
+  }
+}

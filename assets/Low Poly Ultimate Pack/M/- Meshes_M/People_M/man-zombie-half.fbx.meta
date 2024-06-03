@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474",
+  "files": [],
+  "subMetas": {
+    "30179": {
+      "importer": "gltf-material",
+      "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474@30179",
+      "displayName": "",
+      "id": "30179",
+      "name": "33 GREEN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b1c26": {
+      "importer": "gltf-mesh",
+      "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474@b1c26",
+      "displayName": "",
+      "id": "b1c26",
+      "name": "man-zombie-half.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "675ff": {
+      "importer": "gltf-material",
+      "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474@675ff",
+      "displayName": "",
+      "id": "675ff",
+      "name": "35 GREEN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8c836": {
+      "importer": "gltf-scene",
+      "uuid": "0d391947-8030-4d21-ad1e-1dff17e62474@8c836",
+      "displayName": "",
+      "id": "8c836",
+      "name": "man-zombie-half.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0d391947-8030-4d21-ad1e-1dff17e62474@b1c26"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0d391947-8030-4d21-ad1e-1dff17e62474@f542f",
+        "0d391947-8030-4d21-ad1e-1dff17e62474@675ff",
+        "0d391947-8030-4d21-ad1e-1dff17e62474@30179",
+        "0d391947-8030-4d21-ad1e-1dff17e62474@1a94b",
+        "0d391947-8030-4d21-ad1e-1dff17e62474@d8a54",
+        "0d391947-8030-4d21-ad1e-1dff17e62474@3759b"
+      ],
+      "scenes": [
+        "0d391947-8030-4d21-ad1e-1dff17e62474@8c836"
+      ]
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7",
+  "files": [],
+  "subMetas": {
+    "2b0d2": {
+      "importer": "gltf-mesh",
+      "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@2b0d2",
+      "displayName": "",
+      "id": "2b0d2",
+      "name": "man-fire.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 756
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2f69": {
+      "importer": "gltf-material",
+      "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@e2f69",
+      "displayName": "",
+      "id": "e2f69",
+      "name": "41 BLUE-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "11e96": {
+      "importer": "gltf-scene",
+      "uuid": "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@11e96",
+      "displayName": "",
+      "id": "11e96",
+      "name": "man-fire.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@2b0d2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@7441f",
+        "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@e2f69",
+        "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@3759b",
+        "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@4276f",
+        "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@d8a54",
+        "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@780be"
+      ],
+      "scenes": [
+        "ea1a951e-c3ba-4e3d-b58c-7cea2c4f47e7@11e96"
+      ]
+    }
+  }
+}

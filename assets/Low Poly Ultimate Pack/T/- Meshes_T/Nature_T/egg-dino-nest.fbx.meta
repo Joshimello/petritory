@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f86d29d5-dc06-45ed-8cea-8059aed4591c",
+  "files": [],
+  "subMetas": {
+    "41870": {
+      "importer": "gltf-mesh",
+      "uuid": "f86d29d5-dc06-45ed-8cea-8059aed4591c@41870",
+      "displayName": "",
+      "id": "41870",
+      "name": "egg-dino-nest.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 764
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f86d29d5-dc06-45ed-8cea-8059aed4591c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7df8b": {
+      "importer": "gltf-scene",
+      "uuid": "f86d29d5-dc06-45ed-8cea-8059aed4591c@7df8b",
+      "displayName": "",
+      "id": "7df8b",
+      "name": "egg-dino-nest.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f86d29d5-dc06-45ed-8cea-8059aed4591c@41870"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f86d29d5-dc06-45ed-8cea-8059aed4591c@ccd45"
+      ],
+      "scenes": [
+        "f86d29d5-dc06-45ed-8cea-8059aed4591c@7df8b"
+      ]
+    }
+  }
+}

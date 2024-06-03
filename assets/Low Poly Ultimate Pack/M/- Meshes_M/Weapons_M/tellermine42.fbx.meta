@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f3047e87-3124-4fad-af04-8a829c4c676f",
+  "files": [],
+  "subMetas": {
+    "03fb2": {
+      "importer": "gltf-mesh",
+      "uuid": "f3047e87-3124-4fad-af04-8a829c4c676f@03fb2",
+      "displayName": "",
+      "id": "03fb2",
+      "name": "tellermine42.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 66
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77b11": {
+      "importer": "gltf-material",
+      "uuid": "f3047e87-3124-4fad-af04-8a829c4c676f@77b11",
+      "displayName": "",
+      "id": "77b11",
+      "name": "34 GREEN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d2210": {
+      "importer": "gltf-scene",
+      "uuid": "f3047e87-3124-4fad-af04-8a829c4c676f@d2210",
+      "displayName": "",
+      "id": "d2210",
+      "name": "tellermine42.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f3047e87-3124-4fad-af04-8a829c4c676f@03fb2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f3047e87-3124-4fad-af04-8a829c4c676f@77b11"
+      ],
+      "scenes": [
+        "f3047e87-3124-4fad-af04-8a829c4c676f@d2210"
+      ]
+    }
+  }
+}

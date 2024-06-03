@@ -1,0 +1,312 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "28664": {
+      "importer": "gltf-mesh",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@28664",
+      "displayName": "",
+      "id": "28664",
+      "name": "truck-door_L.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8f4f": {
+      "importer": "gltf-mesh",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@f8f4f",
+      "displayName": "",
+      "id": "f8f4f",
+      "name": "truck-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05f20": {
+      "importer": "gltf-mesh",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@05f20",
+      "displayName": "",
+      "id": "05f20",
+      "name": "truck-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6b003": {
+      "importer": "gltf-mesh",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@6b003",
+      "displayName": "",
+      "id": "6b003",
+      "name": "truck-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "575e5": {
+      "importer": "gltf-mesh",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@575e5",
+      "displayName": "",
+      "id": "575e5",
+      "name": "truck-door_R.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "53bf9": {
+      "importer": "gltf-mesh",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@53bf9",
+      "displayName": "",
+      "id": "53bf9",
+      "name": "truck-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6d126": {
+      "importer": "gltf-mesh",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@6d126",
+      "displayName": "",
+      "id": "6d126",
+      "name": "truck-base.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 474
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0299a": {
+      "importer": "gltf-material",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@0299a",
+      "displayName": "",
+      "id": "0299a",
+      "name": "22 GREY-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0498": {
+      "importer": "gltf-scene",
+      "uuid": "2705b23e-2487-4346-b5e3-91582f7b7d21@c0498",
+      "displayName": "",
+      "id": "c0498",
+      "name": "truck.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@f8f4f",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@05f20",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@6b003",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@575e5",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@28664",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@53bf9",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@6d126"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@3759b",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@e3080",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@0299a",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@17976",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@fc633",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@c9bb8",
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@1a94b"
+      ],
+      "scenes": [
+        "2705b23e-2487-4346-b5e3-91582f7b7d21@c0498"
+      ]
+    }
+  }
+}

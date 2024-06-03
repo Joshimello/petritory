@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7768c31d-f5d8-4a5b-8808-db52ecdae821",
+  "files": [],
+  "subMetas": {
+    "3f5a7": {
+      "importer": "gltf-mesh",
+      "uuid": "7768c31d-f5d8-4a5b-8808-db52ecdae821@3f5a7",
+      "displayName": "",
+      "id": "3f5a7",
+      "name": "fence-stone-tower.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 38
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0299a": {
+      "importer": "gltf-material",
+      "uuid": "7768c31d-f5d8-4a5b-8808-db52ecdae821@0299a",
+      "displayName": "",
+      "id": "0299a",
+      "name": "22 GREY-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17f32": {
+      "importer": "gltf-scene",
+      "uuid": "7768c31d-f5d8-4a5b-8808-db52ecdae821@17f32",
+      "displayName": "",
+      "id": "17f32",
+      "name": "fence-stone-tower.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7768c31d-f5d8-4a5b-8808-db52ecdae821@3f5a7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7768c31d-f5d8-4a5b-8808-db52ecdae821@0299a"
+      ],
+      "scenes": [
+        "7768c31d-f5d8-4a5b-8808-db52ecdae821@17f32"
+      ]
+    }
+  }
+}

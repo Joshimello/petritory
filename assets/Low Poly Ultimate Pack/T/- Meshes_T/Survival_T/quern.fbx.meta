@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c72445e5-65a3-45ef-ab75-23536fc09279",
+  "files": [],
+  "subMetas": {
+    "bd372": {
+      "importer": "gltf-mesh",
+      "uuid": "c72445e5-65a3-45ef-ab75-23536fc09279@bd372",
+      "displayName": "",
+      "id": "bd372",
+      "name": "quern.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 244
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c72445e5-65a3-45ef-ab75-23536fc09279@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "672fb": {
+      "importer": "gltf-scene",
+      "uuid": "c72445e5-65a3-45ef-ab75-23536fc09279@672fb",
+      "displayName": "",
+      "id": "672fb",
+      "name": "quern.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c72445e5-65a3-45ef-ab75-23536fc09279@bd372"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c72445e5-65a3-45ef-ab75-23536fc09279@ccd45"
+      ],
+      "scenes": [
+        "c72445e5-65a3-45ef-ab75-23536fc09279@672fb"
+      ]
+    }
+  }
+}

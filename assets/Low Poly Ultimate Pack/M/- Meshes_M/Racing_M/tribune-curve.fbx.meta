@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "046427fa-d3d6-417a-b718-ba3d5eabbb42",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "046427fa-d3d6-417a-b718-ba3d5eabbb42@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f53de": {
+      "importer": "gltf-mesh",
+      "uuid": "046427fa-d3d6-417a-b718-ba3d5eabbb42@f53de",
+      "displayName": "",
+      "id": "f53de",
+      "name": "tribune-curve.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3042
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "046427fa-d3d6-417a-b718-ba3d5eabbb42@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "046427fa-d3d6-417a-b718-ba3d5eabbb42@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "046427fa-d3d6-417a-b718-ba3d5eabbb42@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "046427fa-d3d6-417a-b718-ba3d5eabbb42@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "47ca1": {
+      "importer": "gltf-scene",
+      "uuid": "046427fa-d3d6-417a-b718-ba3d5eabbb42@47ca1",
+      "displayName": "",
+      "id": "47ca1",
+      "name": "tribune-curve.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "046427fa-d3d6-417a-b718-ba3d5eabbb42@f53de"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "046427fa-d3d6-417a-b718-ba3d5eabbb42@ee087",
+        "046427fa-d3d6-417a-b718-ba3d5eabbb42@b3d93",
+        "046427fa-d3d6-417a-b718-ba3d5eabbb42@17976",
+        "046427fa-d3d6-417a-b718-ba3d5eabbb42@c9bb8",
+        "046427fa-d3d6-417a-b718-ba3d5eabbb42@e3080"
+      ],
+      "scenes": [
+        "046427fa-d3d6-417a-b718-ba3d5eabbb42@47ca1"
+      ]
+    }
+  }
+}

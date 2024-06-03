@@ -1,0 +1,276 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad9a8": {
+      "importer": "gltf-mesh",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@ad9a8",
+      "displayName": "",
+      "id": "ad9a8",
+      "name": "space-rocket_L.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0eb79": {
+      "importer": "gltf-mesh",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@0eb79",
+      "displayName": "",
+      "id": "0eb79",
+      "name": "space-rocket_R.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7b7a6": {
+      "importer": "gltf-mesh",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@7b7a6",
+      "displayName": "",
+      "id": "7b7a6",
+      "name": "space-rocket-big.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "117f2": {
+      "importer": "gltf-mesh",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@117f2",
+      "displayName": "",
+      "id": "117f2",
+      "name": "space-shuttle-base.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 678
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5ebce": {
+      "importer": "gltf-mesh",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@5ebce",
+      "displayName": "",
+      "id": "5ebce",
+      "name": "space-shuttle-door_L.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 56
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "95dc1": {
+      "importer": "gltf-mesh",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@95dc1",
+      "displayName": "",
+      "id": "95dc1",
+      "name": "space-shuttle-door_R.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 56
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b70b": {
+      "importer": "gltf-scene",
+      "uuid": "9d80b6e8-0efc-4763-8b12-a93759122c61@5b70b",
+      "displayName": "",
+      "id": "5b70b",
+      "name": "space-shuttle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@ad9a8",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@0eb79",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@7b7a6",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@117f2",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@5ebce",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@95dc1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@2cb9c",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@3759b",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@eafeb",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@9f402",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@e3080",
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@17976"
+      ],
+      "scenes": [
+        "9d80b6e8-0efc-4763-8b12-a93759122c61@5b70b"
+      ]
+    }
+  }
+}

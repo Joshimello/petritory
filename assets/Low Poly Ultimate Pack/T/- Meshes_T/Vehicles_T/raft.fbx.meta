@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d18eaf06-05c7-4456-bc0b-7d07f388c7bf",
+  "files": [],
+  "subMetas": {
+    "58e14": {
+      "importer": "gltf-mesh",
+      "uuid": "d18eaf06-05c7-4456-bc0b-7d07f388c7bf@58e14",
+      "displayName": "",
+      "id": "58e14",
+      "name": "raft.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 485
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d18eaf06-05c7-4456-bc0b-7d07f388c7bf@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "813ba": {
+      "importer": "gltf-scene",
+      "uuid": "d18eaf06-05c7-4456-bc0b-7d07f388c7bf@813ba",
+      "displayName": "",
+      "id": "813ba",
+      "name": "raft.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d18eaf06-05c7-4456-bc0b-7d07f388c7bf@58e14"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d18eaf06-05c7-4456-bc0b-7d07f388c7bf@ccd45"
+      ],
+      "scenes": [
+        "d18eaf06-05c7-4456-bc0b-7d07f388c7bf@813ba"
+      ]
+    }
+  }
+}

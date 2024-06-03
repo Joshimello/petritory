@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4a7cf42d-14ec-4563-a4ff-a6871dc1030a",
+  "files": [],
+  "subMetas": {
+    "fa014": {
+      "importer": "gltf-mesh",
+      "uuid": "4a7cf42d-14ec-4563-a4ff-a6871dc1030a@fa014",
+      "displayName": "",
+      "id": "fa014",
+      "name": "crater-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 145
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "4a7cf42d-14ec-4563-a4ff-a6871dc1030a@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ab493": {
+      "importer": "gltf-scene",
+      "uuid": "4a7cf42d-14ec-4563-a4ff-a6871dc1030a@ab493",
+      "displayName": "",
+      "id": "ab493",
+      "name": "crater-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4a7cf42d-14ec-4563-a4ff-a6871dc1030a@fa014"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4a7cf42d-14ec-4563-a4ff-a6871dc1030a@e3080"
+      ],
+      "scenes": [
+        "4a7cf42d-14ec-4563-a4ff-a6871dc1030a@ab493"
+      ]
+    }
+  }
+}

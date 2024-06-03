@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b5e1d661-9eb4-4c68-a6ca-0e6d463798d7",
+  "files": [],
+  "subMetas": {
+    "d55b4": {
+      "importer": "gltf-mesh",
+      "uuid": "b5e1d661-9eb4-4c68-a6ca-0e6d463798d7@d55b4",
+      "displayName": "",
+      "id": "d55b4",
+      "name": "building-block-5floor-corner.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 4717
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b5e1d661-9eb4-4c68-a6ca-0e6d463798d7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "259ab": {
+      "importer": "gltf-scene",
+      "uuid": "b5e1d661-9eb4-4c68-a6ca-0e6d463798d7@259ab",
+      "displayName": "",
+      "id": "259ab",
+      "name": "building-block-5floor-corner.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b5e1d661-9eb4-4c68-a6ca-0e6d463798d7@d55b4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b5e1d661-9eb4-4c68-a6ca-0e6d463798d7@ccd45"
+      ],
+      "scenes": [
+        "b5e1d661-9eb4-4c68-a6ca-0e6d463798d7@259ab"
+      ]
+    }
+  }
+}

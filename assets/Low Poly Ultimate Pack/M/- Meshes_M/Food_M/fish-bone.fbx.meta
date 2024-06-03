@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "71f98ba5-b72b-4a8f-be75-8af533d67eca",
+  "files": [],
+  "subMetas": {
+    "0df58": {
+      "importer": "gltf-mesh",
+      "uuid": "71f98ba5-b72b-4a8f-be75-8af533d67eca@0df58",
+      "displayName": "",
+      "id": "0df58",
+      "name": "fish-bone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 202
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "71f98ba5-b72b-4a8f-be75-8af533d67eca@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc48a": {
+      "importer": "gltf-scene",
+      "uuid": "71f98ba5-b72b-4a8f-be75-8af533d67eca@bc48a",
+      "displayName": "",
+      "id": "bc48a",
+      "name": "fish-bone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "71f98ba5-b72b-4a8f-be75-8af533d67eca@0df58"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "71f98ba5-b72b-4a8f-be75-8af533d67eca@2cb9c"
+      ],
+      "scenes": [
+        "71f98ba5-b72b-4a8f-be75-8af533d67eca@bc48a"
+      ]
+    }
+  }
+}

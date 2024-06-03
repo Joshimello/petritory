@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "15618b7d-63ee-474f-9b6f-6e24dc058a5d",
+  "files": [],
+  "subMetas": {
+    "530c8": {
+      "importer": "gltf-mesh",
+      "uuid": "15618b7d-63ee-474f-9b6f-6e24dc058a5d@530c8",
+      "displayName": "",
+      "id": "530c8",
+      "name": "man-samurai.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 452
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "15618b7d-63ee-474f-9b6f-6e24dc058a5d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4bfe9": {
+      "importer": "gltf-scene",
+      "uuid": "15618b7d-63ee-474f-9b6f-6e24dc058a5d@4bfe9",
+      "displayName": "",
+      "id": "4bfe9",
+      "name": "man-samurai.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "15618b7d-63ee-474f-9b6f-6e24dc058a5d@530c8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "15618b7d-63ee-474f-9b6f-6e24dc058a5d@ccd45"
+      ],
+      "scenes": [
+        "15618b7d-63ee-474f-9b6f-6e24dc058a5d@4bfe9"
+      ]
+    }
+  }
+}

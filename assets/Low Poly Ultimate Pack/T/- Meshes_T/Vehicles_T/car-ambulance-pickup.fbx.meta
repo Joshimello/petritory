@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e7b27408-7413-4f8c-ad5c-a8223642e194",
+  "files": [],
+  "subMetas": {
+    "35210": {
+      "importer": "gltf-mesh",
+      "uuid": "e7b27408-7413-4f8c-ad5c-a8223642e194@35210",
+      "displayName": "",
+      "id": "35210",
+      "name": "car-ambulance-pickup-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f298": {
+      "importer": "gltf-mesh",
+      "uuid": "e7b27408-7413-4f8c-ad5c-a8223642e194@4f298",
+      "displayName": "",
+      "id": "4f298",
+      "name": "car-ambulance-pickup-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 790
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "02dbb": {
+      "importer": "gltf-mesh",
+      "uuid": "e7b27408-7413-4f8c-ad5c-a8223642e194@02dbb",
+      "displayName": "",
+      "id": "02dbb",
+      "name": "car-ambulance-pickup-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a270e": {
+      "importer": "gltf-mesh",
+      "uuid": "e7b27408-7413-4f8c-ad5c-a8223642e194@a270e",
+      "displayName": "",
+      "id": "a270e",
+      "name": "car-ambulance-pickup-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a6145": {
+      "importer": "gltf-mesh",
+      "uuid": "e7b27408-7413-4f8c-ad5c-a8223642e194@a6145",
+      "displayName": "",
+      "id": "a6145",
+      "name": "car-ambulance-pickup-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e7b27408-7413-4f8c-ad5c-a8223642e194@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e9452": {
+      "importer": "gltf-scene",
+      "uuid": "e7b27408-7413-4f8c-ad5c-a8223642e194@e9452",
+      "displayName": "",
+      "id": "e9452",
+      "name": "car-ambulance-pickup.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e7b27408-7413-4f8c-ad5c-a8223642e194@4f298",
+        "e7b27408-7413-4f8c-ad5c-a8223642e194@02dbb",
+        "e7b27408-7413-4f8c-ad5c-a8223642e194@a270e",
+        "e7b27408-7413-4f8c-ad5c-a8223642e194@a6145",
+        "e7b27408-7413-4f8c-ad5c-a8223642e194@35210"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e7b27408-7413-4f8c-ad5c-a8223642e194@ccd45"
+      ],
+      "scenes": [
+        "e7b27408-7413-4f8c-ad5c-a8223642e194@e9452"
+      ]
+    }
+  }
+}

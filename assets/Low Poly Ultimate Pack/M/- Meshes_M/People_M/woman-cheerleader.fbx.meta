@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bf269679-2092-43a6-8616-828a97d64012",
+  "files": [],
+  "subMetas": {
+    "3c544": {
+      "importer": "gltf-mesh",
+      "uuid": "bf269679-2092-43a6-8616-828a97d64012@3c544",
+      "displayName": "",
+      "id": "3c544",
+      "name": "woman-cheerleader.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 738
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "bf269679-2092-43a6-8616-828a97d64012@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "bf269679-2092-43a6-8616-828a97d64012@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "bf269679-2092-43a6-8616-828a97d64012@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "bf269679-2092-43a6-8616-828a97d64012@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "bf269679-2092-43a6-8616-828a97d64012@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bd262": {
+      "importer": "gltf-scene",
+      "uuid": "bf269679-2092-43a6-8616-828a97d64012@bd262",
+      "displayName": "",
+      "id": "bd262",
+      "name": "woman-cheerleader.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bf269679-2092-43a6-8616-828a97d64012@3c544"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bf269679-2092-43a6-8616-828a97d64012@4276f",
+        "bf269679-2092-43a6-8616-828a97d64012@7564b",
+        "bf269679-2092-43a6-8616-828a97d64012@c9bb8",
+        "bf269679-2092-43a6-8616-828a97d64012@76e16",
+        "bf269679-2092-43a6-8616-828a97d64012@9f402"
+      ],
+      "scenes": [
+        "bf269679-2092-43a6-8616-828a97d64012@bd262"
+      ]
+    }
+  }
+}

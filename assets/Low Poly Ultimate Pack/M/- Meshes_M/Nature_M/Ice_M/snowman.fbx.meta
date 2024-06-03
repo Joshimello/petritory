@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f2c31441-8e91-47de-a806-20b714b86a0d",
+  "files": [],
+  "subMetas": {
+    "35ab5": {
+      "importer": "gltf-mesh",
+      "uuid": "f2c31441-8e91-47de-a806-20b714b86a0d@35ab5",
+      "displayName": "",
+      "id": "35ab5",
+      "name": "snowman.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 607
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "f2c31441-8e91-47de-a806-20b714b86a0d@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "f2c31441-8e91-47de-a806-20b714b86a0d@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5344a": {
+      "importer": "gltf-material",
+      "uuid": "f2c31441-8e91-47de-a806-20b714b86a0d@5344a",
+      "displayName": "",
+      "id": "5344a",
+      "name": "47 BLUE-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "f2c31441-8e91-47de-a806-20b714b86a0d@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cc236": {
+      "importer": "gltf-scene",
+      "uuid": "f2c31441-8e91-47de-a806-20b714b86a0d@cc236",
+      "displayName": "",
+      "id": "cc236",
+      "name": "snowman.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f2c31441-8e91-47de-a806-20b714b86a0d@35ab5"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f2c31441-8e91-47de-a806-20b714b86a0d@9f402",
+        "f2c31441-8e91-47de-a806-20b714b86a0d@3759b",
+        "f2c31441-8e91-47de-a806-20b714b86a0d@5344a",
+        "f2c31441-8e91-47de-a806-20b714b86a0d@d9c22"
+      ],
+      "scenes": [
+        "f2c31441-8e91-47de-a806-20b714b86a0d@cc236"
+      ]
+    }
+  }
+}

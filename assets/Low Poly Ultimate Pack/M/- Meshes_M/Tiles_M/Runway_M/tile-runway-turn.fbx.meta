@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0c64869b-2bfd-41b6-b3a9-7d579b212629",
+  "files": [],
+  "subMetas": {
+    "15ee4": {
+      "importer": "gltf-mesh",
+      "uuid": "0c64869b-2bfd-41b6-b3a9-7d579b212629@15ee4",
+      "displayName": "",
+      "id": "15ee4",
+      "name": "tile-runway-turn.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "0c64869b-2bfd-41b6-b3a9-7d579b212629@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "0c64869b-2bfd-41b6-b3a9-7d579b212629@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "0c64869b-2bfd-41b6-b3a9-7d579b212629@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "0c64869b-2bfd-41b6-b3a9-7d579b212629@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "97dbe": {
+      "importer": "gltf-scene",
+      "uuid": "0c64869b-2bfd-41b6-b3a9-7d579b212629@97dbe",
+      "displayName": "",
+      "id": "97dbe",
+      "name": "tile-runway-turn.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0c64869b-2bfd-41b6-b3a9-7d579b212629@15ee4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0c64869b-2bfd-41b6-b3a9-7d579b212629@d8a54",
+        "0c64869b-2bfd-41b6-b3a9-7d579b212629@c9bdb",
+        "0c64869b-2bfd-41b6-b3a9-7d579b212629@b3d93",
+        "0c64869b-2bfd-41b6-b3a9-7d579b212629@780be"
+      ],
+      "scenes": [
+        "0c64869b-2bfd-41b6-b3a9-7d579b212629@97dbe"
+      ]
+    }
+  }
+}

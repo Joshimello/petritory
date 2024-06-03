@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f46ca1bc-6461-4deb-a068-925699d78851",
+  "files": [],
+  "subMetas": {
+    "f3043": {
+      "importer": "gltf-mesh",
+      "uuid": "f46ca1bc-6461-4deb-a068-925699d78851@f3043",
+      "displayName": "",
+      "id": "f3043",
+      "name": "bridge-rail.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 340
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f46ca1bc-6461-4deb-a068-925699d78851@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d524b": {
+      "importer": "gltf-scene",
+      "uuid": "f46ca1bc-6461-4deb-a068-925699d78851@d524b",
+      "displayName": "",
+      "id": "d524b",
+      "name": "bridge-rail.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f46ca1bc-6461-4deb-a068-925699d78851@f3043"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f46ca1bc-6461-4deb-a068-925699d78851@ccd45"
+      ],
+      "scenes": [
+        "f46ca1bc-6461-4deb-a068-925699d78851@d524b"
+      ]
+    }
+  }
+}

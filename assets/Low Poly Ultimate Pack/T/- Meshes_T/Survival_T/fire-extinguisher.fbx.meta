@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "82c17ec4-6da8-421a-83f5-3889a4b98d56",
+  "files": [],
+  "subMetas": {
+    "36539": {
+      "importer": "gltf-scene",
+      "uuid": "82c17ec4-6da8-421a-83f5-3889a4b98d56@36539",
+      "displayName": "",
+      "id": "36539",
+      "name": "fire-extinguisher.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "581ce": {
+      "importer": "gltf-mesh",
+      "uuid": "82c17ec4-6da8-421a-83f5-3889a4b98d56@581ce",
+      "displayName": "",
+      "id": "581ce",
+      "name": "fire-extinguisher.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "82c17ec4-6da8-421a-83f5-3889a4b98d56@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "82c17ec4-6da8-421a-83f5-3889a4b98d56@581ce"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "82c17ec4-6da8-421a-83f5-3889a4b98d56@ccd45"
+      ],
+      "scenes": [
+        "82c17ec4-6da8-421a-83f5-3889a4b98d56@36539"
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df",
+  "files": [],
+  "subMetas": {
+    "7589f": {
+      "importer": "gltf-mesh",
+      "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df@7589f",
+      "displayName": "",
+      "id": "7589f",
+      "name": "woman-casual-pants_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 396
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2f69": {
+      "importer": "gltf-material",
+      "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df@e2f69",
+      "displayName": "",
+      "id": "e2f69",
+      "name": "41 BLUE-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3d08a": {
+      "importer": "gltf-scene",
+      "uuid": "abca7f58-ab15-462f-87b1-6ea4c5a485df@3d08a",
+      "displayName": "",
+      "id": "3d08a",
+      "name": "woman-casual-pants_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "abca7f58-ab15-462f-87b1-6ea4c5a485df@7589f"
+      ],
+      "skeletons": [
+        "abca7f58-ab15-462f-87b1-6ea4c5a485df@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "abca7f58-ab15-462f-87b1-6ea4c5a485df@4276f",
+        "abca7f58-ab15-462f-87b1-6ea4c5a485df@76e16",
+        "abca7f58-ab15-462f-87b1-6ea4c5a485df@eafeb",
+        "abca7f58-ab15-462f-87b1-6ea4c5a485df@e79de",
+        "abca7f58-ab15-462f-87b1-6ea4c5a485df@e2f69"
+      ],
+      "scenes": [
+        "abca7f58-ab15-462f-87b1-6ea4c5a485df@3d08a"
+      ]
+    }
+  }
+}

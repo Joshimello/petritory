@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0597fed3-fd06-44b1-95c5-4d68cccaf20b",
+  "files": [],
+  "subMetas": {
+    "48900": {
+      "importer": "gltf-scene",
+      "uuid": "0597fed3-fd06-44b1-95c5-4d68cccaf20b@48900",
+      "displayName": "",
+      "id": "48900",
+      "name": "bike-stand.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f93ca": {
+      "importer": "gltf-mesh",
+      "uuid": "0597fed3-fd06-44b1-95c5-4d68cccaf20b@f93ca",
+      "displayName": "",
+      "id": "f93ca",
+      "name": "bike-stand.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0597fed3-fd06-44b1-95c5-4d68cccaf20b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0597fed3-fd06-44b1-95c5-4d68cccaf20b@f93ca"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0597fed3-fd06-44b1-95c5-4d68cccaf20b@ccd45"
+      ],
+      "scenes": [
+        "0597fed3-fd06-44b1-95c5-4d68cccaf20b@48900"
+      ]
+    }
+  }
+}

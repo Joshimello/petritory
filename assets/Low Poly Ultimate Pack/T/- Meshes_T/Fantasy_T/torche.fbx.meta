@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "af38965e-e0df-4a00-84f8-3127d4a9d3ba",
+  "files": [],
+  "subMetas": {
+    "3d8a2": {
+      "importer": "gltf-mesh",
+      "uuid": "af38965e-e0df-4a00-84f8-3127d4a9d3ba@3d8a2",
+      "displayName": "",
+      "id": "3d8a2",
+      "name": "torche.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "af38965e-e0df-4a00-84f8-3127d4a9d3ba@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "021ce": {
+      "importer": "gltf-scene",
+      "uuid": "af38965e-e0df-4a00-84f8-3127d4a9d3ba@021ce",
+      "displayName": "",
+      "id": "021ce",
+      "name": "torche.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "af38965e-e0df-4a00-84f8-3127d4a9d3ba@3d8a2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "af38965e-e0df-4a00-84f8-3127d4a9d3ba@ccd45"
+      ],
+      "scenes": [
+        "af38965e-e0df-4a00-84f8-3127d4a9d3ba@021ce"
+      ]
+    }
+  }
+}

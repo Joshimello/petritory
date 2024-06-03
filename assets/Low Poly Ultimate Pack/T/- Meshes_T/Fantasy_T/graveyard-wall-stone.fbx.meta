@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b2043113-6153-4b2c-9c5d-4e3bc747c66f",
+  "files": [],
+  "subMetas": {
+    "a0096": {
+      "importer": "gltf-mesh",
+      "uuid": "b2043113-6153-4b2c-9c5d-4e3bc747c66f@a0096",
+      "displayName": "",
+      "id": "a0096",
+      "name": "graveyard-wall-stone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 467
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b2043113-6153-4b2c-9c5d-4e3bc747c66f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "01dcd": {
+      "importer": "gltf-scene",
+      "uuid": "b2043113-6153-4b2c-9c5d-4e3bc747c66f@01dcd",
+      "displayName": "",
+      "id": "01dcd",
+      "name": "graveyard-wall-stone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b2043113-6153-4b2c-9c5d-4e3bc747c66f@a0096"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b2043113-6153-4b2c-9c5d-4e3bc747c66f@ccd45"
+      ],
+      "scenes": [
+        "b2043113-6153-4b2c-9c5d-4e3bc747c66f@01dcd"
+      ]
+    }
+  }
+}

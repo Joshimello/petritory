@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "135745fe-df3f-4238-8a18-6f04cca62e31",
+  "files": [],
+  "subMetas": {
+    "ae531": {
+      "importer": "gltf-mesh",
+      "uuid": "135745fe-df3f-4238-8a18-6f04cca62e31@ae531",
+      "displayName": "",
+      "id": "ae531",
+      "name": "door-garage.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "135745fe-df3f-4238-8a18-6f04cca62e31@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "efef5": {
+      "importer": "gltf-scene",
+      "uuid": "135745fe-df3f-4238-8a18-6f04cca62e31@efef5",
+      "displayName": "",
+      "id": "efef5",
+      "name": "door-garage.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "135745fe-df3f-4238-8a18-6f04cca62e31@ae531"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "135745fe-df3f-4238-8a18-6f04cca62e31@ccd45"
+      ],
+      "scenes": [
+        "135745fe-df3f-4238-8a18-6f04cca62e31@efef5"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ceedd224-37ba-4258-a9a8-c89db1c4a7a2",
+  "files": [],
+  "subMetas": {
+    "60750": {
+      "importer": "gltf-scene",
+      "uuid": "ceedd224-37ba-4258-a9a8-c89db1c4a7a2@60750",
+      "displayName": "",
+      "id": "60750",
+      "name": "castle-japan.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "38d49": {
+      "importer": "gltf-mesh",
+      "uuid": "ceedd224-37ba-4258-a9a8-c89db1c4a7a2@38d49",
+      "displayName": "",
+      "id": "38d49",
+      "name": "castle-japan.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3706
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ceedd224-37ba-4258-a9a8-c89db1c4a7a2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ceedd224-37ba-4258-a9a8-c89db1c4a7a2@38d49"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ceedd224-37ba-4258-a9a8-c89db1c4a7a2@ccd45"
+      ],
+      "scenes": [
+        "ceedd224-37ba-4258-a9a8-c89db1c4a7a2@60750"
+      ]
+    }
+  }
+}

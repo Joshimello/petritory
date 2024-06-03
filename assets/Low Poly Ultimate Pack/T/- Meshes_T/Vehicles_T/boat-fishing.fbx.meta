@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "121056fd-536d-4fc5-bf81-426b8d04b62d",
+  "files": [],
+  "subMetas": {
+    "2f69a": {
+      "importer": "gltf-mesh",
+      "uuid": "121056fd-536d-4fc5-bf81-426b8d04b62d@2f69a",
+      "displayName": "",
+      "id": "2f69a",
+      "name": "boat-fishing.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1062
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "121056fd-536d-4fc5-bf81-426b8d04b62d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ef9da": {
+      "importer": "gltf-scene",
+      "uuid": "121056fd-536d-4fc5-bf81-426b8d04b62d@ef9da",
+      "displayName": "",
+      "id": "ef9da",
+      "name": "boat-fishing.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "121056fd-536d-4fc5-bf81-426b8d04b62d@2f69a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "121056fd-536d-4fc5-bf81-426b8d04b62d@ccd45"
+      ],
+      "scenes": [
+        "121056fd-536d-4fc5-bf81-426b8d04b62d@ef9da"
+      ]
+    }
+  }
+}

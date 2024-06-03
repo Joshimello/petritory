@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c0107fae-d28f-4eca-9d55-a8d3e5c52427",
+  "files": [],
+  "subMetas": {
+    "98fbf": {
+      "importer": "gltf-mesh",
+      "uuid": "c0107fae-d28f-4eca-9d55-a8d3e5c52427@98fbf",
+      "displayName": "",
+      "id": "98fbf",
+      "name": "bungalov.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c0107fae-d28f-4eca-9d55-a8d3e5c52427@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "81df3": {
+      "importer": "gltf-scene",
+      "uuid": "c0107fae-d28f-4eca-9d55-a8d3e5c52427@81df3",
+      "displayName": "",
+      "id": "81df3",
+      "name": "bungalov.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c0107fae-d28f-4eca-9d55-a8d3e5c52427@98fbf"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c0107fae-d28f-4eca-9d55-a8d3e5c52427@ccd45"
+      ],
+      "scenes": [
+        "c0107fae-d28f-4eca-9d55-a8d3e5c52427@81df3"
+      ]
+    }
+  }
+}

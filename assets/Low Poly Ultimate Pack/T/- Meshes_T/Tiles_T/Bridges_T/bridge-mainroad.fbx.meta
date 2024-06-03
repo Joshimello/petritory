@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5ca754c0-8661-4a5a-a5b7-0290c129983d",
+  "files": [],
+  "subMetas": {
+    "18658": {
+      "importer": "gltf-scene",
+      "uuid": "5ca754c0-8661-4a5a-a5b7-0290c129983d@18658",
+      "displayName": "",
+      "id": "18658",
+      "name": "bridge-mainroad.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6144d": {
+      "importer": "gltf-mesh",
+      "uuid": "5ca754c0-8661-4a5a-a5b7-0290c129983d@6144d",
+      "displayName": "",
+      "id": "6144d",
+      "name": "bridge-mainroad.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "5ca754c0-8661-4a5a-a5b7-0290c129983d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5ca754c0-8661-4a5a-a5b7-0290c129983d@6144d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5ca754c0-8661-4a5a-a5b7-0290c129983d@ccd45"
+      ],
+      "scenes": [
+        "5ca754c0-8661-4a5a-a5b7-0290c129983d@18658"
+      ]
+    }
+  }
+}

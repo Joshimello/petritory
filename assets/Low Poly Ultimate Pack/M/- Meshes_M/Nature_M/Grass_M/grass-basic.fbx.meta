@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2db4615a-962b-440d-8080-201fb7b0f53c",
+  "files": [],
+  "subMetas": {
+    "789ff": {
+      "importer": "gltf-mesh",
+      "uuid": "2db4615a-962b-440d-8080-201fb7b0f53c@789ff",
+      "displayName": "",
+      "id": "789ff",
+      "name": "grass-basic.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "2db4615a-962b-440d-8080-201fb7b0f53c@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6940b": {
+      "importer": "gltf-scene",
+      "uuid": "2db4615a-962b-440d-8080-201fb7b0f53c@6940b",
+      "displayName": "",
+      "id": "6940b",
+      "name": "grass-basic.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2db4615a-962b-440d-8080-201fb7b0f53c@789ff"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2db4615a-962b-440d-8080-201fb7b0f53c@c9bdb"
+      ],
+      "scenes": [
+        "2db4615a-962b-440d-8080-201fb7b0f53c@6940b"
+      ]
+    }
+  }
+}

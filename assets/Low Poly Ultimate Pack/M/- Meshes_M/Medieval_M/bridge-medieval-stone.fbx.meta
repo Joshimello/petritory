@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "69ac5a73-3da8-410f-bcbe-365ad7feaa53",
+  "files": [],
+  "subMetas": {
+    "92036": {
+      "importer": "gltf-scene",
+      "uuid": "69ac5a73-3da8-410f-bcbe-365ad7feaa53@92036",
+      "displayName": "",
+      "id": "92036",
+      "name": "bridge-medieval-stone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f7ce4": {
+      "importer": "gltf-mesh",
+      "uuid": "69ac5a73-3da8-410f-bcbe-365ad7feaa53@f7ce4",
+      "displayName": "",
+      "id": "f7ce4",
+      "name": "bridge-medieval_stone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "69ac5a73-3da8-410f-bcbe-365ad7feaa53@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "69ac5a73-3da8-410f-bcbe-365ad7feaa53@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "69ac5a73-3da8-410f-bcbe-365ad7feaa53@f7ce4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "69ac5a73-3da8-410f-bcbe-365ad7feaa53@ee087",
+        "69ac5a73-3da8-410f-bcbe-365ad7feaa53@e3080"
+      ],
+      "scenes": [
+        "69ac5a73-3da8-410f-bcbe-365ad7feaa53@92036"
+      ]
+    }
+  }
+}

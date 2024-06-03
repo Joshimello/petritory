@@ -1,0 +1,267 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8",
+  "files": [],
+  "subMetas": {
+    "aa1b6": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@aa1b6",
+      "displayName": "",
+      "id": "aa1b6",
+      "name": "ferris-wheel-main.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 704
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b393a": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@b393a",
+      "displayName": "",
+      "id": "b393a",
+      "name": "ferris-wheel-stand.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 866
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1ee08": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@1ee08",
+      "displayName": "",
+      "id": "1ee08",
+      "name": "ferris-wheel-gondola1.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d014": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@2d014",
+      "displayName": "",
+      "id": "2d014",
+      "name": "ferris-wheel-gondola2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b9cb9": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@b9cb9",
+      "displayName": "",
+      "id": "b9cb9",
+      "name": "ferris-wheel-gondola8.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aab13": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@aab13",
+      "displayName": "",
+      "id": "aab13",
+      "name": "ferris-wheel-gondola4.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b2fb7": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@b2fb7",
+      "displayName": "",
+      "id": "b2fb7",
+      "name": "ferris-wheel-gondola6.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bf632": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@bf632",
+      "displayName": "",
+      "id": "bf632",
+      "name": "ferris-wheel-gondola5.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "02d63": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@02d63",
+      "displayName": "",
+      "id": "02d63",
+      "name": "ferris-wheel-gondola3.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f82d": {
+      "importer": "gltf-mesh",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@5f82d",
+      "displayName": "",
+      "id": "5f82d",
+      "name": "ferris-wheel-gondola7.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 428
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4a528": {
+      "importer": "gltf-scene",
+      "uuid": "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@4a528",
+      "displayName": "",
+      "id": "4a528",
+      "name": "ferris-wheel.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@aa1b6",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@b393a",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@1ee08",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@2d014",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@b9cb9",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@aab13",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@b2fb7",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@bf632",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@02d63",
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@5f82d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@ccd45"
+      ],
+      "scenes": [
+        "2eaea311-10a2-44e4-b6a4-fd0ff525abe8@4a528"
+      ]
+    }
+  }
+}

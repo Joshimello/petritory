@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1cbc4156-be00-451d-81a5-b9d27a17e27d",
+  "files": [],
+  "subMetas": {
+    "ad4fb": {
+      "importer": "gltf-mesh",
+      "uuid": "1cbc4156-be00-451d-81a5-b9d27a17e27d@ad4fb",
+      "displayName": "",
+      "id": "ad4fb",
+      "name": "shed-dog.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 322
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "1cbc4156-be00-451d-81a5-b9d27a17e27d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e009d": {
+      "importer": "gltf-scene",
+      "uuid": "1cbc4156-be00-451d-81a5-b9d27a17e27d@e009d",
+      "displayName": "",
+      "id": "e009d",
+      "name": "shed-dog.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1cbc4156-be00-451d-81a5-b9d27a17e27d@ad4fb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1cbc4156-be00-451d-81a5-b9d27a17e27d@ccd45"
+      ],
+      "scenes": [
+        "1cbc4156-be00-451d-81a5-b9d27a17e27d@e009d"
+      ]
+    }
+  }
+}

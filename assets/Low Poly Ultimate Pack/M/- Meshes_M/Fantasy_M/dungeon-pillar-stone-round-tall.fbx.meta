@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85",
+  "files": [],
+  "subMetas": {
+    "f8c38": {
+      "importer": "gltf-mesh",
+      "uuid": "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85@f8c38",
+      "displayName": "",
+      "id": "f8c38",
+      "name": "dungeon-pillar-stone-round-tall.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c33c4": {
+      "importer": "gltf-scene",
+      "uuid": "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85@c33c4",
+      "displayName": "",
+      "id": "c33c4",
+      "name": "dungeon-pillar-stone-round-tall.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85@f8c38"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85@ee087",
+        "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85@e3080"
+      ],
+      "scenes": [
+        "ed5e49bb-966b-4ff7-a5dc-d4407bd1bd85@c33c4"
+      ]
+    }
+  }
+}

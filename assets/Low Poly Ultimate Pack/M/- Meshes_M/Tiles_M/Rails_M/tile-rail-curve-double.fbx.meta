@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "970fbbdf-549a-4995-8182-07e782aa8504",
+  "files": [],
+  "subMetas": {
+    "a8e78": {
+      "importer": "gltf-mesh",
+      "uuid": "970fbbdf-549a-4995-8182-07e782aa8504@a8e78",
+      "displayName": "",
+      "id": "a8e78",
+      "name": "tile-rail-curve-double.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 796
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "970fbbdf-549a-4995-8182-07e782aa8504@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "970fbbdf-549a-4995-8182-07e782aa8504@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "970fbbdf-549a-4995-8182-07e782aa8504@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "970fbbdf-549a-4995-8182-07e782aa8504@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "970fbbdf-549a-4995-8182-07e782aa8504@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6183c": {
+      "importer": "gltf-scene",
+      "uuid": "970fbbdf-549a-4995-8182-07e782aa8504@6183c",
+      "displayName": "",
+      "id": "6183c",
+      "name": "tile-rail-curve-double.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "970fbbdf-549a-4995-8182-07e782aa8504@a8e78"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "970fbbdf-549a-4995-8182-07e782aa8504@7441f",
+        "970fbbdf-549a-4995-8182-07e782aa8504@c9bdb",
+        "970fbbdf-549a-4995-8182-07e782aa8504@e3080",
+        "970fbbdf-549a-4995-8182-07e782aa8504@ee087",
+        "970fbbdf-549a-4995-8182-07e782aa8504@d8a54"
+      ],
+      "scenes": [
+        "970fbbdf-549a-4995-8182-07e782aa8504@6183c"
+      ]
+    }
+  }
+}

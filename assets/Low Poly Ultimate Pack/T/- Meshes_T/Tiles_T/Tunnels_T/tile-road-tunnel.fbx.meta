@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "395623a8-2256-4772-8dd9-0870c1394da4",
+  "files": [],
+  "subMetas": {
+    "a79be": {
+      "importer": "gltf-mesh",
+      "uuid": "395623a8-2256-4772-8dd9-0870c1394da4@a79be",
+      "displayName": "",
+      "id": "a79be",
+      "name": "tile-road-tunnel.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 102
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "395623a8-2256-4772-8dd9-0870c1394da4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3dfa7": {
+      "importer": "gltf-scene",
+      "uuid": "395623a8-2256-4772-8dd9-0870c1394da4@3dfa7",
+      "displayName": "",
+      "id": "3dfa7",
+      "name": "tile-road-tunnel.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "395623a8-2256-4772-8dd9-0870c1394da4@a79be"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "395623a8-2256-4772-8dd9-0870c1394da4@ccd45"
+      ],
+      "scenes": [
+        "395623a8-2256-4772-8dd9-0870c1394da4@3dfa7"
+      ]
+    }
+  }
+}

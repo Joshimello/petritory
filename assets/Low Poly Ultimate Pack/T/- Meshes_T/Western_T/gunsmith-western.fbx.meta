@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c0a706b9-351c-4492-8e8f-6af2500e8c0e",
+  "files": [],
+  "subMetas": {
+    "d720e": {
+      "importer": "gltf-mesh",
+      "uuid": "c0a706b9-351c-4492-8e8f-6af2500e8c0e@d720e",
+      "displayName": "",
+      "id": "d720e",
+      "name": "gunsmith-western.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 744
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c0a706b9-351c-4492-8e8f-6af2500e8c0e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f58cb": {
+      "importer": "gltf-scene",
+      "uuid": "c0a706b9-351c-4492-8e8f-6af2500e8c0e@f58cb",
+      "displayName": "",
+      "id": "f58cb",
+      "name": "gunsmith-western.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c0a706b9-351c-4492-8e8f-6af2500e8c0e@d720e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c0a706b9-351c-4492-8e8f-6af2500e8c0e@ccd45"
+      ],
+      "scenes": [
+        "c0a706b9-351c-4492-8e8f-6af2500e8c0e@f58cb"
+      ]
+    }
+  }
+}

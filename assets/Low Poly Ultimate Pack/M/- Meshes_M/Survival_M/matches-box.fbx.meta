@@ -1,0 +1,183 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f",
+  "files": [],
+  "subMetas": {
+    "aa20c": {
+      "importer": "gltf-mesh",
+      "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@aa20c",
+      "displayName": "",
+      "id": "aa20c",
+      "name": "matches.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9b6a": {
+      "importer": "gltf-mesh",
+      "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@d9b6a",
+      "displayName": "",
+      "id": "d9b6a",
+      "name": "matches-box-cover.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40db3": {
+      "importer": "gltf-material",
+      "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@40db3",
+      "displayName": "",
+      "id": "40db3",
+      "name": "25 RED-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c57b": {
+      "importer": "gltf-scene",
+      "uuid": "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@4c57b",
+      "displayName": "",
+      "id": "4c57b",
+      "name": "matches-box.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@aa20c",
+        "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@d9b6a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@40db3",
+        "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@7564b",
+        "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@76e16",
+        "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@d8a54",
+        "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@1a94b"
+      ],
+      "scenes": [
+        "a2baa34f-b6d5-4fc3-964c-09b7a9881c5f@4c57b"
+      ]
+    }
+  }
+}

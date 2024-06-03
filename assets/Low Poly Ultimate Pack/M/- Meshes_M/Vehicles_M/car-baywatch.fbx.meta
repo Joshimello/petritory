@@ -1,0 +1,257 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b059b": {
+      "importer": "gltf-mesh",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@b059b",
+      "displayName": "",
+      "id": "b059b",
+      "name": "car-baywatch-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 664
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e5922": {
+      "importer": "gltf-mesh",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@e5922",
+      "displayName": "",
+      "id": "e5922",
+      "name": "car-baywatch-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a595b": {
+      "importer": "gltf-mesh",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@a595b",
+      "displayName": "",
+      "id": "a595b",
+      "name": "car-baywatch-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "04c5b": {
+      "importer": "gltf-mesh",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@04c5b",
+      "displayName": "",
+      "id": "04c5b",
+      "name": "car-baywatch-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5ba48": {
+      "importer": "gltf-mesh",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@5ba48",
+      "displayName": "",
+      "id": "5ba48",
+      "name": "car-baywatch-wheelFrontRight.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "32d03": {
+      "importer": "gltf-scene",
+      "uuid": "7903c36d-6657-418a-b717-2e2d8295a6c4@32d03",
+      "displayName": "",
+      "id": "32d03",
+      "name": "car-baywatch.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@b059b",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@e5922",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@a595b",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@04c5b",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@5ba48"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@17976",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@1a94b",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@fc633",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@e3080",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@780be",
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@3759b"
+      ],
+      "scenes": [
+        "7903c36d-6657-418a-b717-2e2d8295a6c4@32d03"
+      ]
+    }
+  }
+}

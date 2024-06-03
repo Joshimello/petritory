@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3",
+  "files": [],
+  "subMetas": {
+    "94689": {
+      "importer": "gltf-scene",
+      "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@94689",
+      "displayName": "",
+      "id": "94689",
+      "name": "train-station-platform-stairs.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c382c": {
+      "importer": "gltf-mesh",
+      "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@c382c",
+      "displayName": "",
+      "id": "c382c",
+      "name": "train-station-platform-stairs.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 962
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@c382c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@3759b",
+        "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@e3080",
+        "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@fc633",
+        "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@a33b3",
+        "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@780be",
+        "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@70f6b"
+      ],
+      "scenes": [
+        "930cf5b7-fab0-41e4-aa60-9490ba1bf5f3@94689"
+      ]
+    }
+  }
+}

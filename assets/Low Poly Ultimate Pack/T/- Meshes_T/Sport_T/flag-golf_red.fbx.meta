@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "38aab004-d634-463d-838e-45317c113f2f",
+  "files": [],
+  "subMetas": {
+    "98ab5": {
+      "importer": "gltf-mesh",
+      "uuid": "38aab004-d634-463d-838e-45317c113f2f@98ab5",
+      "displayName": "",
+      "id": "98ab5",
+      "name": "flag-golf_red.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 98
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "38aab004-d634-463d-838e-45317c113f2f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe99c": {
+      "importer": "gltf-scene",
+      "uuid": "38aab004-d634-463d-838e-45317c113f2f@fe99c",
+      "displayName": "",
+      "id": "fe99c",
+      "name": "flag-golf_red.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "38aab004-d634-463d-838e-45317c113f2f@98ab5"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "38aab004-d634-463d-838e-45317c113f2f@ccd45"
+      ],
+      "scenes": [
+        "38aab004-d634-463d-838e-45317c113f2f@fe99c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "841a556a-204b-4f77-9792-c9f08ca556de",
+  "files": [],
+  "subMetas": {
+    "1efdc": {
+      "importer": "gltf-mesh",
+      "uuid": "841a556a-204b-4f77-9792-c9f08ca556de@1efdc",
+      "displayName": "",
+      "id": "1efdc",
+      "name": "grass-clumb.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 42
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "841a556a-204b-4f77-9792-c9f08ca556de@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b722a": {
+      "importer": "gltf-scene",
+      "uuid": "841a556a-204b-4f77-9792-c9f08ca556de@b722a",
+      "displayName": "",
+      "id": "b722a",
+      "name": "grass-clumb.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "841a556a-204b-4f77-9792-c9f08ca556de@1efdc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "841a556a-204b-4f77-9792-c9f08ca556de@c9bdb"
+      ],
+      "scenes": [
+        "841a556a-204b-4f77-9792-c9f08ca556de@b722a"
+      ]
+    }
+  }
+}

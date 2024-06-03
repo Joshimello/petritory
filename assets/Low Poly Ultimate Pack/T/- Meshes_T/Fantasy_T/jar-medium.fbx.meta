@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "36e169be-372a-4819-9931-936723730273",
+  "files": [],
+  "subMetas": {
+    "d4e02": {
+      "importer": "gltf-mesh",
+      "uuid": "36e169be-372a-4819-9931-936723730273@d4e02",
+      "displayName": "",
+      "id": "d4e02",
+      "name": "jar-medium.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 110
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "36e169be-372a-4819-9931-936723730273@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c40ea": {
+      "importer": "gltf-scene",
+      "uuid": "36e169be-372a-4819-9931-936723730273@c40ea",
+      "displayName": "",
+      "id": "c40ea",
+      "name": "jar-medium.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "36e169be-372a-4819-9931-936723730273@d4e02"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "36e169be-372a-4819-9931-936723730273@ccd45"
+      ],
+      "scenes": [
+        "36e169be-372a-4819-9931-936723730273@c40ea"
+      ]
+    }
+  }
+}

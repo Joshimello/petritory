@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ccaef5b4-adee-47fe-a9e0-621fad7ab309",
+  "files": [],
+  "subMetas": {
+    "da31d": {
+      "importer": "gltf-mesh",
+      "uuid": "ccaef5b4-adee-47fe-a9e0-621fad7ab309@da31d",
+      "displayName": "",
+      "id": "da31d",
+      "name": "cannon-wagon.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1254
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ccaef5b4-adee-47fe-a9e0-621fad7ab309@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2729f": {
+      "importer": "gltf-scene",
+      "uuid": "ccaef5b4-adee-47fe-a9e0-621fad7ab309@2729f",
+      "displayName": "",
+      "id": "2729f",
+      "name": "cannon-wagon.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ccaef5b4-adee-47fe-a9e0-621fad7ab309@da31d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ccaef5b4-adee-47fe-a9e0-621fad7ab309@ccd45"
+      ],
+      "scenes": [
+        "ccaef5b4-adee-47fe-a9e0-621fad7ab309@2729f"
+      ]
+    }
+  }
+}

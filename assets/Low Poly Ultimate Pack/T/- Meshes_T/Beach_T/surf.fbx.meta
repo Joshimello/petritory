@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d5b373c3-3ba6-475c-a83b-7eaba3f66cea",
+  "files": [],
+  "subMetas": {
+    "be138": {
+      "importer": "gltf-mesh",
+      "uuid": "d5b373c3-3ba6-475c-a83b-7eaba3f66cea@be138",
+      "displayName": "",
+      "id": "be138",
+      "name": "surf.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 110
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d5b373c3-3ba6-475c-a83b-7eaba3f66cea@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8218a": {
+      "importer": "gltf-scene",
+      "uuid": "d5b373c3-3ba6-475c-a83b-7eaba3f66cea@8218a",
+      "displayName": "",
+      "id": "8218a",
+      "name": "surf.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d5b373c3-3ba6-475c-a83b-7eaba3f66cea@be138"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d5b373c3-3ba6-475c-a83b-7eaba3f66cea@ccd45"
+      ],
+      "scenes": [
+        "d5b373c3-3ba6-475c-a83b-7eaba3f66cea@8218a"
+      ]
+    }
+  }
+}

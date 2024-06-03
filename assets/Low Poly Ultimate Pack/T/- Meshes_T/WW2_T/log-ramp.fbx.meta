@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2e2b3844-1246-4f94-8356-d6439283db6e",
+  "files": [],
+  "subMetas": {
+    "9e30e": {
+      "importer": "gltf-mesh",
+      "uuid": "2e2b3844-1246-4f94-8356-d6439283db6e@9e30e",
+      "displayName": "",
+      "id": "9e30e",
+      "name": "log-ramp.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2e2b3844-1246-4f94-8356-d6439283db6e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0e3ad": {
+      "importer": "gltf-scene",
+      "uuid": "2e2b3844-1246-4f94-8356-d6439283db6e@0e3ad",
+      "displayName": "",
+      "id": "0e3ad",
+      "name": "log-ramp.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2e2b3844-1246-4f94-8356-d6439283db6e@9e30e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2e2b3844-1246-4f94-8356-d6439283db6e@ccd45"
+      ],
+      "scenes": [
+        "2e2b3844-1246-4f94-8356-d6439283db6e@0e3ad"
+      ]
+    }
+  }
+}

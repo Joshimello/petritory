@@ -1,0 +1,149 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7b05a9af-8067-4af8-9b5e-a055a4d49f8f",
+  "files": [],
+  "subMetas": {
+    "30179": {
+      "importer": "gltf-material",
+      "uuid": "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@30179",
+      "displayName": "",
+      "id": "30179",
+      "name": "33 GREEN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "447e2": {
+      "importer": "gltf-mesh",
+      "uuid": "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@447e2",
+      "displayName": "",
+      "id": "447e2",
+      "name": "man-soldier-special-ge_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 522
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8b86d": {
+      "importer": "gltf-scene",
+      "uuid": "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@8b86d",
+      "displayName": "",
+      "id": "8b86d",
+      "name": "man-soldier-special-ge_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@447e2"
+      ],
+      "skeletons": [
+        "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@4276f",
+        "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@3759b",
+        "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@30179"
+      ],
+      "scenes": [
+        "7b05a9af-8067-4af8-9b5e-a055a4d49f8f@8b86d"
+      ]
+    }
+  }
+}

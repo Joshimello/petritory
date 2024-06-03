@@ -1,0 +1,258 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b",
+  "files": [
+    "__original-animation-0.cconb"
+  ],
+  "subMetas": {
+    "4d78c": {
+      "importer": "gltf-mesh",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@4d78c",
+      "displayName": "",
+      "id": "4d78c",
+      "name": "girl-winter_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 464
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5d485": {
+      "importer": "gltf-animation",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@5d485",
+      "displayName": "",
+      "id": "5d485",
+      "name": "Models : M.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.9666666388511658
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "537af": {
+      "importer": "gltf-material",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@537af",
+      "displayName": "",
+      "id": "537af",
+      "name": "52 PINK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2e50d": {
+      "importer": "gltf-material",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@2e50d",
+      "displayName": "",
+      "id": "2e50d",
+      "name": "53 PINK-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f099a": {
+      "importer": "gltf-material",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@f099a",
+      "displayName": "",
+      "id": "f099a",
+      "name": "9 BROWN-DARKEST.001.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a8b8d": {
+      "importer": "gltf-material",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@a8b8d",
+      "displayName": "",
+      "id": "a8b8d",
+      "name": "51 PINK-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a3b16": {
+      "importer": "gltf-scene",
+      "uuid": "1b376514-6786-499a-8d4d-1eaef138ef1b@a3b16",
+      "displayName": "",
+      "id": "a3b16",
+      "name": "girl-winter_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "animationImportSettings": [
+      {
+        "name": "Models : M",
+        "duration": 0.9666666388511658,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Models : M",
+            "from": 0,
+            "to": 0.9666666388511658,
+            "wrapMode": 2,
+            "previousId": "5d485"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@4d78c"
+      ],
+      "skeletons": [
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@537af",
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@4276f",
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@e79de",
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@2e50d",
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@f099a",
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@76e16",
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@a8b8d"
+      ],
+      "scenes": [
+        "1b376514-6786-499a-8d4d-1eaef138ef1b@a3b16"
+      ]
+    }
+  }
+}

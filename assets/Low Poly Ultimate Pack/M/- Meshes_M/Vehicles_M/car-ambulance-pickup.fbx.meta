@@ -1,0 +1,291 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "35210": {
+      "importer": "gltf-mesh",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@35210",
+      "displayName": "",
+      "id": "35210",
+      "name": "car-ambulance-pickup-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f298": {
+      "importer": "gltf-mesh",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@4f298",
+      "displayName": "",
+      "id": "4f298",
+      "name": "car-ambulance-pickup-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 790
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "02dbb": {
+      "importer": "gltf-mesh",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@02dbb",
+      "displayName": "",
+      "id": "02dbb",
+      "name": "car-ambulance-pickup-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a270e": {
+      "importer": "gltf-mesh",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@a270e",
+      "displayName": "",
+      "id": "a270e",
+      "name": "car-ambulance-pickup-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a6145": {
+      "importer": "gltf-mesh",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@a6145",
+      "displayName": "",
+      "id": "a6145",
+      "name": "car-ambulance-pickup-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3a4a": {
+      "importer": "gltf-material",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@b3a4a",
+      "displayName": "",
+      "id": "b3a4a",
+      "name": "60 EMISSION-RED.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e9452": {
+      "importer": "gltf-scene",
+      "uuid": "9a1a7fa5-448c-4459-9ca1-2239acd7465c@e9452",
+      "displayName": "",
+      "id": "e9452",
+      "name": "car-ambulance-pickup.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@4f298",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@02dbb",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@a270e",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@a6145",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@35210"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@3759b",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@e3080",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@2cb9c",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@1a94b",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@17976",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@fc633",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@b3a4a",
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@c9bb8"
+      ],
+      "scenes": [
+        "9a1a7fa5-448c-4459-9ca1-2239acd7465c@e9452"
+      ]
+    }
+  }
+}

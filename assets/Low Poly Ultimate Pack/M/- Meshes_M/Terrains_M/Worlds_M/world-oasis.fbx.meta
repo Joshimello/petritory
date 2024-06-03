@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "76bd652b-b7b2-482a-a968-e834242ce2ba",
+  "files": [],
+  "subMetas": {
+    "71e86": {
+      "importer": "gltf-mesh",
+      "uuid": "76bd652b-b7b2-482a-a968-e834242ce2ba@71e86",
+      "displayName": "",
+      "id": "71e86",
+      "name": "world-oasis.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 367
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea210": {
+      "importer": "gltf-material",
+      "uuid": "76bd652b-b7b2-482a-a968-e834242ce2ba@ea210",
+      "displayName": "",
+      "id": "ea210",
+      "name": "29 ORANGE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "76bd652b-b7b2-482a-a968-e834242ce2ba@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "675ff": {
+      "importer": "gltf-material",
+      "uuid": "76bd652b-b7b2-482a-a968-e834242ce2ba@675ff",
+      "displayName": "",
+      "id": "675ff",
+      "name": "35 GREEN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b49bc": {
+      "importer": "gltf-material",
+      "uuid": "76bd652b-b7b2-482a-a968-e834242ce2ba@b49bc",
+      "displayName": "",
+      "id": "b49bc",
+      "name": "48 TRANSPARENT-BLUE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6a372": {
+      "importer": "gltf-scene",
+      "uuid": "76bd652b-b7b2-482a-a968-e834242ce2ba@6a372",
+      "displayName": "",
+      "id": "6a372",
+      "name": "world-oasis.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "76bd652b-b7b2-482a-a968-e834242ce2ba@71e86"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "76bd652b-b7b2-482a-a968-e834242ce2ba@ea210",
+        "76bd652b-b7b2-482a-a968-e834242ce2ba@9f402",
+        "76bd652b-b7b2-482a-a968-e834242ce2ba@675ff",
+        "76bd652b-b7b2-482a-a968-e834242ce2ba@b49bc"
+      ],
+      "scenes": [
+        "76bd652b-b7b2-482a-a968-e834242ce2ba@6a372"
+      ]
+    }
+  }
+}

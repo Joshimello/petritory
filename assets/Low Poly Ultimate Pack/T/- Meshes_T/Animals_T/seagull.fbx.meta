@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c231b85c-ff93-4630-a7dc-f6de12573c6b",
+  "files": [],
+  "subMetas": {
+    "50894": {
+      "importer": "gltf-mesh",
+      "uuid": "c231b85c-ff93-4630-a7dc-f6de12573c6b@50894",
+      "displayName": "",
+      "id": "50894",
+      "name": "seagull.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c231b85c-ff93-4630-a7dc-f6de12573c6b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f4513": {
+      "importer": "gltf-scene",
+      "uuid": "c231b85c-ff93-4630-a7dc-f6de12573c6b@f4513",
+      "displayName": "",
+      "id": "f4513",
+      "name": "seagull.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c231b85c-ff93-4630-a7dc-f6de12573c6b@50894"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c231b85c-ff93-4630-a7dc-f6de12573c6b@ccd45"
+      ],
+      "scenes": [
+        "c231b85c-ff93-4630-a7dc-f6de12573c6b@f4513"
+      ]
+    }
+  }
+}

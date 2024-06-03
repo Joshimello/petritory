@@ -1,0 +1,149 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "88d07e84-0159-47fe-8bf6-d6e9453a7ad5",
+  "files": [],
+  "subMetas": {
+    "e898e": {
+      "importer": "gltf-mesh",
+      "uuid": "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@e898e",
+      "displayName": "",
+      "id": "e898e",
+      "name": "dryer-outside-clothes.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 220
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "beabc": {
+      "importer": "gltf-mesh",
+      "uuid": "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@beabc",
+      "displayName": "",
+      "id": "beabc",
+      "name": "dryer-outside-base.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05420": {
+      "importer": "gltf-scene",
+      "uuid": "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@05420",
+      "displayName": "",
+      "id": "05420",
+      "name": "dryer-outside.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@e898e",
+        "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@beabc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@76e16",
+        "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@70f6b",
+        "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@3759b"
+      ],
+      "scenes": [
+        "88d07e84-0159-47fe-8bf6-d6e9453a7ad5@05420"
+      ]
+    }
+  }
+}

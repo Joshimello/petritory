@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c6494": {
+      "importer": "gltf-mesh",
+      "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@c6494",
+      "displayName": "",
+      "id": "c6494",
+      "name": "skyscraper-medium.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 956
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "25b34": {
+      "importer": "gltf-scene",
+      "uuid": "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@25b34",
+      "displayName": "",
+      "id": "25b34",
+      "name": "skyscraper-medium.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@c6494"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@ee087",
+        "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@c9bdb",
+        "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@d8a54",
+        "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@b3d93",
+        "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@a33b3",
+        "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@17976"
+      ],
+      "scenes": [
+        "15368ed7-6ab1-4f2a-9e3b-145fcfcac71c@25b34"
+      ]
+    }
+  }
+}

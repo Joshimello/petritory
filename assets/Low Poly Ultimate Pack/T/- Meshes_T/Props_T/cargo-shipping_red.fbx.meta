@@ -1,0 +1,134 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a8c62b26-f741-4e01-8246-7dadf06ca090",
+  "files": [],
+  "subMetas": {
+    "61f5e": {
+      "importer": "gltf-mesh",
+      "uuid": "a8c62b26-f741-4e01-8246-7dadf06ca090@61f5e",
+      "displayName": "",
+      "id": "61f5e",
+      "name": "cargo-shipping-door_L_red.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 118
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0def3": {
+      "importer": "gltf-mesh",
+      "uuid": "a8c62b26-f741-4e01-8246-7dadf06ca090@0def3",
+      "displayName": "",
+      "id": "0def3",
+      "name": "cargo-shipping-door_R_red.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aafef": {
+      "importer": "gltf-mesh",
+      "uuid": "a8c62b26-f741-4e01-8246-7dadf06ca090@aafef",
+      "displayName": "",
+      "id": "aafef",
+      "name": "cargo-shipping-base_red.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 480
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a8c62b26-f741-4e01-8246-7dadf06ca090@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "acff7": {
+      "importer": "gltf-scene",
+      "uuid": "a8c62b26-f741-4e01-8246-7dadf06ca090@acff7",
+      "displayName": "",
+      "id": "acff7",
+      "name": "cargo-shipping_red.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a8c62b26-f741-4e01-8246-7dadf06ca090@61f5e",
+        "a8c62b26-f741-4e01-8246-7dadf06ca090@0def3",
+        "a8c62b26-f741-4e01-8246-7dadf06ca090@aafef"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a8c62b26-f741-4e01-8246-7dadf06ca090@ccd45"
+      ],
+      "scenes": [
+        "a8c62b26-f741-4e01-8246-7dadf06ca090@acff7"
+      ]
+    }
+  }
+}

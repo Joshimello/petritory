@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "af227837-f228-4306-b5ae-208b39a4c328",
+  "files": [],
+  "subMetas": {
+    "ec0b7": {
+      "importer": "gltf-mesh",
+      "uuid": "af227837-f228-4306-b5ae-208b39a4c328@ec0b7",
+      "displayName": "",
+      "id": "ec0b7",
+      "name": "mushroom-toadstool.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "af227837-f228-4306-b5ae-208b39a4c328@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "923da": {
+      "importer": "gltf-scene",
+      "uuid": "af227837-f228-4306-b5ae-208b39a4c328@923da",
+      "displayName": "",
+      "id": "923da",
+      "name": "mushroom-toadstool.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "af227837-f228-4306-b5ae-208b39a4c328@ec0b7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "af227837-f228-4306-b5ae-208b39a4c328@ccd45"
+      ],
+      "scenes": [
+        "af227837-f228-4306-b5ae-208b39a4c328@923da"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3b881616-187a-4d32-9e5a-ddecbefabc24",
+  "files": [],
+  "subMetas": {
+    "54897": {
+      "importer": "gltf-mesh",
+      "uuid": "3b881616-187a-4d32-9e5a-ddecbefabc24@54897",
+      "displayName": "",
+      "id": "54897",
+      "name": "pillar-doric-big.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "3b881616-187a-4d32-9e5a-ddecbefabc24@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe1b5": {
+      "importer": "gltf-scene",
+      "uuid": "3b881616-187a-4d32-9e5a-ddecbefabc24@fe1b5",
+      "displayName": "",
+      "id": "fe1b5",
+      "name": "pillar-doric-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3b881616-187a-4d32-9e5a-ddecbefabc24@54897"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3b881616-187a-4d32-9e5a-ddecbefabc24@f542f"
+      ],
+      "scenes": [
+        "3b881616-187a-4d32-9e5a-ddecbefabc24@fe1b5"
+      ]
+    }
+  }
+}

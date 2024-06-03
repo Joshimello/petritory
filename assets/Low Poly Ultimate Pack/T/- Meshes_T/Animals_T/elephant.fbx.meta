@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8f899a33-1389-4310-a00e-2d5b41444140",
+  "files": [],
+  "subMetas": {
+    "c6cf7": {
+      "importer": "gltf-mesh",
+      "uuid": "8f899a33-1389-4310-a00e-2d5b41444140@c6cf7",
+      "displayName": "",
+      "id": "c6cf7",
+      "name": "elephant.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1418
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "8f899a33-1389-4310-a00e-2d5b41444140@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e25c": {
+      "importer": "gltf-scene",
+      "uuid": "8f899a33-1389-4310-a00e-2d5b41444140@7e25c",
+      "displayName": "",
+      "id": "7e25c",
+      "name": "elephant.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8f899a33-1389-4310-a00e-2d5b41444140@c6cf7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8f899a33-1389-4310-a00e-2d5b41444140@ccd45"
+      ],
+      "scenes": [
+        "8f899a33-1389-4310-a00e-2d5b41444140@7e25c"
+      ]
+    }
+  }
+}

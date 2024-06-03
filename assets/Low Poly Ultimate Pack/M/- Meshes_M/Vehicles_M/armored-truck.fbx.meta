@@ -1,0 +1,274 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "57d38a53-322f-465e-8156-ca80966ceca9",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71433": {
+      "importer": "gltf-mesh",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@71433",
+      "displayName": "",
+      "id": "71433",
+      "name": "armored-truck-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 683
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "90fba": {
+      "importer": "gltf-mesh",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@90fba",
+      "displayName": "",
+      "id": "90fba",
+      "name": "armored-truck-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8cd2f": {
+      "importer": "gltf-mesh",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@8cd2f",
+      "displayName": "",
+      "id": "8cd2f",
+      "name": "armored-truck-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4ed78": {
+      "importer": "gltf-mesh",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@4ed78",
+      "displayName": "",
+      "id": "4ed78",
+      "name": "armored-truck-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e66a": {
+      "importer": "gltf-mesh",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@5e66a",
+      "displayName": "",
+      "id": "5e66a",
+      "name": "armored-truck-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3a4a": {
+      "importer": "gltf-material",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@b3a4a",
+      "displayName": "",
+      "id": "b3a4a",
+      "name": "60 EMISSION-RED.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17fb8": {
+      "importer": "gltf-scene",
+      "uuid": "57d38a53-322f-465e-8156-ca80966ceca9@17fb8",
+      "displayName": "",
+      "id": "17fb8",
+      "name": "armored-truck.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "57d38a53-322f-465e-8156-ca80966ceca9@71433",
+        "57d38a53-322f-465e-8156-ca80966ceca9@90fba",
+        "57d38a53-322f-465e-8156-ca80966ceca9@8cd2f",
+        "57d38a53-322f-465e-8156-ca80966ceca9@4ed78",
+        "57d38a53-322f-465e-8156-ca80966ceca9@5e66a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "57d38a53-322f-465e-8156-ca80966ceca9@3759b",
+        "57d38a53-322f-465e-8156-ca80966ceca9@e3080",
+        "57d38a53-322f-465e-8156-ca80966ceca9@17976",
+        "57d38a53-322f-465e-8156-ca80966ceca9@b3a4a",
+        "57d38a53-322f-465e-8156-ca80966ceca9@eafeb",
+        "57d38a53-322f-465e-8156-ca80966ceca9@fc633",
+        "57d38a53-322f-465e-8156-ca80966ceca9@76e16"
+      ],
+      "scenes": [
+        "57d38a53-322f-465e-8156-ca80966ceca9@17fb8"
+      ]
+    }
+  }
+}

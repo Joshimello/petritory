@@ -1,0 +1,185 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d",
+  "files": [],
+  "subMetas": {
+    "35984": {
+      "importer": "gltf-mesh",
+      "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@35984",
+      "displayName": "",
+      "id": "35984",
+      "name": "tractor-carriag-wheels_B.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03c56": {
+      "importer": "gltf-mesh",
+      "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@03c56",
+      "displayName": "",
+      "id": "03c56",
+      "name": "tractor-carriag-wheels_F.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de1e0": {
+      "importer": "gltf-mesh",
+      "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@de1e0",
+      "displayName": "",
+      "id": "de1e0",
+      "name": "tractor-carriage-base.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a9c4": {
+      "importer": "gltf-scene",
+      "uuid": "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@1a9c4",
+      "displayName": "",
+      "id": "1a9c4",
+      "name": "tractor-carriage.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@03c56",
+        "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@35984",
+        "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@de1e0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@3759b",
+        "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@e3080",
+        "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@c9bb8",
+        "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@7564b"
+      ],
+      "scenes": [
+        "041d3f0a-3948-4c8a-93ba-cbdc6758f69d@1a9c4"
+      ]
+    }
+  }
+}

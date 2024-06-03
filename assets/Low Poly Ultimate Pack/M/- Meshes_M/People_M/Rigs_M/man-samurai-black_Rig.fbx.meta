@@ -1,0 +1,166 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b8f919a9-495a-4353-beed-6ebb28393fa9",
+  "files": [],
+  "subMetas": {
+    "8fda0": {
+      "importer": "gltf-mesh",
+      "uuid": "b8f919a9-495a-4353-beed-6ebb28393fa9@8fda0",
+      "displayName": "",
+      "id": "8fda0",
+      "name": "man-samurai-black_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 480
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "b8f919a9-495a-4353-beed-6ebb28393fa9@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "b8f919a9-495a-4353-beed-6ebb28393fa9@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "b8f919a9-495a-4353-beed-6ebb28393fa9@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "b8f919a9-495a-4353-beed-6ebb28393fa9@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "b8f919a9-495a-4353-beed-6ebb28393fa9@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8c7cd": {
+      "importer": "gltf-scene",
+      "uuid": "b8f919a9-495a-4353-beed-6ebb28393fa9@8c7cd",
+      "displayName": "",
+      "id": "8c7cd",
+      "name": "man-samurai-black_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b8f919a9-495a-4353-beed-6ebb28393fa9@8fda0"
+      ],
+      "skeletons": [
+        "b8f919a9-495a-4353-beed-6ebb28393fa9@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "b8f919a9-495a-4353-beed-6ebb28393fa9@2cb9c",
+        "b8f919a9-495a-4353-beed-6ebb28393fa9@4276f",
+        "b8f919a9-495a-4353-beed-6ebb28393fa9@eafeb",
+        "b8f919a9-495a-4353-beed-6ebb28393fa9@3759b"
+      ],
+      "scenes": [
+        "b8f919a9-495a-4353-beed-6ebb28393fa9@8c7cd"
+      ]
+    }
+  }
+}

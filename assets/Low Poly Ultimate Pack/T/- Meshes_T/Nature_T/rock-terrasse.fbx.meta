@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0a7f7206-2b7a-4dac-a392-398649a21986",
+  "files": [],
+  "subMetas": {
+    "edf2e": {
+      "importer": "gltf-mesh",
+      "uuid": "0a7f7206-2b7a-4dac-a392-398649a21986@edf2e",
+      "displayName": "",
+      "id": "edf2e",
+      "name": "rock-terrasse.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 186
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0a7f7206-2b7a-4dac-a392-398649a21986@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "06cbf": {
+      "importer": "gltf-scene",
+      "uuid": "0a7f7206-2b7a-4dac-a392-398649a21986@06cbf",
+      "displayName": "",
+      "id": "06cbf",
+      "name": "rock-terrasse.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0a7f7206-2b7a-4dac-a392-398649a21986@edf2e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0a7f7206-2b7a-4dac-a392-398649a21986@ccd45"
+      ],
+      "scenes": [
+        "0a7f7206-2b7a-4dac-a392-398649a21986@06cbf"
+      ]
+    }
+  }
+}

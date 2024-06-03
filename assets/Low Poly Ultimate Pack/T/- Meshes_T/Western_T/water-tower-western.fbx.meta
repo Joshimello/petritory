@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "143e2ce1-552a-42c8-99a7-dfb060f1a16a",
+  "files": [],
+  "subMetas": {
+    "97112": {
+      "importer": "gltf-mesh",
+      "uuid": "143e2ce1-552a-42c8-99a7-dfb060f1a16a@97112",
+      "displayName": "",
+      "id": "97112",
+      "name": "water-tower-western.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 506
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "143e2ce1-552a-42c8-99a7-dfb060f1a16a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "95d9f": {
+      "importer": "gltf-scene",
+      "uuid": "143e2ce1-552a-42c8-99a7-dfb060f1a16a@95d9f",
+      "displayName": "",
+      "id": "95d9f",
+      "name": "water-tower-western.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "143e2ce1-552a-42c8-99a7-dfb060f1a16a@97112"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "143e2ce1-552a-42c8-99a7-dfb060f1a16a@ccd45"
+      ],
+      "scenes": [
+        "143e2ce1-552a-42c8-99a7-dfb060f1a16a@95d9f"
+      ]
+    }
+  }
+}

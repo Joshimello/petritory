@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bd7d2736-116f-40a4-977a-f9efb86aea51",
+  "files": [],
+  "subMetas": {
+    "c2994": {
+      "importer": "gltf-mesh",
+      "uuid": "bd7d2736-116f-40a4-977a-f9efb86aea51@c2994",
+      "displayName": "",
+      "id": "c2994",
+      "name": "leaf-plane.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 4
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "346e8": {
+      "importer": "gltf-material",
+      "uuid": "bd7d2736-116f-40a4-977a-f9efb86aea51@346e8",
+      "displayName": "",
+      "id": "346e8",
+      "name": "37 GREEN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8de06": {
+      "importer": "gltf-scene",
+      "uuid": "bd7d2736-116f-40a4-977a-f9efb86aea51@8de06",
+      "displayName": "",
+      "id": "8de06",
+      "name": "leaf-plane.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bd7d2736-116f-40a4-977a-f9efb86aea51@c2994"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bd7d2736-116f-40a4-977a-f9efb86aea51@346e8"
+      ],
+      "scenes": [
+        "bd7d2736-116f-40a4-977a-f9efb86aea51@8de06"
+      ]
+    }
+  }
+}

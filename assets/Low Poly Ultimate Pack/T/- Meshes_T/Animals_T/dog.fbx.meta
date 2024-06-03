@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b7e9ca37-c2ce-4a87-b6d5-819bff38b9cb",
+  "files": [],
+  "subMetas": {
+    "0d32b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e9ca37-c2ce-4a87-b6d5-819bff38b9cb@0d32b",
+      "displayName": "",
+      "id": "0d32b",
+      "name": "dog.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 436
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b7e9ca37-c2ce-4a87-b6d5-819bff38b9cb@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c6a4f": {
+      "importer": "gltf-scene",
+      "uuid": "b7e9ca37-c2ce-4a87-b6d5-819bff38b9cb@c6a4f",
+      "displayName": "",
+      "id": "c6a4f",
+      "name": "dog.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b7e9ca37-c2ce-4a87-b6d5-819bff38b9cb@0d32b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b7e9ca37-c2ce-4a87-b6d5-819bff38b9cb@ccd45"
+      ],
+      "scenes": [
+        "b7e9ca37-c2ce-4a87-b6d5-819bff38b9cb@c6a4f"
+      ]
+    }
+  }
+}

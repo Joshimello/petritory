@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "070c37ed-136d-494d-8031-3fdbc3d08bcf",
+  "files": [],
+  "subMetas": {
+    "abe8b": {
+      "importer": "gltf-mesh",
+      "uuid": "070c37ed-136d-494d-8031-3fdbc3d08bcf@abe8b",
+      "displayName": "",
+      "id": "abe8b",
+      "name": "crane-port.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 346
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "070c37ed-136d-494d-8031-3fdbc3d08bcf@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6629f": {
+      "importer": "gltf-scene",
+      "uuid": "070c37ed-136d-494d-8031-3fdbc3d08bcf@6629f",
+      "displayName": "",
+      "id": "6629f",
+      "name": "crane-port.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "070c37ed-136d-494d-8031-3fdbc3d08bcf@abe8b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "070c37ed-136d-494d-8031-3fdbc3d08bcf@ccd45"
+      ],
+      "scenes": [
+        "070c37ed-136d-494d-8031-3fdbc3d08bcf@6629f"
+      ]
+    }
+  }
+}

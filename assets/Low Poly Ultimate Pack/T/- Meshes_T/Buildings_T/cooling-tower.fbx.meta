@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "617086db-f62d-45ef-a20d-457b46af8877",
+  "files": [],
+  "subMetas": {
+    "1497a": {
+      "importer": "gltf-mesh",
+      "uuid": "617086db-f62d-45ef-a20d-457b46af8877@1497a",
+      "displayName": "",
+      "id": "1497a",
+      "name": "cooling-tower.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 980
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "617086db-f62d-45ef-a20d-457b46af8877@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6025": {
+      "importer": "gltf-scene",
+      "uuid": "617086db-f62d-45ef-a20d-457b46af8877@e6025",
+      "displayName": "",
+      "id": "e6025",
+      "name": "cooling-tower.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "617086db-f62d-45ef-a20d-457b46af8877@1497a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "617086db-f62d-45ef-a20d-457b46af8877@ccd45"
+      ],
+      "scenes": [
+        "617086db-f62d-45ef-a20d-457b46af8877@e6025"
+      ]
+    }
+  }
+}

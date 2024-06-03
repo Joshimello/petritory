@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "de23aff5-3cc8-4156-af40-9834b0d946aa",
+  "files": [],
+  "subMetas": {
+    "099f5": {
+      "importer": "gltf-mesh",
+      "uuid": "de23aff5-3cc8-4156-af40-9834b0d946aa@099f5",
+      "displayName": "",
+      "id": "099f5",
+      "name": "cookie.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 102
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "de23aff5-3cc8-4156-af40-9834b0d946aa@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e41ca": {
+      "importer": "gltf-scene",
+      "uuid": "de23aff5-3cc8-4156-af40-9834b0d946aa@e41ca",
+      "displayName": "",
+      "id": "e41ca",
+      "name": "cookie.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "de23aff5-3cc8-4156-af40-9834b0d946aa@099f5"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "de23aff5-3cc8-4156-af40-9834b0d946aa@ccd45"
+      ],
+      "scenes": [
+        "de23aff5-3cc8-4156-af40-9834b0d946aa@e41ca"
+      ]
+    }
+  }
+}

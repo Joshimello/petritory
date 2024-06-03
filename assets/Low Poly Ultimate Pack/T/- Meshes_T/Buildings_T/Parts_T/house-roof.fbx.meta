@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ec3eeb56-8276-4129-96a9-7e03cc67d745",
+  "files": [],
+  "subMetas": {
+    "930bd": {
+      "importer": "gltf-mesh",
+      "uuid": "ec3eeb56-8276-4129-96a9-7e03cc67d745@930bd",
+      "displayName": "",
+      "id": "930bd",
+      "name": "house-roof.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ec3eeb56-8276-4129-96a9-7e03cc67d745@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e06b3": {
+      "importer": "gltf-scene",
+      "uuid": "ec3eeb56-8276-4129-96a9-7e03cc67d745@e06b3",
+      "displayName": "",
+      "id": "e06b3",
+      "name": "house-roof.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ec3eeb56-8276-4129-96a9-7e03cc67d745@930bd"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ec3eeb56-8276-4129-96a9-7e03cc67d745@ccd45"
+      ],
+      "scenes": [
+        "ec3eeb56-8276-4129-96a9-7e03cc67d745@e06b3"
+      ]
+    }
+  }
+}

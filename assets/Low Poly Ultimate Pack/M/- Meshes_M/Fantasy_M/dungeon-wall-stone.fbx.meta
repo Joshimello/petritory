@@ -1,0 +1,130 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e",
+  "files": [],
+  "subMetas": {
+    "5de60": {
+      "importer": "gltf-mesh",
+      "uuid": "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@5de60",
+      "displayName": "",
+      "id": "5de60",
+      "name": "dungeon-wall-stone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3a721": {
+      "importer": "gltf-scene",
+      "uuid": "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@3a721",
+      "displayName": "",
+      "id": "3a721",
+      "name": "dungeon-wall-stone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@5de60"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@e3080",
+        "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@ee087",
+        "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@eafeb"
+      ],
+      "scenes": [
+        "25a8f67e-3c0a-4835-9d54-fbefc26a0c7e@3a721"
+      ]
+    }
+  }
+}

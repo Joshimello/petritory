@@ -1,0 +1,312 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8d79c": {
+      "importer": "gltf-mesh",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@8d79c",
+      "displayName": "",
+      "id": "8d79c",
+      "name": "spitfire-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 844
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f642c": {
+      "importer": "gltf-mesh",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@f642c",
+      "displayName": "",
+      "id": "f642c",
+      "name": "spitfire-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 138
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "524bd": {
+      "importer": "gltf-mesh",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@524bd",
+      "displayName": "",
+      "id": "524bd",
+      "name": "spitfire-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 138
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ed59": {
+      "importer": "gltf-mesh",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@9ed59",
+      "displayName": "",
+      "id": "9ed59",
+      "name": "spitfire-propeller.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea231": {
+      "importer": "gltf-mesh",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@ea231",
+      "displayName": "",
+      "id": "ea231",
+      "name": "spitfire-cockpit.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 90
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e202a": {
+      "importer": "gltf-mesh",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@e202a",
+      "displayName": "",
+      "id": "e202a",
+      "name": "spitfire-door.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 10
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d98a1": {
+      "importer": "gltf-mesh",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@d98a1",
+      "displayName": "",
+      "id": "d98a1",
+      "name": "spitfire-wheel_B.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0299a": {
+      "importer": "gltf-material",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@0299a",
+      "displayName": "",
+      "id": "0299a",
+      "name": "22 GREY-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "73d38": {
+      "importer": "gltf-scene",
+      "uuid": "e7d5e7e8-4919-4a14-9802-30414b8b2957@73d38",
+      "displayName": "",
+      "id": "73d38",
+      "name": "spitfire.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@8d79c",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@f642c",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@524bd",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@9ed59",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@ea231",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@e202a",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@d98a1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@70f6b",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@0299a",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@e3080",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@a33b3",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@7441f",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@3759b",
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@17976"
+      ],
+      "scenes": [
+        "e7d5e7e8-4919-4a14-9802-30414b8b2957@73d38"
+      ]
+    }
+  }
+}

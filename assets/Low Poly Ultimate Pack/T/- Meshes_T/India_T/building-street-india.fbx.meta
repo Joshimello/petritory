@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4de63934-a8ff-4095-9a8a-07f5dfd78759",
+  "files": [],
+  "subMetas": {
+    "4036c": {
+      "importer": "gltf-mesh",
+      "uuid": "4de63934-a8ff-4095-9a8a-07f5dfd78759@4036c",
+      "displayName": "",
+      "id": "4036c",
+      "name": "building-street-india.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3929
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4de63934-a8ff-4095-9a8a-07f5dfd78759@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e5f2": {
+      "importer": "gltf-scene",
+      "uuid": "4de63934-a8ff-4095-9a8a-07f5dfd78759@3e5f2",
+      "displayName": "",
+      "id": "3e5f2",
+      "name": "building-street-india.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4de63934-a8ff-4095-9a8a-07f5dfd78759@4036c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4de63934-a8ff-4095-9a8a-07f5dfd78759@ccd45"
+      ],
+      "scenes": [
+        "4de63934-a8ff-4095-9a8a-07f5dfd78759@3e5f2"
+      ]
+    }
+  }
+}

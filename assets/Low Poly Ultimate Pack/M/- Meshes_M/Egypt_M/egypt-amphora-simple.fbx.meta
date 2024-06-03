@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "410b811f-72f4-4e2d-9825-213d8ef1c847",
+  "files": [],
+  "subMetas": {
+    "d852e": {
+      "importer": "gltf-mesh",
+      "uuid": "410b811f-72f4-4e2d-9825-213d8ef1c847@d852e",
+      "displayName": "",
+      "id": "d852e",
+      "name": "egypt-amphora-simple.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 156
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "854ed": {
+      "importer": "gltf-material",
+      "uuid": "410b811f-72f4-4e2d-9825-213d8ef1c847@854ed",
+      "displayName": "",
+      "id": "854ed",
+      "name": "12 BROWN.002.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "43e5b": {
+      "importer": "gltf-scene",
+      "uuid": "410b811f-72f4-4e2d-9825-213d8ef1c847@43e5b",
+      "displayName": "",
+      "id": "43e5b",
+      "name": "egypt-amphora-simple.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "410b811f-72f4-4e2d-9825-213d8ef1c847@d852e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "410b811f-72f4-4e2d-9825-213d8ef1c847@854ed"
+      ],
+      "scenes": [
+        "410b811f-72f4-4e2d-9825-213d8ef1c847@43e5b"
+      ]
+    }
+  }
+}

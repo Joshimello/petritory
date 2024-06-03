@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9dd8dcaf-b62a-40f3-9722-33f97f89c048",
+  "files": [],
+  "subMetas": {
+    "6a2e4": {
+      "importer": "gltf-mesh",
+      "uuid": "9dd8dcaf-b62a-40f3-9722-33f97f89c048@6a2e4",
+      "displayName": "",
+      "id": "6a2e4",
+      "name": "tile-road-curve.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 154
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "9dd8dcaf-b62a-40f3-9722-33f97f89c048@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "9dd8dcaf-b62a-40f3-9722-33f97f89c048@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "9dd8dcaf-b62a-40f3-9722-33f97f89c048@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "9dd8dcaf-b62a-40f3-9722-33f97f89c048@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3fbd3": {
+      "importer": "gltf-scene",
+      "uuid": "9dd8dcaf-b62a-40f3-9722-33f97f89c048@3fbd3",
+      "displayName": "",
+      "id": "3fbd3",
+      "name": "tile-road-curve.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9dd8dcaf-b62a-40f3-9722-33f97f89c048@6a2e4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9dd8dcaf-b62a-40f3-9722-33f97f89c048@d8a54",
+        "9dd8dcaf-b62a-40f3-9722-33f97f89c048@c9bdb",
+        "9dd8dcaf-b62a-40f3-9722-33f97f89c048@b3d93",
+        "9dd8dcaf-b62a-40f3-9722-33f97f89c048@ee087"
+      ],
+      "scenes": [
+        "9dd8dcaf-b62a-40f3-9722-33f97f89c048@3fbd3"
+      ]
+    }
+  }
+}

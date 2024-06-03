@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "08243fbf-97a9-4a9f-95f3-ac480bc2e1fc",
+  "files": [],
+  "subMetas": {
+    "5bf3d": {
+      "importer": "gltf-mesh",
+      "uuid": "08243fbf-97a9-4a9f-95f3-ac480bc2e1fc@5bf3d",
+      "displayName": "",
+      "id": "5bf3d",
+      "name": "water-ride.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2297
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "08243fbf-97a9-4a9f-95f3-ac480bc2e1fc@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fa64": {
+      "importer": "gltf-scene",
+      "uuid": "08243fbf-97a9-4a9f-95f3-ac480bc2e1fc@2fa64",
+      "displayName": "",
+      "id": "2fa64",
+      "name": "water-ride.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "08243fbf-97a9-4a9f-95f3-ac480bc2e1fc@5bf3d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "08243fbf-97a9-4a9f-95f3-ac480bc2e1fc@ccd45"
+      ],
+      "scenes": [
+        "08243fbf-97a9-4a9f-95f3-ac480bc2e1fc@2fa64"
+      ]
+    }
+  }
+}

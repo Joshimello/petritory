@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "947166ec-3f6e-42c1-bfec-ff479e9c4c99",
+  "files": [],
+  "subMetas": {
+    "d6f3d": {
+      "importer": "gltf-mesh",
+      "uuid": "947166ec-3f6e-42c1-bfec-ff479e9c4c99@d6f3d",
+      "displayName": "",
+      "id": "d6f3d",
+      "name": "tile-road-mainroad-intersection-t.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 574
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "947166ec-3f6e-42c1-bfec-ff479e9c4c99@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5d68": {
+      "importer": "gltf-scene",
+      "uuid": "947166ec-3f6e-42c1-bfec-ff479e9c4c99@a5d68",
+      "displayName": "",
+      "id": "a5d68",
+      "name": "tile-road-mainroad-intersection-t.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "947166ec-3f6e-42c1-bfec-ff479e9c4c99@d6f3d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "947166ec-3f6e-42c1-bfec-ff479e9c4c99@ccd45"
+      ],
+      "scenes": [
+        "947166ec-3f6e-42c1-bfec-ff479e9c4c99@a5d68"
+      ]
+    }
+  }
+}

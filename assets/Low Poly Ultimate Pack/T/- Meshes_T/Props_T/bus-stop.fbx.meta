@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b90563af-b7fe-4106-a729-4aafad3580b6",
+  "files": [],
+  "subMetas": {
+    "0f9fb": {
+      "importer": "gltf-mesh",
+      "uuid": "b90563af-b7fe-4106-a729-4aafad3580b6@0f9fb",
+      "displayName": "",
+      "id": "0f9fb",
+      "name": "bus-stop.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 464
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b90563af-b7fe-4106-a729-4aafad3580b6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee86c": {
+      "importer": "gltf-scene",
+      "uuid": "b90563af-b7fe-4106-a729-4aafad3580b6@ee86c",
+      "displayName": "",
+      "id": "ee86c",
+      "name": "bus-stop.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b90563af-b7fe-4106-a729-4aafad3580b6@0f9fb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b90563af-b7fe-4106-a729-4aafad3580b6@ccd45"
+      ],
+      "scenes": [
+        "b90563af-b7fe-4106-a729-4aafad3580b6@ee86c"
+      ]
+    }
+  }
+}

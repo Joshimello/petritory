@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e560cac7-740f-4243-be5e-eee4c4c437ad",
+  "files": [],
+  "subMetas": {
+    "75182": {
+      "importer": "gltf-mesh",
+      "uuid": "e560cac7-740f-4243-be5e-eee4c4c437ad@75182",
+      "displayName": "",
+      "id": "75182",
+      "name": "tile-mainroad-hill.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e560cac7-740f-4243-be5e-eee4c4c437ad@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "97ee4": {
+      "importer": "gltf-scene",
+      "uuid": "e560cac7-740f-4243-be5e-eee4c4c437ad@97ee4",
+      "displayName": "",
+      "id": "97ee4",
+      "name": "tile-mainroad-hill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e560cac7-740f-4243-be5e-eee4c4c437ad@75182"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e560cac7-740f-4243-be5e-eee4c4c437ad@ccd45"
+      ],
+      "scenes": [
+        "e560cac7-740f-4243-be5e-eee4c4c437ad@97ee4"
+      ]
+    }
+  }
+}

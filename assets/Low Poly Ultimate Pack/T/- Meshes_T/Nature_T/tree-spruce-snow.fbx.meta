@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ffe62ee1-3323-44c0-856c-0ab0329bb5c9",
+  "files": [],
+  "subMetas": {
+    "4db7d": {
+      "importer": "gltf-mesh",
+      "uuid": "ffe62ee1-3323-44c0-856c-0ab0329bb5c9@4db7d",
+      "displayName": "",
+      "id": "4db7d",
+      "name": "tree-spruce_winter.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 225
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ffe62ee1-3323-44c0-856c-0ab0329bb5c9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "677cf": {
+      "importer": "gltf-scene",
+      "uuid": "ffe62ee1-3323-44c0-856c-0ab0329bb5c9@677cf",
+      "displayName": "",
+      "id": "677cf",
+      "name": "tree-spruce-snow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ffe62ee1-3323-44c0-856c-0ab0329bb5c9@4db7d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ffe62ee1-3323-44c0-856c-0ab0329bb5c9@ccd45"
+      ],
+      "scenes": [
+        "ffe62ee1-3323-44c0-856c-0ab0329bb5c9@677cf"
+      ]
+    }
+  }
+}

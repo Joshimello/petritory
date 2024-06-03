@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2ca1813a-abbf-4bda-b402-e3d6cc986295",
+  "files": [],
+  "subMetas": {
+    "6ebcc": {
+      "importer": "gltf-mesh",
+      "uuid": "2ca1813a-abbf-4bda-b402-e3d6cc986295@6ebcc",
+      "displayName": "",
+      "id": "6ebcc",
+      "name": "butterfly.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 46
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2ca1813a-abbf-4bda-b402-e3d6cc986295@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f3618": {
+      "importer": "gltf-scene",
+      "uuid": "2ca1813a-abbf-4bda-b402-e3d6cc986295@f3618",
+      "displayName": "",
+      "id": "f3618",
+      "name": "butterfly.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2ca1813a-abbf-4bda-b402-e3d6cc986295@6ebcc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2ca1813a-abbf-4bda-b402-e3d6cc986295@ccd45"
+      ],
+      "scenes": [
+        "2ca1813a-abbf-4bda-b402-e3d6cc986295@f3618"
+      ]
+    }
+  }
+}

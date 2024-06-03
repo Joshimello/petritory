@@ -1,0 +1,223 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f",
+  "files": [],
+  "subMetas": {
+    "1d88f": {
+      "importer": "gltf-mesh",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@1d88f",
+      "displayName": "",
+      "id": "1d88f",
+      "name": "car-formula-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "18af5": {
+      "importer": "gltf-mesh",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@18af5",
+      "displayName": "",
+      "id": "18af5",
+      "name": "car-formula-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07d41": {
+      "importer": "gltf-mesh",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@07d41",
+      "displayName": "",
+      "id": "07d41",
+      "name": "car-formula-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "58c3c": {
+      "importer": "gltf-mesh",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@58c3c",
+      "displayName": "",
+      "id": "58c3c",
+      "name": "car-formula-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "01780": {
+      "importer": "gltf-mesh",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@01780",
+      "displayName": "",
+      "id": "01780",
+      "name": "car-formula-base.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 930
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2cfd": {
+      "importer": "gltf-scene",
+      "uuid": "9ba23a64-547d-400f-9bd7-bccfa933341f@e2cfd",
+      "displayName": "",
+      "id": "e2cfd",
+      "name": "car-formula.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@1d88f",
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@18af5",
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@07d41",
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@58c3c",
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@01780"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@3759b",
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@e3080",
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@76e16",
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@1a94b"
+      ],
+      "scenes": [
+        "9ba23a64-547d-400f-9bd7-bccfa933341f@e2cfd"
+      ]
+    }
+  }
+}

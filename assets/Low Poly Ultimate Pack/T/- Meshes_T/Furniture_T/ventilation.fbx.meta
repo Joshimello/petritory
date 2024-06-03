@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "941dc2b8-4cd2-4b02-b128-c13a0752a040",
+  "files": [],
+  "subMetas": {
+    "61231": {
+      "importer": "gltf-mesh",
+      "uuid": "941dc2b8-4cd2-4b02-b128-c13a0752a040@61231",
+      "displayName": "",
+      "id": "61231",
+      "name": "ventilation.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 60
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "941dc2b8-4cd2-4b02-b128-c13a0752a040@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "babbf": {
+      "importer": "gltf-scene",
+      "uuid": "941dc2b8-4cd2-4b02-b128-c13a0752a040@babbf",
+      "displayName": "",
+      "id": "babbf",
+      "name": "ventilation.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "941dc2b8-4cd2-4b02-b128-c13a0752a040@61231"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "941dc2b8-4cd2-4b02-b128-c13a0752a040@ccd45"
+      ],
+      "scenes": [
+        "941dc2b8-4cd2-4b02-b128-c13a0752a040@babbf"
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7bd87bfa-b4e5-461d-af3c-3069a65df4f4",
+  "files": [],
+  "subMetas": {
+    "e898e": {
+      "importer": "gltf-mesh",
+      "uuid": "7bd87bfa-b4e5-461d-af3c-3069a65df4f4@e898e",
+      "displayName": "",
+      "id": "e898e",
+      "name": "dryer-outside-clothes.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 220
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "beabc": {
+      "importer": "gltf-mesh",
+      "uuid": "7bd87bfa-b4e5-461d-af3c-3069a65df4f4@beabc",
+      "displayName": "",
+      "id": "beabc",
+      "name": "dryer-outside-base.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "7bd87bfa-b4e5-461d-af3c-3069a65df4f4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05420": {
+      "importer": "gltf-scene",
+      "uuid": "7bd87bfa-b4e5-461d-af3c-3069a65df4f4@05420",
+      "displayName": "",
+      "id": "05420",
+      "name": "dryer-outside.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7bd87bfa-b4e5-461d-af3c-3069a65df4f4@e898e",
+        "7bd87bfa-b4e5-461d-af3c-3069a65df4f4@beabc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7bd87bfa-b4e5-461d-af3c-3069a65df4f4@ccd45"
+      ],
+      "scenes": [
+        "7bd87bfa-b4e5-461d-af3c-3069a65df4f4@05420"
+      ]
+    }
+  }
+}

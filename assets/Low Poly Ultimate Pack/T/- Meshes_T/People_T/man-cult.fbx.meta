@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "235683da-4e6a-4e6f-b6fd-375a0b308e09",
+  "files": [],
+  "subMetas": {
+    "58523": {
+      "importer": "gltf-scene",
+      "uuid": "235683da-4e6a-4e6f-b6fd-375a0b308e09@58523",
+      "displayName": "",
+      "id": "58523",
+      "name": "man-cult.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de19e": {
+      "importer": "gltf-mesh",
+      "uuid": "235683da-4e6a-4e6f-b6fd-375a0b308e09@de19e",
+      "displayName": "",
+      "id": "de19e",
+      "name": "man-cult.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 366
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "235683da-4e6a-4e6f-b6fd-375a0b308e09@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "235683da-4e6a-4e6f-b6fd-375a0b308e09@de19e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "235683da-4e6a-4e6f-b6fd-375a0b308e09@ccd45"
+      ],
+      "scenes": [
+        "235683da-4e6a-4e6f-b6fd-375a0b308e09@58523"
+      ]
+    }
+  }
+}

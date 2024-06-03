@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b4559054-a76d-4779-9860-b005eacd5bc7",
+  "files": [],
+  "subMetas": {
+    "a78af": {
+      "importer": "gltf-mesh",
+      "uuid": "b4559054-a76d-4779-9860-b005eacd5bc7@a78af",
+      "displayName": "",
+      "id": "a78af",
+      "name": "stalags.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 178
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9df90": {
+      "importer": "gltf-material",
+      "uuid": "b4559054-a76d-4779-9860-b005eacd5bc7@9df90",
+      "displayName": "",
+      "id": "9df90",
+      "name": "45 BLUE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "778ae": {
+      "importer": "gltf-scene",
+      "uuid": "b4559054-a76d-4779-9860-b005eacd5bc7@778ae",
+      "displayName": "",
+      "id": "778ae",
+      "name": "stalags.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b4559054-a76d-4779-9860-b005eacd5bc7@a78af"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b4559054-a76d-4779-9860-b005eacd5bc7@9df90"
+      ],
+      "scenes": [
+        "b4559054-a76d-4779-9860-b005eacd5bc7@778ae"
+      ]
+    }
+  }
+}

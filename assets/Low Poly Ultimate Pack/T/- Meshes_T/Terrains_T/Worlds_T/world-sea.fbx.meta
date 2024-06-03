@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0ee0763e-3cf6-4bd1-a3ca-5e18bb3fe370",
+  "files": [],
+  "subMetas": {
+    "69678": {
+      "importer": "gltf-mesh",
+      "uuid": "0ee0763e-3cf6-4bd1-a3ca-5e18bb3fe370@69678",
+      "displayName": "",
+      "id": "69678",
+      "name": "world-sea.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 162
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0ee0763e-3cf6-4bd1-a3ca-5e18bb3fe370@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "584a1": {
+      "importer": "gltf-scene",
+      "uuid": "0ee0763e-3cf6-4bd1-a3ca-5e18bb3fe370@584a1",
+      "displayName": "",
+      "id": "584a1",
+      "name": "world-sea.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0ee0763e-3cf6-4bd1-a3ca-5e18bb3fe370@69678"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0ee0763e-3cf6-4bd1-a3ca-5e18bb3fe370@ccd45"
+      ],
+      "scenes": [
+        "0ee0763e-3cf6-4bd1-a3ca-5e18bb3fe370@584a1"
+      ]
+    }
+  }
+}

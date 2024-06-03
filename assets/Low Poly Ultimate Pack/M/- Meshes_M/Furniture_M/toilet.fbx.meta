@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "075d22d5-a38b-427e-b9e0-f92b9495a5d1",
+  "files": [],
+  "subMetas": {
+    "1ce07": {
+      "importer": "gltf-mesh",
+      "uuid": "075d22d5-a38b-427e-b9e0-f92b9495a5d1@1ce07",
+      "displayName": "",
+      "id": "1ce07",
+      "name": "toilet.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 288
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0299a": {
+      "importer": "gltf-material",
+      "uuid": "075d22d5-a38b-427e-b9e0-f92b9495a5d1@0299a",
+      "displayName": "",
+      "id": "0299a",
+      "name": "22 GREY-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1b079": {
+      "importer": "gltf-scene",
+      "uuid": "075d22d5-a38b-427e-b9e0-f92b9495a5d1@1b079",
+      "displayName": "",
+      "id": "1b079",
+      "name": "toilet.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "075d22d5-a38b-427e-b9e0-f92b9495a5d1@1ce07"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "075d22d5-a38b-427e-b9e0-f92b9495a5d1@0299a"
+      ],
+      "scenes": [
+        "075d22d5-a38b-427e-b9e0-f92b9495a5d1@1b079"
+      ]
+    }
+  }
+}

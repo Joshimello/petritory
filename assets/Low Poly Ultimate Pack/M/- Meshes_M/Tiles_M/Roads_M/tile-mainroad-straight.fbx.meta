@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232",
+  "files": [],
+  "subMetas": {
+    "98b13": {
+      "importer": "gltf-mesh",
+      "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@98b13",
+      "displayName": "",
+      "id": "98b13",
+      "name": "tile-mainroad-straight.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 196
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "60aa1": {
+      "importer": "gltf-scene",
+      "uuid": "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@60aa1",
+      "displayName": "",
+      "id": "60aa1",
+      "name": "tile-mainroad-straight.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@98b13"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@d8a54",
+        "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@76e16",
+        "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@c9bdb",
+        "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@b3d93",
+        "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@ee087",
+        "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@780be"
+      ],
+      "scenes": [
+        "a2d0f3fd-71cd-4208-bc7a-e5eba8535232@60aa1"
+      ]
+    }
+  }
+}

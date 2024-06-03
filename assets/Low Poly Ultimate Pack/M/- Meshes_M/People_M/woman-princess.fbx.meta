@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647",
+  "files": [],
+  "subMetas": {
+    "e33b7": {
+      "importer": "gltf-mesh",
+      "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@e33b7",
+      "displayName": "",
+      "id": "e33b7",
+      "name": "woman-princess.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 518
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "537af": {
+      "importer": "gltf-material",
+      "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@537af",
+      "displayName": "",
+      "id": "537af",
+      "name": "52 PINK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2e50d": {
+      "importer": "gltf-material",
+      "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@2e50d",
+      "displayName": "",
+      "id": "2e50d",
+      "name": "53 PINK-LIGHT.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "56e7f": {
+      "importer": "gltf-scene",
+      "uuid": "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@56e7f",
+      "displayName": "",
+      "id": "56e7f",
+      "name": "woman-princess.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@e33b7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@4276f",
+        "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@7441f",
+        "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@537af",
+        "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@f542f",
+        "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@d8a54",
+        "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@2e50d"
+      ],
+      "scenes": [
+        "f418dd86-48c5-4ca8-9dbb-e8ea55a06647@56e7f"
+      ]
+    }
+  }
+}

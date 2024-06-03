@@ -1,0 +1,166 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bc734ad6-c8df-454a-ac2a-7a242a8db915",
+  "files": [],
+  "subMetas": {
+    "066e8": {
+      "importer": "gltf-mesh",
+      "uuid": "bc734ad6-c8df-454a-ac2a-7a242a8db915@066e8",
+      "displayName": "",
+      "id": "066e8",
+      "name": "boy-sport_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 438
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "bc734ad6-c8df-454a-ac2a-7a242a8db915@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "bc734ad6-c8df-454a-ac2a-7a242a8db915@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "bc734ad6-c8df-454a-ac2a-7a242a8db915@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "bc734ad6-c8df-454a-ac2a-7a242a8db915@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "bc734ad6-c8df-454a-ac2a-7a242a8db915@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "09d4c": {
+      "importer": "gltf-scene",
+      "uuid": "bc734ad6-c8df-454a-ac2a-7a242a8db915@09d4c",
+      "displayName": "",
+      "id": "09d4c",
+      "name": "boy-sport_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bc734ad6-c8df-454a-ac2a-7a242a8db915@066e8"
+      ],
+      "skeletons": [
+        "bc734ad6-c8df-454a-ac2a-7a242a8db915@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "bc734ad6-c8df-454a-ac2a-7a242a8db915@1a94b",
+        "bc734ad6-c8df-454a-ac2a-7a242a8db915@3759b",
+        "bc734ad6-c8df-454a-ac2a-7a242a8db915@4276f",
+        "bc734ad6-c8df-454a-ac2a-7a242a8db915@d8a54"
+      ],
+      "scenes": [
+        "bc734ad6-c8df-454a-ac2a-7a242a8db915@09d4c"
+      ]
+    }
+  }
+}

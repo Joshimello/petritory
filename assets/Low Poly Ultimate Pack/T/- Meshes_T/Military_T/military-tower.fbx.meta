@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "95aa84e9-c56d-450c-a386-74a73063781e",
+  "files": [],
+  "subMetas": {
+    "15fc4": {
+      "importer": "gltf-mesh",
+      "uuid": "95aa84e9-c56d-450c-a386-74a73063781e@15fc4",
+      "displayName": "",
+      "id": "15fc4",
+      "name": "military-tower.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 896
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "95aa84e9-c56d-450c-a386-74a73063781e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8fd0e": {
+      "importer": "gltf-scene",
+      "uuid": "95aa84e9-c56d-450c-a386-74a73063781e@8fd0e",
+      "displayName": "",
+      "id": "8fd0e",
+      "name": "military-tower.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "95aa84e9-c56d-450c-a386-74a73063781e@15fc4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "95aa84e9-c56d-450c-a386-74a73063781e@ccd45"
+      ],
+      "scenes": [
+        "95aa84e9-c56d-450c-a386-74a73063781e@8fd0e"
+      ]
+    }
+  }
+}

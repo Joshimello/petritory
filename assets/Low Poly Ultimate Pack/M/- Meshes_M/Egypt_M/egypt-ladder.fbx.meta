@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0d51a9ad-6a9f-4c0f-bc6d-05ccfac0370f",
+  "files": [],
+  "subMetas": {
+    "15833": {
+      "importer": "gltf-scene",
+      "uuid": "0d51a9ad-6a9f-4c0f-bc6d-05ccfac0370f@15833",
+      "displayName": "",
+      "id": "15833",
+      "name": "egypt-ladder.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f235": {
+      "importer": "gltf-mesh",
+      "uuid": "0d51a9ad-6a9f-4c0f-bc6d-05ccfac0370f@4f235",
+      "displayName": "",
+      "id": "4f235",
+      "name": "egypt-ladder.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "0d51a9ad-6a9f-4c0f-bc6d-05ccfac0370f@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0d51a9ad-6a9f-4c0f-bc6d-05ccfac0370f@4f235"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0d51a9ad-6a9f-4c0f-bc6d-05ccfac0370f@70f6b"
+      ],
+      "scenes": [
+        "0d51a9ad-6a9f-4c0f-bc6d-05ccfac0370f@15833"
+      ]
+    }
+  }
+}

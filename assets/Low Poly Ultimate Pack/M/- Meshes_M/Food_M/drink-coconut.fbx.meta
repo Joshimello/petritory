@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "025c9968-9ef1-4e4f-ae43-6f2b5531c86e",
+  "files": [],
+  "subMetas": {
+    "97db4": {
+      "importer": "gltf-mesh",
+      "uuid": "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@97db4",
+      "displayName": "",
+      "id": "97db4",
+      "name": "drink-coconut.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a8b8d": {
+      "importer": "gltf-material",
+      "uuid": "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@a8b8d",
+      "displayName": "",
+      "id": "a8b8d",
+      "name": "51 PINK-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3b209": {
+      "importer": "gltf-scene",
+      "uuid": "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@3b209",
+      "displayName": "",
+      "id": "3b209",
+      "name": "drink-coconut.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@97db4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@c9bdb",
+        "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@f542f",
+        "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@a8b8d",
+        "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@1a94b"
+      ],
+      "scenes": [
+        "025c9968-9ef1-4e4f-ae43-6f2b5531c86e@3b209"
+      ]
+    }
+  }
+}

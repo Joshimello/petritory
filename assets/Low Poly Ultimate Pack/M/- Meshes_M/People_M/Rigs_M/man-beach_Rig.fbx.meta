@@ -1,0 +1,166 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "76e57b2d-a5e0-4445-ba2c-4c39504b25ed",
+  "files": [],
+  "subMetas": {
+    "956fb": {
+      "importer": "gltf-mesh",
+      "uuid": "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@956fb",
+      "displayName": "",
+      "id": "956fb",
+      "name": "man-beach_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 452
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77b11": {
+      "importer": "gltf-material",
+      "uuid": "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@77b11",
+      "displayName": "",
+      "id": "77b11",
+      "name": "34 GREEN-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cd40f": {
+      "importer": "gltf-scene",
+      "uuid": "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@cd40f",
+      "displayName": "",
+      "id": "cd40f",
+      "name": "man-beach_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@956fb"
+      ],
+      "skeletons": [
+        "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@4276f",
+        "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@d8a54",
+        "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@77b11",
+        "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@7564b"
+      ],
+      "scenes": [
+        "76e57b2d-a5e0-4445-ba2c-4c39504b25ed@cd40f"
+      ]
+    }
+  }
+}

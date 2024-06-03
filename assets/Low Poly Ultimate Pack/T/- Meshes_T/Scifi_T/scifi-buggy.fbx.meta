@@ -1,0 +1,191 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832",
+  "files": [],
+  "subMetas": {
+    "7fba7": {
+      "importer": "gltf-mesh",
+      "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832@7fba7",
+      "displayName": "",
+      "id": "7fba7",
+      "name": "scifi-buggy-cabin.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 211
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6aa37": {
+      "importer": "gltf-mesh",
+      "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832@6aa37",
+      "displayName": "",
+      "id": "6aa37",
+      "name": "scifi-buggy-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 165
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0f3fc": {
+      "importer": "gltf-mesh",
+      "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832@0f3fc",
+      "displayName": "",
+      "id": "0f3fc",
+      "name": "scifi-buggy-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 165
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17ae1": {
+      "importer": "gltf-mesh",
+      "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832@17ae1",
+      "displayName": "",
+      "id": "17ae1",
+      "name": "scifi-buggy-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 165
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "570ad": {
+      "importer": "gltf-mesh",
+      "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832@570ad",
+      "displayName": "",
+      "id": "570ad",
+      "name": "scifi-buggy-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 165
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0803e": {
+      "importer": "gltf-mesh",
+      "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832@0803e",
+      "displayName": "",
+      "id": "0803e",
+      "name": "scifi-buggy-chasis.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 316
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "81e50": {
+      "importer": "gltf-scene",
+      "uuid": "8587e268-ae4e-42c1-b958-3dc4d4274832@81e50",
+      "displayName": "",
+      "id": "81e50",
+      "name": "scifi-buggy.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8587e268-ae4e-42c1-b958-3dc4d4274832@7fba7",
+        "8587e268-ae4e-42c1-b958-3dc4d4274832@6aa37",
+        "8587e268-ae4e-42c1-b958-3dc4d4274832@0f3fc",
+        "8587e268-ae4e-42c1-b958-3dc4d4274832@17ae1",
+        "8587e268-ae4e-42c1-b958-3dc4d4274832@570ad",
+        "8587e268-ae4e-42c1-b958-3dc4d4274832@0803e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8587e268-ae4e-42c1-b958-3dc4d4274832@ccd45"
+      ],
+      "scenes": [
+        "8587e268-ae4e-42c1-b958-3dc4d4274832@81e50"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "149c353d-e12b-45ad-a33a-97c8edd4517f",
+  "files": [],
+  "subMetas": {
+    "f7575": {
+      "importer": "gltf-mesh",
+      "uuid": "149c353d-e12b-45ad-a33a-97c8edd4517f@f7575",
+      "displayName": "",
+      "id": "f7575",
+      "name": "egypt-stand.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 292
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "149c353d-e12b-45ad-a33a-97c8edd4517f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ec2e0": {
+      "importer": "gltf-scene",
+      "uuid": "149c353d-e12b-45ad-a33a-97c8edd4517f@ec2e0",
+      "displayName": "",
+      "id": "ec2e0",
+      "name": "egypt-stand.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "149c353d-e12b-45ad-a33a-97c8edd4517f@f7575"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "149c353d-e12b-45ad-a33a-97c8edd4517f@ccd45"
+      ],
+      "scenes": [
+        "149c353d-e12b-45ad-a33a-97c8edd4517f@ec2e0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "81012f94-cb6e-4966-b422-ffc11a1169ba",
+  "files": [],
+  "subMetas": {
+    "79a9e": {
+      "importer": "gltf-mesh",
+      "uuid": "81012f94-cb6e-4966-b422-ffc11a1169ba@79a9e",
+      "displayName": "",
+      "id": "79a9e",
+      "name": "woman-geisha.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 418
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "81012f94-cb6e-4966-b422-ffc11a1169ba@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5bc4": {
+      "importer": "gltf-scene",
+      "uuid": "81012f94-cb6e-4966-b422-ffc11a1169ba@a5bc4",
+      "displayName": "",
+      "id": "a5bc4",
+      "name": "woman-geisha.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "81012f94-cb6e-4966-b422-ffc11a1169ba@79a9e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "81012f94-cb6e-4966-b422-ffc11a1169ba@ccd45"
+      ],
+      "scenes": [
+        "81012f94-cb6e-4966-b422-ffc11a1169ba@a5bc4"
+      ]
+    }
+  }
+}

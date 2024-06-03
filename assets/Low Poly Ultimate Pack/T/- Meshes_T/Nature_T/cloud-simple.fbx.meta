@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "10c1d012-2e2b-462a-85c7-0505ab266cef",
+  "files": [],
+  "subMetas": {
+    "609f4": {
+      "importer": "gltf-mesh",
+      "uuid": "10c1d012-2e2b-462a-85c7-0505ab266cef@609f4",
+      "displayName": "",
+      "id": "609f4",
+      "name": "cloud-simple.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc901": {
+      "importer": "gltf-material",
+      "uuid": "10c1d012-2e2b-462a-85c7-0505ab266cef@bc901",
+      "displayName": "",
+      "id": "bc901",
+      "name": "CLOUDS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fb4ce": {
+      "importer": "gltf-scene",
+      "uuid": "10c1d012-2e2b-462a-85c7-0505ab266cef@fb4ce",
+      "displayName": "",
+      "id": "fb4ce",
+      "name": "cloud-simple.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "10c1d012-2e2b-462a-85c7-0505ab266cef@609f4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "10c1d012-2e2b-462a-85c7-0505ab266cef@bc901"
+      ],
+      "scenes": [
+        "10c1d012-2e2b-462a-85c7-0505ab266cef@fb4ce"
+      ]
+    }
+  }
+}

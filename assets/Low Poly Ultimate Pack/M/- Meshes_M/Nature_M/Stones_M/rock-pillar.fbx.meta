@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dfa8933e-17cb-4881-9662-de9021ae8aa7",
+  "files": [],
+  "subMetas": {
+    "581e4": {
+      "importer": "gltf-mesh",
+      "uuid": "dfa8933e-17cb-4881-9662-de9021ae8aa7@581e4",
+      "displayName": "",
+      "id": "581e4",
+      "name": "rock-pillar.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 196
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "dfa8933e-17cb-4881-9662-de9021ae8aa7@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "31ff4": {
+      "importer": "gltf-scene",
+      "uuid": "dfa8933e-17cb-4881-9662-de9021ae8aa7@31ff4",
+      "displayName": "",
+      "id": "31ff4",
+      "name": "rock-pillar.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dfa8933e-17cb-4881-9662-de9021ae8aa7@581e4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dfa8933e-17cb-4881-9662-de9021ae8aa7@7564b"
+      ],
+      "scenes": [
+        "dfa8933e-17cb-4881-9662-de9021ae8aa7@31ff4"
+      ]
+    }
+  }
+}

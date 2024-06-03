@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b84d7": {
+      "importer": "gltf-mesh",
+      "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@b84d7",
+      "displayName": "",
+      "id": "b84d7",
+      "name": "building-cabin-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2740
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a7eb3": {
+      "importer": "gltf-scene",
+      "uuid": "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@a7eb3",
+      "displayName": "",
+      "id": "a7eb3",
+      "name": "building-cabin-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@b84d7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@7441f",
+        "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@17976",
+        "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@d8a54",
+        "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@3759b",
+        "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@d9c22",
+        "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@e3080"
+      ],
+      "scenes": [
+        "e9d28a61-6592-4aaf-a77c-af4e26dd7fc6@a7eb3"
+      ]
+    }
+  }
+}

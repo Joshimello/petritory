@@ -1,0 +1,168 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c6785093-71f6-4afc-b1ea-7303983d5eab",
+  "files": [],
+  "subMetas": {
+    "85537": {
+      "importer": "gltf-mesh",
+      "uuid": "c6785093-71f6-4afc-b1ea-7303983d5eab@85537",
+      "displayName": "",
+      "id": "85537",
+      "name": "LVCP-door.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8db57": {
+      "importer": "gltf-mesh",
+      "uuid": "c6785093-71f6-4afc-b1ea-7303983d5eab@8db57",
+      "displayName": "",
+      "id": "8db57",
+      "name": "LVCP-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1019
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7c39f": {
+      "importer": "gltf-mesh",
+      "uuid": "c6785093-71f6-4afc-b1ea-7303983d5eab@7c39f",
+      "displayName": "",
+      "id": "7c39f",
+      "name": "LVCP-rudder.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "c6785093-71f6-4afc-b1ea-7303983d5eab@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "c6785093-71f6-4afc-b1ea-7303983d5eab@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "c6785093-71f6-4afc-b1ea-7303983d5eab@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "deafc": {
+      "importer": "gltf-scene",
+      "uuid": "c6785093-71f6-4afc-b1ea-7303983d5eab@deafc",
+      "displayName": "",
+      "id": "deafc",
+      "name": "LVCP.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c6785093-71f6-4afc-b1ea-7303983d5eab@8db57",
+        "c6785093-71f6-4afc-b1ea-7303983d5eab@85537",
+        "c6785093-71f6-4afc-b1ea-7303983d5eab@7c39f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c6785093-71f6-4afc-b1ea-7303983d5eab@e3080",
+        "c6785093-71f6-4afc-b1ea-7303983d5eab@a33b3",
+        "c6785093-71f6-4afc-b1ea-7303983d5eab@7441f"
+      ],
+      "scenes": [
+        "c6785093-71f6-4afc-b1ea-7303983d5eab@deafc"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ba9b030f-47c9-4711-b62e-9b8621a00bd1",
+  "files": [],
+  "subMetas": {
+    "97db4": {
+      "importer": "gltf-mesh",
+      "uuid": "ba9b030f-47c9-4711-b62e-9b8621a00bd1@97db4",
+      "displayName": "",
+      "id": "97db4",
+      "name": "drink-coconut.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ba9b030f-47c9-4711-b62e-9b8621a00bd1@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3b209": {
+      "importer": "gltf-scene",
+      "uuid": "ba9b030f-47c9-4711-b62e-9b8621a00bd1@3b209",
+      "displayName": "",
+      "id": "3b209",
+      "name": "drink-coconut.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ba9b030f-47c9-4711-b62e-9b8621a00bd1@97db4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ba9b030f-47c9-4711-b62e-9b8621a00bd1@ccd45"
+      ],
+      "scenes": [
+        "ba9b030f-47c9-4711-b62e-9b8621a00bd1@3b209"
+      ]
+    }
+  }
+}

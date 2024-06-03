@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f551875a-486b-493c-a12c-6e909f024475",
+  "files": [],
+  "subMetas": {
+    "cd223": {
+      "importer": "gltf-mesh",
+      "uuid": "f551875a-486b-493c-a12c-6e909f024475@cd223",
+      "displayName": "",
+      "id": "cd223",
+      "name": "bed-prison.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f551875a-486b-493c-a12c-6e909f024475@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9a561": {
+      "importer": "gltf-scene",
+      "uuid": "f551875a-486b-493c-a12c-6e909f024475@9a561",
+      "displayName": "",
+      "id": "9a561",
+      "name": "bed-prison.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f551875a-486b-493c-a12c-6e909f024475@cd223"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f551875a-486b-493c-a12c-6e909f024475@ccd45"
+      ],
+      "scenes": [
+        "f551875a-486b-493c-a12c-6e909f024475@9a561"
+      ]
+    }
+  }
+}

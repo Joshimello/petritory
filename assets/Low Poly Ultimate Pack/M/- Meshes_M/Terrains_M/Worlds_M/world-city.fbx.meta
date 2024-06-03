@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c",
+  "files": [],
+  "subMetas": {
+    "bc7d4": {
+      "importer": "gltf-mesh",
+      "uuid": "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@bc7d4",
+      "displayName": "",
+      "id": "bc7d4",
+      "name": "world-city.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 344
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "496d7": {
+      "importer": "gltf-scene",
+      "uuid": "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@496d7",
+      "displayName": "",
+      "id": "496d7",
+      "name": "world-city.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@bc7d4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@76e16",
+        "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@b3d93",
+        "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@ee087",
+        "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@d8a54"
+      ],
+      "scenes": [
+        "e1f05a04-8b69-4dbb-8e59-ac44cdcaf29c@496d7"
+      ]
+    }
+  }
+}

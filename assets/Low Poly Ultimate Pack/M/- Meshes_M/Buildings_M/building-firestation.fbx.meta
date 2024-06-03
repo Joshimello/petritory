@@ -1,0 +1,215 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "86491": {
+      "importer": "gltf-material",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@86491",
+      "displayName": "",
+      "id": "86491",
+      "name": "61 EMISSION-ORANGE.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63c91": {
+      "importer": "gltf-mesh",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@63c91",
+      "displayName": "",
+      "id": "63c91",
+      "name": "building-firestation.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2990
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40db3": {
+      "importer": "gltf-material",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@40db3",
+      "displayName": "",
+      "id": "40db3",
+      "name": "25 RED-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6bc85": {
+      "importer": "gltf-material",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@6bc85",
+      "displayName": "",
+      "id": "6bc85",
+      "name": "5 SKIN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2f69": {
+      "importer": "gltf-material",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@e2f69",
+      "displayName": "",
+      "id": "e2f69",
+      "name": "41 BLUE-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ec368": {
+      "importer": "gltf-scene",
+      "uuid": "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@ec368",
+      "displayName": "",
+      "id": "ec368",
+      "name": "building-firestation.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@63c91"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@40db3",
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@76e16",
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@6bc85",
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@e79de",
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@e2f69",
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@17976",
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@f542f",
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@86491"
+      ],
+      "scenes": [
+        "a191a0f9-36bb-40e2-a967-e8f58d4d14b5@ec368"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e98f5dc4-2767-42e2-82e9-1167992a297e",
+  "files": [],
+  "subMetas": {
+    "c0678": {
+      "importer": "gltf-mesh",
+      "uuid": "e98f5dc4-2767-42e2-82e9-1167992a297e@c0678",
+      "displayName": "",
+      "id": "c0678",
+      "name": "man-zulu-scottish.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 675
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e98f5dc4-2767-42e2-82e9-1167992a297e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b0e5a": {
+      "importer": "gltf-scene",
+      "uuid": "e98f5dc4-2767-42e2-82e9-1167992a297e@b0e5a",
+      "displayName": "",
+      "id": "b0e5a",
+      "name": "man-zulu-scottish.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e98f5dc4-2767-42e2-82e9-1167992a297e@c0678"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e98f5dc4-2767-42e2-82e9-1167992a297e@ccd45"
+      ],
+      "scenes": [
+        "e98f5dc4-2767-42e2-82e9-1167992a297e@b0e5a"
+      ]
+    }
+  }
+}

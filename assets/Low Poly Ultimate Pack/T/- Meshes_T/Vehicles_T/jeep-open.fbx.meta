@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d65e29f6-4bd5-4f27-b211-1aef7d95280e",
+  "files": [],
+  "subMetas": {
+    "69a82": {
+      "importer": "gltf-mesh",
+      "uuid": "d65e29f6-4bd5-4f27-b211-1aef7d95280e@69a82",
+      "displayName": "",
+      "id": "69a82",
+      "name": "jeep-open-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "edb49": {
+      "importer": "gltf-mesh",
+      "uuid": "d65e29f6-4bd5-4f27-b211-1aef7d95280e@edb49",
+      "displayName": "",
+      "id": "edb49",
+      "name": "jeep-open-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2ce63": {
+      "importer": "gltf-mesh",
+      "uuid": "d65e29f6-4bd5-4f27-b211-1aef7d95280e@2ce63",
+      "displayName": "",
+      "id": "2ce63",
+      "name": "jeep-open-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "440ab": {
+      "importer": "gltf-mesh",
+      "uuid": "d65e29f6-4bd5-4f27-b211-1aef7d95280e@440ab",
+      "displayName": "",
+      "id": "440ab",
+      "name": "jeep-open-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bebfc": {
+      "importer": "gltf-mesh",
+      "uuid": "d65e29f6-4bd5-4f27-b211-1aef7d95280e@bebfc",
+      "displayName": "",
+      "id": "bebfc",
+      "name": "jeep-open-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d65e29f6-4bd5-4f27-b211-1aef7d95280e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "10daf": {
+      "importer": "gltf-scene",
+      "uuid": "d65e29f6-4bd5-4f27-b211-1aef7d95280e@10daf",
+      "displayName": "",
+      "id": "10daf",
+      "name": "jeep-open.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d65e29f6-4bd5-4f27-b211-1aef7d95280e@69a82",
+        "d65e29f6-4bd5-4f27-b211-1aef7d95280e@edb49",
+        "d65e29f6-4bd5-4f27-b211-1aef7d95280e@2ce63",
+        "d65e29f6-4bd5-4f27-b211-1aef7d95280e@440ab",
+        "d65e29f6-4bd5-4f27-b211-1aef7d95280e@bebfc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d65e29f6-4bd5-4f27-b211-1aef7d95280e@ccd45"
+      ],
+      "scenes": [
+        "d65e29f6-4bd5-4f27-b211-1aef7d95280e@10daf"
+      ]
+    }
+  }
+}

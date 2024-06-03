@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2abb8023-ecf6-4735-82f2-2f3f2ec31bde",
+  "files": [],
+  "subMetas": {
+    "0750b": {
+      "importer": "gltf-mesh",
+      "uuid": "2abb8023-ecf6-4735-82f2-2f3f2ec31bde@0750b",
+      "displayName": "",
+      "id": "0750b",
+      "name": "railing-stone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 246
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2abb8023-ecf6-4735-82f2-2f3f2ec31bde@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45bd8": {
+      "importer": "gltf-scene",
+      "uuid": "2abb8023-ecf6-4735-82f2-2f3f2ec31bde@45bd8",
+      "displayName": "",
+      "id": "45bd8",
+      "name": "railing-stone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2abb8023-ecf6-4735-82f2-2f3f2ec31bde@0750b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2abb8023-ecf6-4735-82f2-2f3f2ec31bde@ccd45"
+      ],
+      "scenes": [
+        "2abb8023-ecf6-4735-82f2-2f3f2ec31bde@45bd8"
+      ]
+    }
+  }
+}

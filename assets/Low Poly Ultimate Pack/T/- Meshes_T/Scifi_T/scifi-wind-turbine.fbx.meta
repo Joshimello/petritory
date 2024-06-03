@@ -1,0 +1,115 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50",
+  "files": [],
+  "subMetas": {
+    "12022": {
+      "importer": "gltf-scene",
+      "uuid": "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50@12022",
+      "displayName": "",
+      "id": "12022",
+      "name": "scifi-wind-turbine.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "543a1": {
+      "importer": "gltf-mesh",
+      "uuid": "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50@543a1",
+      "displayName": "",
+      "id": "543a1",
+      "name": "scifi-wind-turbine-main.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 204
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3a125": {
+      "importer": "gltf-mesh",
+      "uuid": "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50@3a125",
+      "displayName": "",
+      "id": "3a125",
+      "name": "scifi-wind-turbine-base.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50@543a1",
+        "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50@3a125"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50@ccd45"
+      ],
+      "scenes": [
+        "c3de98b3-d7a0-4ded-b01d-06ec1eff1e50@12022"
+      ]
+    }
+  }
+}

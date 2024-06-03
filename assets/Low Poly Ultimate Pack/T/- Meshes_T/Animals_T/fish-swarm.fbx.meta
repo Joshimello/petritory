@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "123065b3-738e-44c5-91f4-92ade61ff2ff",
+  "files": [],
+  "subMetas": {
+    "b2e59": {
+      "importer": "gltf-mesh",
+      "uuid": "123065b3-738e-44c5-91f4-92ade61ff2ff@b2e59",
+      "displayName": "",
+      "id": "b2e59",
+      "name": "fish-swarm.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 286
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "123065b3-738e-44c5-91f4-92ade61ff2ff@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "11d6e": {
+      "importer": "gltf-scene",
+      "uuid": "123065b3-738e-44c5-91f4-92ade61ff2ff@11d6e",
+      "displayName": "",
+      "id": "11d6e",
+      "name": "fish-swarm.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "123065b3-738e-44c5-91f4-92ade61ff2ff@b2e59"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "123065b3-738e-44c5-91f4-92ade61ff2ff@ccd45"
+      ],
+      "scenes": [
+        "123065b3-738e-44c5-91f4-92ade61ff2ff@11d6e"
+      ]
+    }
+  }
+}

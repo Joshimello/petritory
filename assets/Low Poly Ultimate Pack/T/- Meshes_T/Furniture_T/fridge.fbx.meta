@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8f24f991-85be-47a8-8b87-e3bfb3a8fb3e",
+  "files": [],
+  "subMetas": {
+    "9a277": {
+      "importer": "gltf-mesh",
+      "uuid": "8f24f991-85be-47a8-8b87-e3bfb3a8fb3e@9a277",
+      "displayName": "",
+      "id": "9a277",
+      "name": "fridge.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "8f24f991-85be-47a8-8b87-e3bfb3a8fb3e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3b370": {
+      "importer": "gltf-scene",
+      "uuid": "8f24f991-85be-47a8-8b87-e3bfb3a8fb3e@3b370",
+      "displayName": "",
+      "id": "3b370",
+      "name": "fridge.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8f24f991-85be-47a8-8b87-e3bfb3a8fb3e@9a277"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8f24f991-85be-47a8-8b87-e3bfb3a8fb3e@ccd45"
+      ],
+      "scenes": [
+        "8f24f991-85be-47a8-8b87-e3bfb3a8fb3e@3b370"
+      ]
+    }
+  }
+}

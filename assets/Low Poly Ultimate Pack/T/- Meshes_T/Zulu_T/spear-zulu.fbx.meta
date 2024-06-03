@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b82aa0dd-ed6e-4fe7-a5a2-e20b0b0cc2f8",
+  "files": [],
+  "subMetas": {
+    "44233": {
+      "importer": "gltf-mesh",
+      "uuid": "b82aa0dd-ed6e-4fe7-a5a2-e20b0b0cc2f8@44233",
+      "displayName": "",
+      "id": "44233",
+      "name": "spear-zulu.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 146
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b82aa0dd-ed6e-4fe7-a5a2-e20b0b0cc2f8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0139d": {
+      "importer": "gltf-scene",
+      "uuid": "b82aa0dd-ed6e-4fe7-a5a2-e20b0b0cc2f8@0139d",
+      "displayName": "",
+      "id": "0139d",
+      "name": "spear-zulu.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b82aa0dd-ed6e-4fe7-a5a2-e20b0b0cc2f8@44233"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b82aa0dd-ed6e-4fe7-a5a2-e20b0b0cc2f8@ccd45"
+      ],
+      "scenes": [
+        "b82aa0dd-ed6e-4fe7-a5a2-e20b0b0cc2f8@0139d"
+      ]
+    }
+  }
+}

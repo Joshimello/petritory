@@ -1,0 +1,134 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f65a30a2-c88e-4cff-9307-8d731638e59d",
+  "files": [],
+  "subMetas": {
+    "85537": {
+      "importer": "gltf-mesh",
+      "uuid": "f65a30a2-c88e-4cff-9307-8d731638e59d@85537",
+      "displayName": "",
+      "id": "85537",
+      "name": "LVCP-door.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8db57": {
+      "importer": "gltf-mesh",
+      "uuid": "f65a30a2-c88e-4cff-9307-8d731638e59d@8db57",
+      "displayName": "",
+      "id": "8db57",
+      "name": "LVCP-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1019
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7c39f": {
+      "importer": "gltf-mesh",
+      "uuid": "f65a30a2-c88e-4cff-9307-8d731638e59d@7c39f",
+      "displayName": "",
+      "id": "7c39f",
+      "name": "LVCP-rudder.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f65a30a2-c88e-4cff-9307-8d731638e59d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "deafc": {
+      "importer": "gltf-scene",
+      "uuid": "f65a30a2-c88e-4cff-9307-8d731638e59d@deafc",
+      "displayName": "",
+      "id": "deafc",
+      "name": "LVCP.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f65a30a2-c88e-4cff-9307-8d731638e59d@8db57",
+        "f65a30a2-c88e-4cff-9307-8d731638e59d@85537",
+        "f65a30a2-c88e-4cff-9307-8d731638e59d@7c39f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f65a30a2-c88e-4cff-9307-8d731638e59d@ccd45"
+      ],
+      "scenes": [
+        "f65a30a2-c88e-4cff-9307-8d731638e59d@deafc"
+      ]
+    }
+  }
+}

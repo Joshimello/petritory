@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9fc8e83f-bd6a-4202-9898-d051d9601862",
+  "files": [],
+  "subMetas": {
+    "56980": {
+      "importer": "gltf-mesh",
+      "uuid": "9fc8e83f-bd6a-4202-9898-d051d9601862@56980",
+      "displayName": "",
+      "id": "56980",
+      "name": "clouds.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 306
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "9fc8e83f-bd6a-4202-9898-d051d9601862@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8aab": {
+      "importer": "gltf-scene",
+      "uuid": "9fc8e83f-bd6a-4202-9898-d051d9601862@c8aab",
+      "displayName": "",
+      "id": "c8aab",
+      "name": "clouds.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9fc8e83f-bd6a-4202-9898-d051d9601862@56980"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9fc8e83f-bd6a-4202-9898-d051d9601862@fc633"
+      ],
+      "scenes": [
+        "9fc8e83f-bd6a-4202-9898-d051d9601862@c8aab"
+      ]
+    }
+  }
+}

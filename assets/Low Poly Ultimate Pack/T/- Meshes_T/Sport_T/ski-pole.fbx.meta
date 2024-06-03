@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ff9f3cf8-a8db-4618-b87a-f399fa36a956",
+  "files": [],
+  "subMetas": {
+    "62173": {
+      "importer": "gltf-scene",
+      "uuid": "ff9f3cf8-a8db-4618-b87a-f399fa36a956@62173",
+      "displayName": "",
+      "id": "62173",
+      "name": "ski-pole.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6fc1c": {
+      "importer": "gltf-mesh",
+      "uuid": "ff9f3cf8-a8db-4618-b87a-f399fa36a956@6fc1c",
+      "displayName": "",
+      "id": "6fc1c",
+      "name": "ski-pole.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 98
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ff9f3cf8-a8db-4618-b87a-f399fa36a956@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ff9f3cf8-a8db-4618-b87a-f399fa36a956@6fc1c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ff9f3cf8-a8db-4618-b87a-f399fa36a956@ccd45"
+      ],
+      "scenes": [
+        "ff9f3cf8-a8db-4618-b87a-f399fa36a956@62173"
+      ]
+    }
+  }
+}

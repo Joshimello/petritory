@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bda86547-d95f-4e85-8c88-5c41fd4c117b",
+  "files": [],
+  "subMetas": {
+    "56893": {
+      "importer": "gltf-mesh",
+      "uuid": "bda86547-d95f-4e85-8c88-5c41fd4c117b@56893",
+      "displayName": "",
+      "id": "56893",
+      "name": "tile-runway-intersection-t.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bda86547-d95f-4e85-8c88-5c41fd4c117b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cee95": {
+      "importer": "gltf-scene",
+      "uuid": "bda86547-d95f-4e85-8c88-5c41fd4c117b@cee95",
+      "displayName": "",
+      "id": "cee95",
+      "name": "tile-runway-intersection-t.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bda86547-d95f-4e85-8c88-5c41fd4c117b@56893"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bda86547-d95f-4e85-8c88-5c41fd4c117b@ccd45"
+      ],
+      "scenes": [
+        "bda86547-d95f-4e85-8c88-5c41fd4c117b@cee95"
+      ]
+    }
+  }
+}

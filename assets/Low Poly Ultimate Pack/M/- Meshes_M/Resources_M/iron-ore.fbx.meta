@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6981bdcf-a2d8-41ab-a152-9cf309a756f7",
+  "files": [],
+  "subMetas": {
+    "097db": {
+      "importer": "gltf-mesh",
+      "uuid": "6981bdcf-a2d8-41ab-a152-9cf309a756f7@097db",
+      "displayName": "",
+      "id": "097db",
+      "name": "iron-ore.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "6981bdcf-a2d8-41ab-a152-9cf309a756f7@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f3227": {
+      "importer": "gltf-scene",
+      "uuid": "6981bdcf-a2d8-41ab-a152-9cf309a756f7@f3227",
+      "displayName": "",
+      "id": "f3227",
+      "name": "iron-ore.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6981bdcf-a2d8-41ab-a152-9cf309a756f7@097db"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6981bdcf-a2d8-41ab-a152-9cf309a756f7@9f402"
+      ],
+      "scenes": [
+        "6981bdcf-a2d8-41ab-a152-9cf309a756f7@f3227"
+      ]
+    }
+  }
+}

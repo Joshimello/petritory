@@ -1,0 +1,232 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bb024383-1844-444a-a966-7250fa31c05b",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "142b6": {
+      "importer": "gltf-mesh",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@142b6",
+      "displayName": "",
+      "id": "142b6",
+      "name": "industry-factory-old.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2275
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6bc85": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@6bc85",
+      "displayName": "",
+      "id": "6bc85",
+      "name": "5 SKIN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "18c2c": {
+      "importer": "gltf-material",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@18c2c",
+      "displayName": "",
+      "id": "18c2c",
+      "name": "4 SKIN.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4d6b8": {
+      "importer": "gltf-scene",
+      "uuid": "bb024383-1844-444a-a966-7250fa31c05b@4d6b8",
+      "displayName": "",
+      "id": "4d6b8",
+      "name": "industry-factory-old.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bb024383-1844-444a-a966-7250fa31c05b@142b6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bb024383-1844-444a-a966-7250fa31c05b@17976",
+        "bb024383-1844-444a-a966-7250fa31c05b@ee087",
+        "bb024383-1844-444a-a966-7250fa31c05b@a33b3",
+        "bb024383-1844-444a-a966-7250fa31c05b@3759b",
+        "bb024383-1844-444a-a966-7250fa31c05b@f542f",
+        "bb024383-1844-444a-a966-7250fa31c05b@6bc85",
+        "bb024383-1844-444a-a966-7250fa31c05b@76e16",
+        "bb024383-1844-444a-a966-7250fa31c05b@e3080",
+        "bb024383-1844-444a-a966-7250fa31c05b@18c2c"
+      ],
+      "scenes": [
+        "bb024383-1844-444a-a966-7250fa31c05b@4d6b8"
+      ]
+    }
+  }
+}

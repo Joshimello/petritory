@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "192ece48-f83b-43a2-96a6-b3b534ddd598",
+  "files": [],
+  "subMetas": {
+    "e3da4": {
+      "importer": "gltf-mesh",
+      "uuid": "192ece48-f83b-43a2-96a6-b3b534ddd598@e3da4",
+      "displayName": "",
+      "id": "e3da4",
+      "name": "fence-stone-gate-small.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "675ff": {
+      "importer": "gltf-material",
+      "uuid": "192ece48-f83b-43a2-96a6-b3b534ddd598@675ff",
+      "displayName": "",
+      "id": "675ff",
+      "name": "35 GREEN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "abe40": {
+      "importer": "gltf-scene",
+      "uuid": "192ece48-f83b-43a2-96a6-b3b534ddd598@abe40",
+      "displayName": "",
+      "id": "abe40",
+      "name": "fence-stone-gate-small.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "192ece48-f83b-43a2-96a6-b3b534ddd598@e3da4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "192ece48-f83b-43a2-96a6-b3b534ddd598@675ff"
+      ],
+      "scenes": [
+        "192ece48-f83b-43a2-96a6-b3b534ddd598@abe40"
+      ]
+    }
+  }
+}

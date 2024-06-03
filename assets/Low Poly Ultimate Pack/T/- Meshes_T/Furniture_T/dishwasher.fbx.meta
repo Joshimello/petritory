@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "99703499-acb4-4baf-b5e6-b24da302a0b9",
+  "files": [],
+  "subMetas": {
+    "68052": {
+      "importer": "gltf-mesh",
+      "uuid": "99703499-acb4-4baf-b5e6-b24da302a0b9@68052",
+      "displayName": "",
+      "id": "68052",
+      "name": "dishwasher.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "99703499-acb4-4baf-b5e6-b24da302a0b9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a96df": {
+      "importer": "gltf-scene",
+      "uuid": "99703499-acb4-4baf-b5e6-b24da302a0b9@a96df",
+      "displayName": "",
+      "id": "a96df",
+      "name": "dishwasher.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "99703499-acb4-4baf-b5e6-b24da302a0b9@68052"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "99703499-acb4-4baf-b5e6-b24da302a0b9@ccd45"
+      ],
+      "scenes": [
+        "99703499-acb4-4baf-b5e6-b24da302a0b9@a96df"
+      ]
+    }
+  }
+}

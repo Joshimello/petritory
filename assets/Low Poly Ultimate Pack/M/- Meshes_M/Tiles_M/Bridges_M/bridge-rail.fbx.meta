@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "27e3a4c6-2d0b-442f-bd27-a419ff4f6973",
+  "files": [],
+  "subMetas": {
+    "d639f": {
+      "importer": "gltf-mesh",
+      "uuid": "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@d639f",
+      "displayName": "",
+      "id": "d639f",
+      "name": "bridge-rail.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 340
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d524b": {
+      "importer": "gltf-scene",
+      "uuid": "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@d524b",
+      "displayName": "",
+      "id": "d524b",
+      "name": "bridge-rail.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@d639f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@7441f",
+        "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@e3080",
+        "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@ee087",
+        "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@d8a54",
+        "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@76e16"
+      ],
+      "scenes": [
+        "27e3a4c6-2d0b-442f-bd27-a419ff4f6973@d524b"
+      ]
+    }
+  }
+}

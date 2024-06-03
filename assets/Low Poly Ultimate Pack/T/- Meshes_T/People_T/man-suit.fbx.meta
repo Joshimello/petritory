@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bef0a2e9-2d5a-42e5-90f0-cdfe060cf848",
+  "files": [],
+  "subMetas": {
+    "e3dda": {
+      "importer": "gltf-mesh",
+      "uuid": "bef0a2e9-2d5a-42e5-90f0-cdfe060cf848@e3dda",
+      "displayName": "",
+      "id": "e3dda",
+      "name": "man-suit.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 542
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bef0a2e9-2d5a-42e5-90f0-cdfe060cf848@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3d10e": {
+      "importer": "gltf-scene",
+      "uuid": "bef0a2e9-2d5a-42e5-90f0-cdfe060cf848@3d10e",
+      "displayName": "",
+      "id": "3d10e",
+      "name": "man-suit.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bef0a2e9-2d5a-42e5-90f0-cdfe060cf848@e3dda"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bef0a2e9-2d5a-42e5-90f0-cdfe060cf848@ccd45"
+      ],
+      "scenes": [
+        "bef0a2e9-2d5a-42e5-90f0-cdfe060cf848@3d10e"
+      ]
+    }
+  }
+}

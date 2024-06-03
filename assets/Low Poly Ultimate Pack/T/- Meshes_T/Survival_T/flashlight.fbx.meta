@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8afc9692-bd4e-4db1-9c0b-a9f331c2ec3f",
+  "files": [],
+  "subMetas": {
+    "1e0ee": {
+      "importer": "gltf-mesh",
+      "uuid": "8afc9692-bd4e-4db1-9c0b-a9f331c2ec3f@1e0ee",
+      "displayName": "",
+      "id": "1e0ee",
+      "name": "flashlight.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "8afc9692-bd4e-4db1-9c0b-a9f331c2ec3f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ff939": {
+      "importer": "gltf-scene",
+      "uuid": "8afc9692-bd4e-4db1-9c0b-a9f331c2ec3f@ff939",
+      "displayName": "",
+      "id": "ff939",
+      "name": "flashlight.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8afc9692-bd4e-4db1-9c0b-a9f331c2ec3f@1e0ee"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8afc9692-bd4e-4db1-9c0b-a9f331c2ec3f@ccd45"
+      ],
+      "scenes": [
+        "8afc9692-bd4e-4db1-9c0b-a9f331c2ec3f@ff939"
+      ]
+    }
+  }
+}

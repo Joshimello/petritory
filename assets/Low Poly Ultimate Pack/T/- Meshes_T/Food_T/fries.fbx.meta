@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a82eab54-0c4c-465f-94b5-b907e680de87",
+  "files": [],
+  "subMetas": {
+    "9bc8a": {
+      "importer": "gltf-mesh",
+      "uuid": "a82eab54-0c4c-465f-94b5-b907e680de87@9bc8a",
+      "displayName": "",
+      "id": "9bc8a",
+      "name": "fries.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a82eab54-0c4c-465f-94b5-b907e680de87@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f0b4": {
+      "importer": "gltf-scene",
+      "uuid": "a82eab54-0c4c-465f-94b5-b907e680de87@9f0b4",
+      "displayName": "",
+      "id": "9f0b4",
+      "name": "fries.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a82eab54-0c4c-465f-94b5-b907e680de87@9bc8a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a82eab54-0c4c-465f-94b5-b907e680de87@ccd45"
+      ],
+      "scenes": [
+        "a82eab54-0c4c-465f-94b5-b907e680de87@9f0b4"
+      ]
+    }
+  }
+}

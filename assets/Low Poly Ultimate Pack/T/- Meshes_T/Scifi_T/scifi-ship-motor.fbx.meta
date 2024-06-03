@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7c73fe94-ef2d-412f-b78e-3e4aa37b2eff",
+  "files": [],
+  "subMetas": {
+    "d51a4": {
+      "importer": "gltf-mesh",
+      "uuid": "7c73fe94-ef2d-412f-b78e-3e4aa37b2eff@d51a4",
+      "displayName": "",
+      "id": "d51a4",
+      "name": "Circle.004.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 384
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "7c73fe94-ef2d-412f-b78e-3e4aa37b2eff@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1bf1f": {
+      "importer": "gltf-scene",
+      "uuid": "7c73fe94-ef2d-412f-b78e-3e4aa37b2eff@1bf1f",
+      "displayName": "",
+      "id": "1bf1f",
+      "name": "scifi-ship-motor.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7c73fe94-ef2d-412f-b78e-3e4aa37b2eff@d51a4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7c73fe94-ef2d-412f-b78e-3e4aa37b2eff@ccd45"
+      ],
+      "scenes": [
+        "7c73fe94-ef2d-412f-b78e-3e4aa37b2eff@1bf1f"
+      ]
+    }
+  }
+}

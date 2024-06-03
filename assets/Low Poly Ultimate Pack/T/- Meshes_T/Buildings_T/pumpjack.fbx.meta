@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "602de67d-cbca-4561-873f-ae410681b64c",
+  "files": [],
+  "subMetas": {
+    "384f0": {
+      "importer": "gltf-mesh",
+      "uuid": "602de67d-cbca-4561-873f-ae410681b64c@384f0",
+      "displayName": "",
+      "id": "384f0",
+      "name": "pumpjack.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1126
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "602de67d-cbca-4561-873f-ae410681b64c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "83d1c": {
+      "importer": "gltf-scene",
+      "uuid": "602de67d-cbca-4561-873f-ae410681b64c@83d1c",
+      "displayName": "",
+      "id": "83d1c",
+      "name": "pumpjack.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "602de67d-cbca-4561-873f-ae410681b64c@384f0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "602de67d-cbca-4561-873f-ae410681b64c@ccd45"
+      ],
+      "scenes": [
+        "602de67d-cbca-4561-873f-ae410681b64c@83d1c"
+      ]
+    }
+  }
+}

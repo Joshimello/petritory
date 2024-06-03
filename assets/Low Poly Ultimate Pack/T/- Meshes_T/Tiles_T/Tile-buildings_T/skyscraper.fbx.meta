@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f6e47106-780e-4ff1-8c70-210bb224b427",
+  "files": [],
+  "subMetas": {
+    "f19d0": {
+      "importer": "gltf-mesh",
+      "uuid": "f6e47106-780e-4ff1-8c70-210bb224b427@f19d0",
+      "displayName": "",
+      "id": "f19d0",
+      "name": "skyscraper.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 888
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f6e47106-780e-4ff1-8c70-210bb224b427@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "94ad8": {
+      "importer": "gltf-scene",
+      "uuid": "f6e47106-780e-4ff1-8c70-210bb224b427@94ad8",
+      "displayName": "",
+      "id": "94ad8",
+      "name": "skyscraper.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f6e47106-780e-4ff1-8c70-210bb224b427@f19d0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f6e47106-780e-4ff1-8c70-210bb224b427@ccd45"
+      ],
+      "scenes": [
+        "f6e47106-780e-4ff1-8c70-210bb224b427@94ad8"
+      ]
+    }
+  }
+}

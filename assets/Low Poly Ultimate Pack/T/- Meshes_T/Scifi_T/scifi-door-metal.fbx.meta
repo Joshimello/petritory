@@ -1,0 +1,134 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf",
+  "files": [],
+  "subMetas": {
+    "1450e": {
+      "importer": "gltf-mesh",
+      "uuid": "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@1450e",
+      "displayName": "",
+      "id": "1450e",
+      "name": "scifi-door-frame-metal.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8401": {
+      "importer": "gltf-mesh",
+      "uuid": "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@b8401",
+      "displayName": "",
+      "id": "b8401",
+      "name": "scifi-door-metal_L.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 82
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08fa7": {
+      "importer": "gltf-mesh",
+      "uuid": "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@08fa7",
+      "displayName": "",
+      "id": "08fa7",
+      "name": "scifi-door-metal_R.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 42
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c96cb": {
+      "importer": "gltf-scene",
+      "uuid": "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@c96cb",
+      "displayName": "",
+      "id": "c96cb",
+      "name": "scifi-door-metal.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@1450e",
+        "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@b8401",
+        "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@08fa7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@ccd45"
+      ],
+      "scenes": [
+        "e9e8a57d-baec-4acd-b6bf-92aab22cd6bf@c96cb"
+      ]
+    }
+  }
+}

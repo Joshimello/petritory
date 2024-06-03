@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "af3105ee-b161-409a-a31c-7865ec094753",
+  "files": [],
+  "subMetas": {
+    "e33b7": {
+      "importer": "gltf-mesh",
+      "uuid": "af3105ee-b161-409a-a31c-7865ec094753@e33b7",
+      "displayName": "",
+      "id": "e33b7",
+      "name": "woman-princess.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 518
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "af3105ee-b161-409a-a31c-7865ec094753@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "56e7f": {
+      "importer": "gltf-scene",
+      "uuid": "af3105ee-b161-409a-a31c-7865ec094753@56e7f",
+      "displayName": "",
+      "id": "56e7f",
+      "name": "woman-princess.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "af3105ee-b161-409a-a31c-7865ec094753@e33b7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "af3105ee-b161-409a-a31c-7865ec094753@ccd45"
+      ],
+      "scenes": [
+        "af3105ee-b161-409a-a31c-7865ec094753@56e7f"
+      ]
+    }
+  }
+}

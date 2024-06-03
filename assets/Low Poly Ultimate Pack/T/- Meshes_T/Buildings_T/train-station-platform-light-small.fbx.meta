@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "cfac6967-549e-4a28-a36f-8599f4488a29",
+  "files": [],
+  "subMetas": {
+    "0c4ad": {
+      "importer": "gltf-mesh",
+      "uuid": "cfac6967-549e-4a28-a36f-8599f4488a29@0c4ad",
+      "displayName": "",
+      "id": "0c4ad",
+      "name": "train-station-platform-light-small.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 328
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "cfac6967-549e-4a28-a36f-8599f4488a29@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b77fe": {
+      "importer": "gltf-scene",
+      "uuid": "cfac6967-549e-4a28-a36f-8599f4488a29@b77fe",
+      "displayName": "",
+      "id": "b77fe",
+      "name": "train-station-platform-light-small.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "cfac6967-549e-4a28-a36f-8599f4488a29@0c4ad"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "cfac6967-549e-4a28-a36f-8599f4488a29@ccd45"
+      ],
+      "scenes": [
+        "cfac6967-549e-4a28-a36f-8599f4488a29@b77fe"
+      ]
+    }
+  }
+}

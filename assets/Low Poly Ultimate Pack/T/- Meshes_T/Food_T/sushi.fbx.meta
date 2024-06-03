@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e8f65ba8-e371-423a-abb5-e34573ab430a",
+  "files": [],
+  "subMetas": {
+    "a59f5": {
+      "importer": "gltf-mesh",
+      "uuid": "e8f65ba8-e371-423a-abb5-e34573ab430a@a59f5",
+      "displayName": "",
+      "id": "a59f5",
+      "name": "sushi.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 264
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e8f65ba8-e371-423a-abb5-e34573ab430a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5ec0a": {
+      "importer": "gltf-scene",
+      "uuid": "e8f65ba8-e371-423a-abb5-e34573ab430a@5ec0a",
+      "displayName": "",
+      "id": "5ec0a",
+      "name": "sushi.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e8f65ba8-e371-423a-abb5-e34573ab430a@a59f5"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e8f65ba8-e371-423a-abb5-e34573ab430a@ccd45"
+      ],
+      "scenes": [
+        "e8f65ba8-e371-423a-abb5-e34573ab430a@5ec0a"
+      ]
+    }
+  }
+}

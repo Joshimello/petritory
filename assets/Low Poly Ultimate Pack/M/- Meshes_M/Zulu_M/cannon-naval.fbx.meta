@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fa517085-d853-405f-9457-8d5a34156577",
+  "files": [],
+  "subMetas": {
+    "7cf62": {
+      "importer": "gltf-mesh",
+      "uuid": "fa517085-d853-405f-9457-8d5a34156577@7cf62",
+      "displayName": "",
+      "id": "7cf62",
+      "name": "cannon-naval.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 858
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "fa517085-d853-405f-9457-8d5a34156577@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "fa517085-d853-405f-9457-8d5a34156577@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "fa517085-d853-405f-9457-8d5a34156577@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "fa517085-d853-405f-9457-8d5a34156577@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "60ac3": {
+      "importer": "gltf-scene",
+      "uuid": "fa517085-d853-405f-9457-8d5a34156577@60ac3",
+      "displayName": "",
+      "id": "60ac3",
+      "name": "cannon-naval.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fa517085-d853-405f-9457-8d5a34156577@7cf62"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fa517085-d853-405f-9457-8d5a34156577@e3080",
+        "fa517085-d853-405f-9457-8d5a34156577@7441f",
+        "fa517085-d853-405f-9457-8d5a34156577@b3d93",
+        "fa517085-d853-405f-9457-8d5a34156577@eafeb"
+      ],
+      "scenes": [
+        "fa517085-d853-405f-9457-8d5a34156577@60ac3"
+      ]
+    }
+  }
+}

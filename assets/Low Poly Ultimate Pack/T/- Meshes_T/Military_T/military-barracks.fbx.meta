@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "380f08be-0bb3-46c2-8200-4e22c1ca9806",
+  "files": [],
+  "subMetas": {
+    "f39ce": {
+      "importer": "gltf-mesh",
+      "uuid": "380f08be-0bb3-46c2-8200-4e22c1ca9806@f39ce",
+      "displayName": "",
+      "id": "f39ce",
+      "name": "military-barracks.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1518
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "380f08be-0bb3-46c2-8200-4e22c1ca9806@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d7da1": {
+      "importer": "gltf-scene",
+      "uuid": "380f08be-0bb3-46c2-8200-4e22c1ca9806@d7da1",
+      "displayName": "",
+      "id": "d7da1",
+      "name": "military-barracks.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "380f08be-0bb3-46c2-8200-4e22c1ca9806@f39ce"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "380f08be-0bb3-46c2-8200-4e22c1ca9806@ccd45"
+      ],
+      "scenes": [
+        "380f08be-0bb3-46c2-8200-4e22c1ca9806@d7da1"
+      ]
+    }
+  }
+}

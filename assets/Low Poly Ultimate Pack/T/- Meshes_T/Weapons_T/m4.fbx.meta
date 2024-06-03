@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "cfdeff31-65fe-4d1a-aed6-406a85187c2b",
+  "files": [],
+  "subMetas": {
+    "e0380": {
+      "importer": "gltf-mesh",
+      "uuid": "cfdeff31-65fe-4d1a-aed6-406a85187c2b@e0380",
+      "displayName": "",
+      "id": "e0380",
+      "name": "m4.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "cfdeff31-65fe-4d1a-aed6-406a85187c2b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a052e": {
+      "importer": "gltf-scene",
+      "uuid": "cfdeff31-65fe-4d1a-aed6-406a85187c2b@a052e",
+      "displayName": "",
+      "id": "a052e",
+      "name": "m4.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "cfdeff31-65fe-4d1a-aed6-406a85187c2b@e0380"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "cfdeff31-65fe-4d1a-aed6-406a85187c2b@ccd45"
+      ],
+      "scenes": [
+        "cfdeff31-65fe-4d1a-aed6-406a85187c2b@a052e"
+      ]
+    }
+  }
+}

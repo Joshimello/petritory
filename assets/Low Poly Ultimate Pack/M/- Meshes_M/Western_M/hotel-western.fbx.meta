@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "100af907-3bb8-45b7-858c-b31561d6811a",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "100af907-3bb8-45b7-858c-b31561d6811a@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "09a49": {
+      "importer": "gltf-mesh",
+      "uuid": "100af907-3bb8-45b7-858c-b31561d6811a@09a49",
+      "displayName": "",
+      "id": "09a49",
+      "name": "hotel-western.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "100af907-3bb8-45b7-858c-b31561d6811a@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "100af907-3bb8-45b7-858c-b31561d6811a@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "100af907-3bb8-45b7-858c-b31561d6811a@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b15d": {
+      "importer": "gltf-scene",
+      "uuid": "100af907-3bb8-45b7-858c-b31561d6811a@5b15d",
+      "displayName": "",
+      "id": "5b15d",
+      "name": "hotel-western.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "100af907-3bb8-45b7-858c-b31561d6811a@09a49"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "100af907-3bb8-45b7-858c-b31561d6811a@17976",
+        "100af907-3bb8-45b7-858c-b31561d6811a@1a94b",
+        "100af907-3bb8-45b7-858c-b31561d6811a@7564b",
+        "100af907-3bb8-45b7-858c-b31561d6811a@d8a54"
+      ],
+      "scenes": [
+        "100af907-3bb8-45b7-858c-b31561d6811a@5b15d"
+      ]
+    }
+  }
+}

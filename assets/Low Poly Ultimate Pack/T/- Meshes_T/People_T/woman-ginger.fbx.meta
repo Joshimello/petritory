@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "20ec1db7-802f-4f6b-b5a8-b882ee253983",
+  "files": [],
+  "subMetas": {
+    "b7818": {
+      "importer": "gltf-mesh",
+      "uuid": "20ec1db7-802f-4f6b-b5a8-b882ee253983@b7818",
+      "displayName": "",
+      "id": "b7818",
+      "name": "woman-ginger.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 434
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "20ec1db7-802f-4f6b-b5a8-b882ee253983@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "41c08": {
+      "importer": "gltf-scene",
+      "uuid": "20ec1db7-802f-4f6b-b5a8-b882ee253983@41c08",
+      "displayName": "",
+      "id": "41c08",
+      "name": "woman-ginger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "20ec1db7-802f-4f6b-b5a8-b882ee253983@b7818"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "20ec1db7-802f-4f6b-b5a8-b882ee253983@ccd45"
+      ],
+      "scenes": [
+        "20ec1db7-802f-4f6b-b5a8-b882ee253983@41c08"
+      ]
+    }
+  }
+}

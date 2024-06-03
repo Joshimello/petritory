@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7f5cbb66-8f7b-4329-a703-40bb8c1ca063",
+  "files": [],
+  "subMetas": {
+    "46030": {
+      "importer": "gltf-mesh",
+      "uuid": "7f5cbb66-8f7b-4329-a703-40bb8c1ca063@46030",
+      "displayName": "",
+      "id": "46030",
+      "name": "flour-pack.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 76
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "7f5cbb66-8f7b-4329-a703-40bb8c1ca063@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e1830": {
+      "importer": "gltf-scene",
+      "uuid": "7f5cbb66-8f7b-4329-a703-40bb8c1ca063@e1830",
+      "displayName": "",
+      "id": "e1830",
+      "name": "flour-pack.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7f5cbb66-8f7b-4329-a703-40bb8c1ca063@46030"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7f5cbb66-8f7b-4329-a703-40bb8c1ca063@ccd45"
+      ],
+      "scenes": [
+        "7f5cbb66-8f7b-4329-a703-40bb8c1ca063@e1830"
+      ]
+    }
+  }
+}

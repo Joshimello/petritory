@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f81e2280-d140-4190-9f0c-12e06f0f4716",
+  "files": [],
+  "subMetas": {
+    "a5b85": {
+      "importer": "gltf-mesh",
+      "uuid": "f81e2280-d140-4190-9f0c-12e06f0f4716@a5b85",
+      "displayName": "",
+      "id": "a5b85",
+      "name": "man-EOD.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 464
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f81e2280-d140-4190-9f0c-12e06f0f4716@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b1aff": {
+      "importer": "gltf-scene",
+      "uuid": "f81e2280-d140-4190-9f0c-12e06f0f4716@b1aff",
+      "displayName": "",
+      "id": "b1aff",
+      "name": "man-EOD.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f81e2280-d140-4190-9f0c-12e06f0f4716@a5b85"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f81e2280-d140-4190-9f0c-12e06f0f4716@ccd45"
+      ],
+      "scenes": [
+        "f81e2280-d140-4190-9f0c-12e06f0f4716@b1aff"
+      ]
+    }
+  }
+}

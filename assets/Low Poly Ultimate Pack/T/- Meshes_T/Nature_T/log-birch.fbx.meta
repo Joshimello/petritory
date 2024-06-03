@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2f9e2f55-2a2e-40cf-844a-2027de2db39f",
+  "files": [],
+  "subMetas": {
+    "09e41": {
+      "importer": "gltf-mesh",
+      "uuid": "2f9e2f55-2a2e-40cf-844a-2027de2db39f@09e41",
+      "displayName": "",
+      "id": "09e41",
+      "name": "log-birch.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2f9e2f55-2a2e-40cf-844a-2027de2db39f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f5f4": {
+      "importer": "gltf-scene",
+      "uuid": "2f9e2f55-2a2e-40cf-844a-2027de2db39f@9f5f4",
+      "displayName": "",
+      "id": "9f5f4",
+      "name": "log-birch.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2f9e2f55-2a2e-40cf-844a-2027de2db39f@09e41"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2f9e2f55-2a2e-40cf-844a-2027de2db39f@ccd45"
+      ],
+      "scenes": [
+        "2f9e2f55-2a2e-40cf-844a-2027de2db39f@9f5f4"
+      ]
+    }
+  }
+}

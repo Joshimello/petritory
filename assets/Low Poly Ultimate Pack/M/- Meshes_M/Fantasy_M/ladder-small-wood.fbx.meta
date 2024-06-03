@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "20a9575c-353a-4b2d-bae0-aeaf20988ab5",
+  "files": [],
+  "subMetas": {
+    "4f562": {
+      "importer": "gltf-mesh",
+      "uuid": "20a9575c-353a-4b2d-bae0-aeaf20988ab5@4f562",
+      "displayName": "",
+      "id": "4f562",
+      "name": "ladder-small-wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 204
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "20a9575c-353a-4b2d-bae0-aeaf20988ab5@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e301b": {
+      "importer": "gltf-scene",
+      "uuid": "20a9575c-353a-4b2d-bae0-aeaf20988ab5@e301b",
+      "displayName": "",
+      "id": "e301b",
+      "name": "ladder-small-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "20a9575c-353a-4b2d-bae0-aeaf20988ab5@4f562"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "20a9575c-353a-4b2d-bae0-aeaf20988ab5@7441f"
+      ],
+      "scenes": [
+        "20a9575c-353a-4b2d-bae0-aeaf20988ab5@e301b"
+      ]
+    }
+  }
+}

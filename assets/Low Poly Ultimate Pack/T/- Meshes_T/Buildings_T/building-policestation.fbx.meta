@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "334d6515-13d4-4491-8f54-53d9131ede0b",
+  "files": [],
+  "subMetas": {
+    "1b4dd": {
+      "importer": "gltf-mesh",
+      "uuid": "334d6515-13d4-4491-8f54-53d9131ede0b@1b4dd",
+      "displayName": "",
+      "id": "1b4dd",
+      "name": "building-policestation.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1928
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "334d6515-13d4-4491-8f54-53d9131ede0b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55c9a": {
+      "importer": "gltf-scene",
+      "uuid": "334d6515-13d4-4491-8f54-53d9131ede0b@55c9a",
+      "displayName": "",
+      "id": "55c9a",
+      "name": "building-policestation.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "334d6515-13d4-4491-8f54-53d9131ede0b@1b4dd"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "334d6515-13d4-4491-8f54-53d9131ede0b@ccd45"
+      ],
+      "scenes": [
+        "334d6515-13d4-4491-8f54-53d9131ede0b@55c9a"
+      ]
+    }
+  }
+}

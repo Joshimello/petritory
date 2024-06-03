@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c699faf4-3d5b-4e6b-b47f-0d8f49e62378",
+  "files": [],
+  "subMetas": {
+    "69d3d": {
+      "importer": "gltf-mesh",
+      "uuid": "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@69d3d",
+      "displayName": "",
+      "id": "69d3d",
+      "name": "world-forest.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 824
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b49bc": {
+      "importer": "gltf-material",
+      "uuid": "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@b49bc",
+      "displayName": "",
+      "id": "b49bc",
+      "name": "48 TRANSPARENT-BLUE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea210": {
+      "importer": "gltf-material",
+      "uuid": "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@ea210",
+      "displayName": "",
+      "id": "ea210",
+      "name": "29 ORANGE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0bad1": {
+      "importer": "gltf-scene",
+      "uuid": "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@0bad1",
+      "displayName": "",
+      "id": "0bad1",
+      "name": "world-forest.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@69d3d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@b49bc",
+        "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@ea210",
+        "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@d8a54",
+        "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@c9bdb"
+      ],
+      "scenes": [
+        "c699faf4-3d5b-4e6b-b47f-0d8f49e62378@0bad1"
+      ]
+    }
+  }
+}

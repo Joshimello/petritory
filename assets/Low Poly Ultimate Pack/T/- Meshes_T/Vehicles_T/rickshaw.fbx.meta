@@ -1,0 +1,134 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "221d9d1f-8586-4633-bfbf-443fee827c3a",
+  "files": [],
+  "subMetas": {
+    "81833": {
+      "importer": "gltf-mesh",
+      "uuid": "221d9d1f-8586-4633-bfbf-443fee827c3a@81833",
+      "displayName": "",
+      "id": "81833",
+      "name": "rickshaw-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 892
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "89d17": {
+      "importer": "gltf-mesh",
+      "uuid": "221d9d1f-8586-4633-bfbf-443fee827c3a@89d17",
+      "displayName": "",
+      "id": "89d17",
+      "name": "rickshaw-wheel_B.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 224
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ee00": {
+      "importer": "gltf-mesh",
+      "uuid": "221d9d1f-8586-4633-bfbf-443fee827c3a@9ee00",
+      "displayName": "",
+      "id": "9ee00",
+      "name": "rickshaw-wheel_F.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "221d9d1f-8586-4633-bfbf-443fee827c3a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "65a22": {
+      "importer": "gltf-scene",
+      "uuid": "221d9d1f-8586-4633-bfbf-443fee827c3a@65a22",
+      "displayName": "",
+      "id": "65a22",
+      "name": "rickshaw.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "221d9d1f-8586-4633-bfbf-443fee827c3a@81833",
+        "221d9d1f-8586-4633-bfbf-443fee827c3a@89d17",
+        "221d9d1f-8586-4633-bfbf-443fee827c3a@9ee00"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "221d9d1f-8586-4633-bfbf-443fee827c3a@ccd45"
+      ],
+      "scenes": [
+        "221d9d1f-8586-4633-bfbf-443fee827c3a@65a22"
+      ]
+    }
+  }
+}

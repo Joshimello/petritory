@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dbacca62-0f5d-4ba9-b812-34f4d9fa5a23",
+  "files": [],
+  "subMetas": {
+    "3ba94": {
+      "importer": "gltf-mesh",
+      "uuid": "dbacca62-0f5d-4ba9-b812-34f4d9fa5a23@3ba94",
+      "displayName": "",
+      "id": "3ba94",
+      "name": "man-zulu-uk.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 568
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "dbacca62-0f5d-4ba9-b812-34f4d9fa5a23@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dbc9b": {
+      "importer": "gltf-scene",
+      "uuid": "dbacca62-0f5d-4ba9-b812-34f4d9fa5a23@dbc9b",
+      "displayName": "",
+      "id": "dbc9b",
+      "name": "man-zulu-uk.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dbacca62-0f5d-4ba9-b812-34f4d9fa5a23@3ba94"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dbacca62-0f5d-4ba9-b812-34f4d9fa5a23@ccd45"
+      ],
+      "scenes": [
+        "dbacca62-0f5d-4ba9-b812-34f4d9fa5a23@dbc9b"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e5763c4b-55ab-4184-8c16-5b7790aa853f",
+  "files": [],
+  "subMetas": {
+    "f7864": {
+      "importer": "gltf-mesh",
+      "uuid": "e5763c4b-55ab-4184-8c16-5b7790aa853f@f7864",
+      "displayName": "",
+      "id": "f7864",
+      "name": "world-desert.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 398
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e5763c4b-55ab-4184-8c16-5b7790aa853f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bdaec": {
+      "importer": "gltf-scene",
+      "uuid": "e5763c4b-55ab-4184-8c16-5b7790aa853f@bdaec",
+      "displayName": "",
+      "id": "bdaec",
+      "name": "world-desert.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e5763c4b-55ab-4184-8c16-5b7790aa853f@f7864"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e5763c4b-55ab-4184-8c16-5b7790aa853f@ccd45"
+      ],
+      "scenes": [
+        "e5763c4b-55ab-4184-8c16-5b7790aa853f@bdaec"
+      ]
+    }
+  }
+}

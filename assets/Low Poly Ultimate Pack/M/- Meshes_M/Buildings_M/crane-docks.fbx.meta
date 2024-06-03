@@ -1,0 +1,259 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "091af": {
+      "importer": "gltf-mesh",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@091af",
+      "displayName": "",
+      "id": "091af",
+      "name": "crane-docks-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2176
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3e9d": {
+      "importer": "gltf-mesh",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@b3e9d",
+      "displayName": "",
+      "id": "b3e9d",
+      "name": "crane-docks-top.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 1112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c5f56": {
+      "importer": "gltf-mesh",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@c5f56",
+      "displayName": "",
+      "id": "c5f56",
+      "name": "crane-docks-arm-main.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d17a5": {
+      "importer": "gltf-mesh",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@d17a5",
+      "displayName": "",
+      "id": "d17a5",
+      "name": "crane-docks-arm-back.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 36
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ae7b4": {
+      "importer": "gltf-mesh",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@ae7b4",
+      "displayName": "",
+      "id": "ae7b4",
+      "name": "crane-docks-arm-tip.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 266
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "58dc3": {
+      "importer": "gltf-mesh",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@58dc3",
+      "displayName": "",
+      "id": "58dc3",
+      "name": "crane-docks-hook.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea210": {
+      "importer": "gltf-material",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@ea210",
+      "displayName": "",
+      "id": "ea210",
+      "name": "29 ORANGE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b611c": {
+      "importer": "gltf-scene",
+      "uuid": "1d830683-e107-4ac8-aeab-261d55f0a174@b611c",
+      "displayName": "",
+      "id": "b611c",
+      "name": "crane-docks.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1d830683-e107-4ac8-aeab-261d55f0a174@091af",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@b3e9d",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@c5f56",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@d17a5",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@ae7b4",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@58dc3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1d830683-e107-4ac8-aeab-261d55f0a174@1a94b",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@ea210",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@e3080",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@3759b",
+        "1d830683-e107-4ac8-aeab-261d55f0a174@17976"
+      ],
+      "scenes": [
+        "1d830683-e107-4ac8-aeab-261d55f0a174@b611c"
+      ]
+    }
+  }
+}

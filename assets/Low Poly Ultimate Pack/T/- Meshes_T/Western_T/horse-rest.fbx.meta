@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f90f0294-3959-48b1-874b-4e39be224e94",
+  "files": [],
+  "subMetas": {
+    "5b768": {
+      "importer": "gltf-mesh",
+      "uuid": "f90f0294-3959-48b1-874b-4e39be224e94@5b768",
+      "displayName": "",
+      "id": "5b768",
+      "name": "horse-rest.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 64
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f90f0294-3959-48b1-874b-4e39be224e94@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "67c7a": {
+      "importer": "gltf-scene",
+      "uuid": "f90f0294-3959-48b1-874b-4e39be224e94@67c7a",
+      "displayName": "",
+      "id": "67c7a",
+      "name": "horse-rest.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f90f0294-3959-48b1-874b-4e39be224e94@5b768"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f90f0294-3959-48b1-874b-4e39be224e94@ccd45"
+      ],
+      "scenes": [
+        "f90f0294-3959-48b1-874b-4e39be224e94@67c7a"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e4e5d72e-277c-4604-b182-2dd3541d3350",
+  "files": [],
+  "subMetas": {
+    "57ab7": {
+      "importer": "gltf-mesh",
+      "uuid": "e4e5d72e-277c-4604-b182-2dd3541d3350@57ab7",
+      "displayName": "",
+      "id": "57ab7",
+      "name": "egypt-bowl-spice-full.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e4e5d72e-277c-4604-b182-2dd3541d3350@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63d45": {
+      "importer": "gltf-scene",
+      "uuid": "e4e5d72e-277c-4604-b182-2dd3541d3350@63d45",
+      "displayName": "",
+      "id": "63d45",
+      "name": "egypt-bowl-spice-full.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e4e5d72e-277c-4604-b182-2dd3541d3350@57ab7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e4e5d72e-277c-4604-b182-2dd3541d3350@ccd45"
+      ],
+      "scenes": [
+        "e4e5d72e-277c-4604-b182-2dd3541d3350@63d45"
+      ]
+    }
+  }
+}

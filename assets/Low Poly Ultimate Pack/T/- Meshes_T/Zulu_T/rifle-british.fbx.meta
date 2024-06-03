@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b3c155cc-c243-4a2e-837c-4c828241c80a",
+  "files": [],
+  "subMetas": {
+    "a77da": {
+      "importer": "gltf-mesh",
+      "uuid": "b3c155cc-c243-4a2e-837c-4c828241c80a@a77da",
+      "displayName": "",
+      "id": "a77da",
+      "name": "rifle-british.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 227
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b3c155cc-c243-4a2e-837c-4c828241c80a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ae788": {
+      "importer": "gltf-scene",
+      "uuid": "b3c155cc-c243-4a2e-837c-4c828241c80a@ae788",
+      "displayName": "",
+      "id": "ae788",
+      "name": "rifle-british.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b3c155cc-c243-4a2e-837c-4c828241c80a@a77da"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b3c155cc-c243-4a2e-837c-4c828241c80a@ccd45"
+      ],
+      "scenes": [
+        "b3c155cc-c243-4a2e-837c-4c828241c80a@ae788"
+      ]
+    }
+  }
+}

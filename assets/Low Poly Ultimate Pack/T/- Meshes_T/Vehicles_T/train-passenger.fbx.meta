@@ -1,0 +1,210 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0a16605f-8763-4907-8412-a0a61614db3b",
+  "files": [],
+  "subMetas": {
+    "9ab48": {
+      "importer": "gltf-mesh",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@9ab48",
+      "displayName": "",
+      "id": "9ab48",
+      "name": "train-passenger-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 802
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "25b93": {
+      "importer": "gltf-mesh",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@25b93",
+      "displayName": "",
+      "id": "25b93",
+      "name": "train-passenger-base-wheel_F1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "983a6": {
+      "importer": "gltf-mesh",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@983a6",
+      "displayName": "",
+      "id": "983a6",
+      "name": "train-passenger-base-wheel_F2.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "899c1": {
+      "importer": "gltf-mesh",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@899c1",
+      "displayName": "",
+      "id": "899c1",
+      "name": "train-passenger-base-wheel_B2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "00993": {
+      "importer": "gltf-mesh",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@00993",
+      "displayName": "",
+      "id": "00993",
+      "name": "train-passenger-base-wheel_B1.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b576d": {
+      "importer": "gltf-mesh",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@b576d",
+      "displayName": "",
+      "id": "b576d",
+      "name": "train-passenger-base-wheel-frame_B.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "678cb": {
+      "importer": "gltf-mesh",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@678cb",
+      "displayName": "",
+      "id": "678cb",
+      "name": "train-passenger-base-wheel-frame_F.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ff101": {
+      "importer": "gltf-scene",
+      "uuid": "0a16605f-8763-4907-8412-a0a61614db3b@ff101",
+      "displayName": "",
+      "id": "ff101",
+      "name": "train-passenger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0a16605f-8763-4907-8412-a0a61614db3b@9ab48",
+        "0a16605f-8763-4907-8412-a0a61614db3b@25b93",
+        "0a16605f-8763-4907-8412-a0a61614db3b@983a6",
+        "0a16605f-8763-4907-8412-a0a61614db3b@899c1",
+        "0a16605f-8763-4907-8412-a0a61614db3b@00993",
+        "0a16605f-8763-4907-8412-a0a61614db3b@b576d",
+        "0a16605f-8763-4907-8412-a0a61614db3b@678cb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0a16605f-8763-4907-8412-a0a61614db3b@ccd45"
+      ],
+      "scenes": [
+        "0a16605f-8763-4907-8412-a0a61614db3b@ff101"
+      ]
+    }
+  }
+}

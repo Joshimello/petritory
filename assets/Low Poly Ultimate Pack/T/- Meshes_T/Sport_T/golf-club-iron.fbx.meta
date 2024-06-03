@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "645c2017-fbfb-4274-927a-bce08ed1383c",
+  "files": [],
+  "subMetas": {
+    "d50e1": {
+      "importer": "gltf-mesh",
+      "uuid": "645c2017-fbfb-4274-927a-bce08ed1383c@d50e1",
+      "displayName": "",
+      "id": "d50e1",
+      "name": "golf-club-iron.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "645c2017-fbfb-4274-927a-bce08ed1383c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f3fd9": {
+      "importer": "gltf-scene",
+      "uuid": "645c2017-fbfb-4274-927a-bce08ed1383c@f3fd9",
+      "displayName": "",
+      "id": "f3fd9",
+      "name": "golf-club-iron.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "645c2017-fbfb-4274-927a-bce08ed1383c@d50e1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "645c2017-fbfb-4274-927a-bce08ed1383c@ccd45"
+      ],
+      "scenes": [
+        "645c2017-fbfb-4274-927a-bce08ed1383c@f3fd9"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0513058b-6ace-4024-b54a-2380db54386a",
+  "files": [],
+  "subMetas": {
+    "2a0de": {
+      "importer": "gltf-mesh",
+      "uuid": "0513058b-6ace-4024-b54a-2380db54386a@2a0de",
+      "displayName": "",
+      "id": "2a0de",
+      "name": "water-bottles-pack.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 570
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0513058b-6ace-4024-b54a-2380db54386a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dc0fb": {
+      "importer": "gltf-scene",
+      "uuid": "0513058b-6ace-4024-b54a-2380db54386a@dc0fb",
+      "displayName": "",
+      "id": "dc0fb",
+      "name": "water-bottles-pack.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0513058b-6ace-4024-b54a-2380db54386a@2a0de"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0513058b-6ace-4024-b54a-2380db54386a@ccd45"
+      ],
+      "scenes": [
+        "0513058b-6ace-4024-b54a-2380db54386a@dc0fb"
+      ]
+    }
+  }
+}

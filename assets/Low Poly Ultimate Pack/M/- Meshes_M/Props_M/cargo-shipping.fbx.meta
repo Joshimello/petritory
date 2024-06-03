@@ -1,0 +1,168 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ee1e4573-7151-419a-9e57-49cdfa1836b5",
+  "files": [],
+  "subMetas": {
+    "91558": {
+      "importer": "gltf-mesh",
+      "uuid": "ee1e4573-7151-419a-9e57-49cdfa1836b5@91558",
+      "displayName": "",
+      "id": "91558",
+      "name": "cargo-shipping-door_L.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 118
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0adbd": {
+      "importer": "gltf-mesh",
+      "uuid": "ee1e4573-7151-419a-9e57-49cdfa1836b5@0adbd",
+      "displayName": "",
+      "id": "0adbd",
+      "name": "cargo-shipping-door_R.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "472c7": {
+      "importer": "gltf-mesh",
+      "uuid": "ee1e4573-7151-419a-9e57-49cdfa1836b5@472c7",
+      "displayName": "",
+      "id": "472c7",
+      "name": "cargo-shipping-base.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 482
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40db3": {
+      "importer": "gltf-material",
+      "uuid": "ee1e4573-7151-419a-9e57-49cdfa1836b5@40db3",
+      "displayName": "",
+      "id": "40db3",
+      "name": "25 RED-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "ee1e4573-7151-419a-9e57-49cdfa1836b5@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "ee1e4573-7151-419a-9e57-49cdfa1836b5@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c9db": {
+      "importer": "gltf-scene",
+      "uuid": "ee1e4573-7151-419a-9e57-49cdfa1836b5@4c9db",
+      "displayName": "",
+      "id": "4c9db",
+      "name": "cargo-shipping.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ee1e4573-7151-419a-9e57-49cdfa1836b5@91558",
+        "ee1e4573-7151-419a-9e57-49cdfa1836b5@0adbd",
+        "ee1e4573-7151-419a-9e57-49cdfa1836b5@472c7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ee1e4573-7151-419a-9e57-49cdfa1836b5@40db3",
+        "ee1e4573-7151-419a-9e57-49cdfa1836b5@1a94b",
+        "ee1e4573-7151-419a-9e57-49cdfa1836b5@e3080"
+      ],
+      "scenes": [
+        "ee1e4573-7151-419a-9e57-49cdfa1836b5@4c9db"
+      ]
+    }
+  }
+}

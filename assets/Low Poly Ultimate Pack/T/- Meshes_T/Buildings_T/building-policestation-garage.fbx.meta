@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c838f06d-c76d-4c4c-b4f9-728d34443382",
+  "files": [],
+  "subMetas": {
+    "21294": {
+      "importer": "gltf-mesh",
+      "uuid": "c838f06d-c76d-4c4c-b4f9-728d34443382@21294",
+      "displayName": "",
+      "id": "21294",
+      "name": "building-policestation-garage.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 196
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c838f06d-c76d-4c4c-b4f9-728d34443382@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8d12": {
+      "importer": "gltf-scene",
+      "uuid": "c838f06d-c76d-4c4c-b4f9-728d34443382@f8d12",
+      "displayName": "",
+      "id": "f8d12",
+      "name": "building-policestation-garage.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c838f06d-c76d-4c4c-b4f9-728d34443382@21294"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c838f06d-c76d-4c4c-b4f9-728d34443382@ccd45"
+      ],
+      "scenes": [
+        "c838f06d-c76d-4c4c-b4f9-728d34443382@f8d12"
+      ]
+    }
+  }
+}

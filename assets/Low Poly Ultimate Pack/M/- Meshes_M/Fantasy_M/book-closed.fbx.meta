@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3c9ae104-4f68-4a6d-9fe0-844312e06600",
+  "files": [],
+  "subMetas": {
+    "baef8": {
+      "importer": "gltf-mesh",
+      "uuid": "3c9ae104-4f68-4a6d-9fe0-844312e06600@baef8",
+      "displayName": "",
+      "id": "baef8",
+      "name": "book-closed.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "3c9ae104-4f68-4a6d-9fe0-844312e06600@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40db3": {
+      "importer": "gltf-material",
+      "uuid": "3c9ae104-4f68-4a6d-9fe0-844312e06600@40db3",
+      "displayName": "",
+      "id": "40db3",
+      "name": "25 RED-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "3c9ae104-4f68-4a6d-9fe0-844312e06600@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "3c9ae104-4f68-4a6d-9fe0-844312e06600@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "33c1d": {
+      "importer": "gltf-scene",
+      "uuid": "3c9ae104-4f68-4a6d-9fe0-844312e06600@33c1d",
+      "displayName": "",
+      "id": "33c1d",
+      "name": "book-closed.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3c9ae104-4f68-4a6d-9fe0-844312e06600@baef8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3c9ae104-4f68-4a6d-9fe0-844312e06600@f542f",
+        "3c9ae104-4f68-4a6d-9fe0-844312e06600@40db3",
+        "3c9ae104-4f68-4a6d-9fe0-844312e06600@1a94b",
+        "3c9ae104-4f68-4a6d-9fe0-844312e06600@3759b"
+      ],
+      "scenes": [
+        "3c9ae104-4f68-4a6d-9fe0-844312e06600@33c1d"
+      ]
+    }
+  }
+}

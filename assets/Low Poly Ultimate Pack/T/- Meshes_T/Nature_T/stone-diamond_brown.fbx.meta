@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "91933171-8818-4d10-a99a-d22e77f6dd87",
+  "files": [],
+  "subMetas": {
+    "d2e46": {
+      "importer": "gltf-mesh",
+      "uuid": "91933171-8818-4d10-a99a-d22e77f6dd87@d2e46",
+      "displayName": "",
+      "id": "d2e46",
+      "name": "stone-diamond_brown.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "91933171-8818-4d10-a99a-d22e77f6dd87@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8ebb7": {
+      "importer": "gltf-scene",
+      "uuid": "91933171-8818-4d10-a99a-d22e77f6dd87@8ebb7",
+      "displayName": "",
+      "id": "8ebb7",
+      "name": "stone-diamond_brown.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "91933171-8818-4d10-a99a-d22e77f6dd87@d2e46"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "91933171-8818-4d10-a99a-d22e77f6dd87@ccd45"
+      ],
+      "scenes": [
+        "91933171-8818-4d10-a99a-d22e77f6dd87@8ebb7"
+      ]
+    }
+  }
+}

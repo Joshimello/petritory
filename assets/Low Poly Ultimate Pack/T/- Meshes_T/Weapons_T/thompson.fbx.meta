@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "490a8f9a-bf3d-4bf1-891a-d2ca101d5355",
+  "files": [],
+  "subMetas": {
+    "53415": {
+      "importer": "gltf-mesh",
+      "uuid": "490a8f9a-bf3d-4bf1-891a-d2ca101d5355@53415",
+      "displayName": "",
+      "id": "53415",
+      "name": "thompson.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "490a8f9a-bf3d-4bf1-891a-d2ca101d5355@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7f7e7": {
+      "importer": "gltf-scene",
+      "uuid": "490a8f9a-bf3d-4bf1-891a-d2ca101d5355@7f7e7",
+      "displayName": "",
+      "id": "7f7e7",
+      "name": "thompson.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "490a8f9a-bf3d-4bf1-891a-d2ca101d5355@53415"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "490a8f9a-bf3d-4bf1-891a-d2ca101d5355@ccd45"
+      ],
+      "scenes": [
+        "490a8f9a-bf3d-4bf1-891a-d2ca101d5355@7f7e7"
+      ]
+    }
+  }
+}

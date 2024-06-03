@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ec1d8be5-d262-4b6b-978e-8b643166f8de",
+  "files": [],
+  "subMetas": {
+    "47dd8": {
+      "importer": "gltf-mesh",
+      "uuid": "ec1d8be5-d262-4b6b-978e-8b643166f8de@47dd8",
+      "displayName": "",
+      "id": "47dd8",
+      "name": "burger.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 228
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ec1d8be5-d262-4b6b-978e-8b643166f8de@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "297a5": {
+      "importer": "gltf-scene",
+      "uuid": "ec1d8be5-d262-4b6b-978e-8b643166f8de@297a5",
+      "displayName": "",
+      "id": "297a5",
+      "name": "burger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ec1d8be5-d262-4b6b-978e-8b643166f8de@47dd8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ec1d8be5-d262-4b6b-978e-8b643166f8de@ccd45"
+      ],
+      "scenes": [
+        "ec1d8be5-d262-4b6b-978e-8b643166f8de@297a5"
+      ]
+    }
+  }
+}

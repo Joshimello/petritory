@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ea0db985-8e7a-4598-9ec5-0f21c620af05",
+  "files": [],
+  "subMetas": {
+    "40ac3": {
+      "importer": "gltf-mesh",
+      "uuid": "ea0db985-8e7a-4598-9ec5-0f21c620af05@40ac3",
+      "displayName": "",
+      "id": "40ac3",
+      "name": "bench-wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ea0db985-8e7a-4598-9ec5-0f21c620af05@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "68f11": {
+      "importer": "gltf-scene",
+      "uuid": "ea0db985-8e7a-4598-9ec5-0f21c620af05@68f11",
+      "displayName": "",
+      "id": "68f11",
+      "name": "bench-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ea0db985-8e7a-4598-9ec5-0f21c620af05@40ac3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ea0db985-8e7a-4598-9ec5-0f21c620af05@ccd45"
+      ],
+      "scenes": [
+        "ea0db985-8e7a-4598-9ec5-0f21c620af05@68f11"
+      ]
+    }
+  }
+}

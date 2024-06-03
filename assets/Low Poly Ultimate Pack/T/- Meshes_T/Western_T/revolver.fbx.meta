@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "50c296a9-03b0-4ab0-9222-97feabcb58da",
+  "files": [],
+  "subMetas": {
+    "8b74b": {
+      "importer": "gltf-mesh",
+      "uuid": "50c296a9-03b0-4ab0-9222-97feabcb58da@8b74b",
+      "displayName": "",
+      "id": "8b74b",
+      "name": "revolver.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 150
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "50c296a9-03b0-4ab0-9222-97feabcb58da@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "09bf0": {
+      "importer": "gltf-scene",
+      "uuid": "50c296a9-03b0-4ab0-9222-97feabcb58da@09bf0",
+      "displayName": "",
+      "id": "09bf0",
+      "name": "revolver.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "50c296a9-03b0-4ab0-9222-97feabcb58da@8b74b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "50c296a9-03b0-4ab0-9222-97feabcb58da@ccd45"
+      ],
+      "scenes": [
+        "50c296a9-03b0-4ab0-9222-97feabcb58da@09bf0"
+      ]
+    }
+  }
+}

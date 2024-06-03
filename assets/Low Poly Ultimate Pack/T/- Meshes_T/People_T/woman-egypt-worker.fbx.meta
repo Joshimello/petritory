@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "be60a6ef-ab35-4d32-a4f4-523e048a0dbb",
+  "files": [],
+  "subMetas": {
+    "95ffe": {
+      "importer": "gltf-mesh",
+      "uuid": "be60a6ef-ab35-4d32-a4f4-523e048a0dbb@95ffe",
+      "displayName": "",
+      "id": "95ffe",
+      "name": "woman-egypt-worker.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 394
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "be60a6ef-ab35-4d32-a4f4-523e048a0dbb@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8852b": {
+      "importer": "gltf-scene",
+      "uuid": "be60a6ef-ab35-4d32-a4f4-523e048a0dbb@8852b",
+      "displayName": "",
+      "id": "8852b",
+      "name": "woman-egypt-worker.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "be60a6ef-ab35-4d32-a4f4-523e048a0dbb@95ffe"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "be60a6ef-ab35-4d32-a4f4-523e048a0dbb@ccd45"
+      ],
+      "scenes": [
+        "be60a6ef-ab35-4d32-a4f4-523e048a0dbb@8852b"
+      ]
+    }
+  }
+}

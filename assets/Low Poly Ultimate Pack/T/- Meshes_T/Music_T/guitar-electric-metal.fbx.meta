@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4faaea29-d197-4c48-a609-1599431d05a8",
+  "files": [],
+  "subMetas": {
+    "cf212": {
+      "importer": "gltf-mesh",
+      "uuid": "4faaea29-d197-4c48-a609-1599431d05a8@cf212",
+      "displayName": "",
+      "id": "cf212",
+      "name": "guitar-electric-metal.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4faaea29-d197-4c48-a609-1599431d05a8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cf3af": {
+      "importer": "gltf-scene",
+      "uuid": "4faaea29-d197-4c48-a609-1599431d05a8@cf3af",
+      "displayName": "",
+      "id": "cf3af",
+      "name": "guitar-electric-metal.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4faaea29-d197-4c48-a609-1599431d05a8@cf212"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4faaea29-d197-4c48-a609-1599431d05a8@ccd45"
+      ],
+      "scenes": [
+        "4faaea29-d197-4c48-a609-1599431d05a8@cf3af"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "aaeb96b7-6721-4ce2-88ec-553cdcdafa80",
+  "files": [],
+  "subMetas": {
+    "a51fe": {
+      "importer": "gltf-mesh",
+      "uuid": "aaeb96b7-6721-4ce2-88ec-553cdcdafa80@a51fe",
+      "displayName": "",
+      "id": "a51fe",
+      "name": "tile-plain_grass.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 18
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "aaeb96b7-6721-4ce2-88ec-553cdcdafa80@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7aa7c": {
+      "importer": "gltf-scene",
+      "uuid": "aaeb96b7-6721-4ce2-88ec-553cdcdafa80@7aa7c",
+      "displayName": "",
+      "id": "7aa7c",
+      "name": "tile-plain_grass.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "aaeb96b7-6721-4ce2-88ec-553cdcdafa80@a51fe"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "aaeb96b7-6721-4ce2-88ec-553cdcdafa80@ccd45"
+      ],
+      "scenes": [
+        "aaeb96b7-6721-4ce2-88ec-553cdcdafa80@7aa7c"
+      ]
+    }
+  }
+}

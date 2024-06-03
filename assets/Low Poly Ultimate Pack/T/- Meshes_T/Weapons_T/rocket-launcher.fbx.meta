@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7df1a4e8-5062-4fb6-9b60-943fbd39238e",
+  "files": [],
+  "subMetas": {
+    "97607": {
+      "importer": "gltf-mesh",
+      "uuid": "7df1a4e8-5062-4fb6-9b60-943fbd39238e@97607",
+      "displayName": "",
+      "id": "97607",
+      "name": "rocket-launcher.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 342
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "7df1a4e8-5062-4fb6-9b60-943fbd39238e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8339": {
+      "importer": "gltf-scene",
+      "uuid": "7df1a4e8-5062-4fb6-9b60-943fbd39238e@d8339",
+      "displayName": "",
+      "id": "d8339",
+      "name": "rocket-launcher.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7df1a4e8-5062-4fb6-9b60-943fbd39238e@97607"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7df1a4e8-5062-4fb6-9b60-943fbd39238e@ccd45"
+      ],
+      "scenes": [
+        "7df1a4e8-5062-4fb6-9b60-943fbd39238e@d8339"
+      ]
+    }
+  }
+}

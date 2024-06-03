@@ -1,0 +1,149 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "91600491-18a9-4e70-9b40-035260b189be",
+  "files": [],
+  "subMetas": {
+    "09350": {
+      "importer": "gltf-mesh",
+      "uuid": "91600491-18a9-4e70-9b40-035260b189be@09350",
+      "displayName": "",
+      "id": "09350",
+      "name": "man-casteway_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 482
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "91600491-18a9-4e70-9b40-035260b189be@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "91600491-18a9-4e70-9b40-035260b189be@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "91600491-18a9-4e70-9b40-035260b189be@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "91600491-18a9-4e70-9b40-035260b189be@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b7ee3": {
+      "importer": "gltf-scene",
+      "uuid": "91600491-18a9-4e70-9b40-035260b189be@b7ee3",
+      "displayName": "",
+      "id": "b7ee3",
+      "name": "man-casteway_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "91600491-18a9-4e70-9b40-035260b189be@09350"
+      ],
+      "skeletons": [
+        "91600491-18a9-4e70-9b40-035260b189be@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "91600491-18a9-4e70-9b40-035260b189be@4276f",
+        "91600491-18a9-4e70-9b40-035260b189be@d8a54",
+        "91600491-18a9-4e70-9b40-035260b189be@7564b"
+      ],
+      "scenes": [
+        "91600491-18a9-4e70-9b40-035260b189be@b7ee3"
+      ]
+    }
+  }
+}

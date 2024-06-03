@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "79ac5334-4221-4c29-9753-bfa42cc4b6a2",
+  "files": [],
+  "subMetas": {
+    "e4198": {
+      "importer": "gltf-mesh",
+      "uuid": "79ac5334-4221-4c29-9753-bfa42cc4b6a2@e4198",
+      "displayName": "",
+      "id": "e4198",
+      "name": "tile-race-track-single-pit-lane.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3485
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "79ac5334-4221-4c29-9753-bfa42cc4b6a2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e8763": {
+      "importer": "gltf-scene",
+      "uuid": "79ac5334-4221-4c29-9753-bfa42cc4b6a2@e8763",
+      "displayName": "",
+      "id": "e8763",
+      "name": "tile-race-track-single-pit-lane.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "79ac5334-4221-4c29-9753-bfa42cc4b6a2@e4198"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "79ac5334-4221-4c29-9753-bfa42cc4b6a2@ccd45"
+      ],
+      "scenes": [
+        "79ac5334-4221-4c29-9753-bfa42cc4b6a2@e8763"
+      ]
+    }
+  }
+}

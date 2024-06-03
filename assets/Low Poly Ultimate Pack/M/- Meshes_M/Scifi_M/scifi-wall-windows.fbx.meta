@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dcba0c02-f074-4cdd-88eb-8e5d5344325c",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "dcba0c02-f074-4cdd-88eb-8e5d5344325c@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c52a7": {
+      "importer": "gltf-mesh",
+      "uuid": "dcba0c02-f074-4cdd-88eb-8e5d5344325c@c52a7",
+      "displayName": "",
+      "id": "c52a7",
+      "name": "scifi-wall-windows.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 224
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "dcba0c02-f074-4cdd-88eb-8e5d5344325c@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "dcba0c02-f074-4cdd-88eb-8e5d5344325c@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "dcba0c02-f074-4cdd-88eb-8e5d5344325c@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9199c": {
+      "importer": "gltf-scene",
+      "uuid": "dcba0c02-f074-4cdd-88eb-8e5d5344325c@9199c",
+      "displayName": "",
+      "id": "9199c",
+      "name": "scifi-wall-windows.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dcba0c02-f074-4cdd-88eb-8e5d5344325c@c52a7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dcba0c02-f074-4cdd-88eb-8e5d5344325c@e3080",
+        "dcba0c02-f074-4cdd-88eb-8e5d5344325c@eafeb",
+        "dcba0c02-f074-4cdd-88eb-8e5d5344325c@3759b",
+        "dcba0c02-f074-4cdd-88eb-8e5d5344325c@17976"
+      ],
+      "scenes": [
+        "dcba0c02-f074-4cdd-88eb-8e5d5344325c@9199c"
+      ]
+    }
+  }
+}

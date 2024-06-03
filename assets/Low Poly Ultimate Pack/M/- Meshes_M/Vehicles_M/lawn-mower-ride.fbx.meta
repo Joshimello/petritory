@@ -1,0 +1,223 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d",
+  "files": [],
+  "subMetas": {
+    "16799": {
+      "importer": "gltf-mesh",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@16799",
+      "displayName": "",
+      "id": "16799",
+      "name": "lawn-mower-ride_FL.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "06085": {
+      "importer": "gltf-mesh",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@06085",
+      "displayName": "",
+      "id": "06085",
+      "name": "lawn-mower-ride-base.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 450
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c145b": {
+      "importer": "gltf-mesh",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@c145b",
+      "displayName": "",
+      "id": "c145b",
+      "name": "lawn-mower-ride_BL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76ef7": {
+      "importer": "gltf-mesh",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@76ef7",
+      "displayName": "",
+      "id": "76ef7",
+      "name": "lawn-mower-ride_FR.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "59a5b": {
+      "importer": "gltf-mesh",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@59a5b",
+      "displayName": "",
+      "id": "59a5b",
+      "name": "lawn-mower-ride_BR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfeaa": {
+      "importer": "gltf-material",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@bfeaa",
+      "displayName": "",
+      "id": "bfeaa",
+      "name": "27 RED.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1f825": {
+      "importer": "gltf-scene",
+      "uuid": "687bb833-cf61-470d-93d6-1c5cacf3c92d@1f825",
+      "displayName": "",
+      "id": "1f825",
+      "name": "lawn-mower-ride.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@16799",
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@06085",
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@c145b",
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@76ef7",
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@59a5b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@3759b",
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@e3080",
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@2cb9c",
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@bfeaa"
+      ],
+      "scenes": [
+        "687bb833-cf61-470d-93d6-1c5cacf3c92d@1f825"
+      ]
+    }
+  }
+}

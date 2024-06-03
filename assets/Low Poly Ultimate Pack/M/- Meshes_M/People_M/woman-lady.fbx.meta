@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "cabfb7e3-f1c2-4135-88a5-b599b52c1696",
+  "files": [],
+  "subMetas": {
+    "5c694": {
+      "importer": "gltf-mesh",
+      "uuid": "cabfb7e3-f1c2-4135-88a5-b599b52c1696@5c694",
+      "displayName": "",
+      "id": "5c694",
+      "name": "woman-lady.002.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 430
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "cabfb7e3-f1c2-4135-88a5-b599b52c1696@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df3b8": {
+      "importer": "gltf-material",
+      "uuid": "cabfb7e3-f1c2-4135-88a5-b599b52c1696@df3b8",
+      "displayName": "",
+      "id": "df3b8",
+      "name": "42 BLUE-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "cabfb7e3-f1c2-4135-88a5-b599b52c1696@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "cabfb7e3-f1c2-4135-88a5-b599b52c1696@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "cabfb7e3-f1c2-4135-88a5-b599b52c1696@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cd1e1": {
+      "importer": "gltf-scene",
+      "uuid": "cabfb7e3-f1c2-4135-88a5-b599b52c1696@cd1e1",
+      "displayName": "",
+      "id": "cd1e1",
+      "name": "woman-lady.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "cabfb7e3-f1c2-4135-88a5-b599b52c1696@5c694"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "cabfb7e3-f1c2-4135-88a5-b599b52c1696@4276f",
+        "cabfb7e3-f1c2-4135-88a5-b599b52c1696@df3b8",
+        "cabfb7e3-f1c2-4135-88a5-b599b52c1696@f542f",
+        "cabfb7e3-f1c2-4135-88a5-b599b52c1696@c9bb8",
+        "cabfb7e3-f1c2-4135-88a5-b599b52c1696@7564b"
+      ],
+      "scenes": [
+        "cabfb7e3-f1c2-4135-88a5-b599b52c1696@cd1e1"
+      ]
+    }
+  }
+}

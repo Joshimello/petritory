@@ -1,0 +1,210 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8",
+  "files": [],
+  "subMetas": {
+    "69879": {
+      "importer": "gltf-mesh",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@69879",
+      "displayName": "",
+      "id": "69879",
+      "name": "wagon-wheel4.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 148
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "676ff": {
+      "importer": "gltf-mesh",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@676ff",
+      "displayName": "",
+      "id": "676ff",
+      "name": "wagon-western-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3294
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e696e": {
+      "importer": "gltf-mesh",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@e696e",
+      "displayName": "",
+      "id": "e696e",
+      "name": "wagon-wheel-base1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 172
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27ffb": {
+      "importer": "gltf-mesh",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@27ffb",
+      "displayName": "",
+      "id": "27ffb",
+      "name": "wagon-wheel2.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "430cf": {
+      "importer": "gltf-mesh",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@430cf",
+      "displayName": "",
+      "id": "430cf",
+      "name": "wagon-wheel1.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "534fd": {
+      "importer": "gltf-mesh",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@534fd",
+      "displayName": "",
+      "id": "534fd",
+      "name": "wagon-wheel-base2.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 172
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b93bb": {
+      "importer": "gltf-mesh",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@b93bb",
+      "displayName": "",
+      "id": "b93bb",
+      "name": "wagon-wheel3.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 148
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dabb2": {
+      "importer": "gltf-scene",
+      "uuid": "61a4bcf7-df5c-495f-a10c-331690aa19c8@dabb2",
+      "displayName": "",
+      "id": "dabb2",
+      "name": "wagon-western.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@676ff",
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@e696e",
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@27ffb",
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@430cf",
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@534fd",
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@69879",
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@b93bb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@ccd45"
+      ],
+      "scenes": [
+        "61a4bcf7-df5c-495f-a10c-331690aa19c8@dabb2"
+      ]
+    }
+  }
+}

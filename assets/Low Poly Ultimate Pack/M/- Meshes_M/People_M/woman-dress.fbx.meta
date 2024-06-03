@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7a5d7bcf-a5ee-414b-8649-37433977ef23",
+  "files": [],
+  "subMetas": {
+    "ae149": {
+      "importer": "gltf-mesh",
+      "uuid": "7a5d7bcf-a5ee-414b-8649-37433977ef23@ae149",
+      "displayName": "",
+      "id": "ae149",
+      "name": "woman-dress.002.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 426
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "7a5d7bcf-a5ee-414b-8649-37433977ef23@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "7a5d7bcf-a5ee-414b-8649-37433977ef23@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "7a5d7bcf-a5ee-414b-8649-37433977ef23@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "7a5d7bcf-a5ee-414b-8649-37433977ef23@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46cdd": {
+      "importer": "gltf-scene",
+      "uuid": "7a5d7bcf-a5ee-414b-8649-37433977ef23@46cdd",
+      "displayName": "",
+      "id": "46cdd",
+      "name": "woman-dress.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7a5d7bcf-a5ee-414b-8649-37433977ef23@ae149"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7a5d7bcf-a5ee-414b-8649-37433977ef23@4276f",
+        "7a5d7bcf-a5ee-414b-8649-37433977ef23@d8a54",
+        "7a5d7bcf-a5ee-414b-8649-37433977ef23@1a94b",
+        "7a5d7bcf-a5ee-414b-8649-37433977ef23@f542f"
+      ],
+      "scenes": [
+        "7a5d7bcf-a5ee-414b-8649-37433977ef23@46cdd"
+      ]
+    }
+  }
+}

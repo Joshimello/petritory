@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9ddb9d02-f708-44ba-958a-b25f02a28264",
+  "files": [],
+  "subMetas": {
+    "65663": {
+      "importer": "gltf-scene",
+      "uuid": "9ddb9d02-f708-44ba-958a-b25f02a28264@65663",
+      "displayName": "",
+      "id": "65663",
+      "name": "gold-brick.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "af24d": {
+      "importer": "gltf-mesh",
+      "uuid": "9ddb9d02-f708-44ba-958a-b25f02a28264@af24d",
+      "displayName": "",
+      "id": "af24d",
+      "name": "gold-brick.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 60
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "9ddb9d02-f708-44ba-958a-b25f02a28264@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9ddb9d02-f708-44ba-958a-b25f02a28264@af24d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9ddb9d02-f708-44ba-958a-b25f02a28264@e79de"
+      ],
+      "scenes": [
+        "9ddb9d02-f708-44ba-958a-b25f02a28264@65663"
+      ]
+    }
+  }
+}

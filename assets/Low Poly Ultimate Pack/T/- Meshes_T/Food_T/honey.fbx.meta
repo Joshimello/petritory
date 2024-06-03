@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fffdfeef-48e9-4b93-8c27-74b5e737739b",
+  "files": [],
+  "subMetas": {
+    "c5860": {
+      "importer": "gltf-mesh",
+      "uuid": "fffdfeef-48e9-4b93-8c27-74b5e737739b@c5860",
+      "displayName": "",
+      "id": "c5860",
+      "name": "honey.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "fffdfeef-48e9-4b93-8c27-74b5e737739b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ac919": {
+      "importer": "gltf-scene",
+      "uuid": "fffdfeef-48e9-4b93-8c27-74b5e737739b@ac919",
+      "displayName": "",
+      "id": "ac919",
+      "name": "honey.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fffdfeef-48e9-4b93-8c27-74b5e737739b@c5860"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fffdfeef-48e9-4b93-8c27-74b5e737739b@ccd45"
+      ],
+      "scenes": [
+        "fffdfeef-48e9-4b93-8c27-74b5e737739b@ac919"
+      ]
+    }
+  }
+}

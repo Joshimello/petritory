@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "641e7eab-ffea-4c7a-a720-21947afc5892",
+  "files": [],
+  "subMetas": {
+    "81304": {
+      "importer": "gltf-mesh",
+      "uuid": "641e7eab-ffea-4c7a-a720-21947afc5892@81304",
+      "displayName": "",
+      "id": "81304",
+      "name": "ak-47.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 156
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "641e7eab-ffea-4c7a-a720-21947afc5892@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ba9ef": {
+      "importer": "gltf-scene",
+      "uuid": "641e7eab-ffea-4c7a-a720-21947afc5892@ba9ef",
+      "displayName": "",
+      "id": "ba9ef",
+      "name": "ak-47.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "641e7eab-ffea-4c7a-a720-21947afc5892@81304"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "641e7eab-ffea-4c7a-a720-21947afc5892@ccd45"
+      ],
+      "scenes": [
+        "641e7eab-ffea-4c7a-a720-21947afc5892@ba9ef"
+      ]
+    }
+  }
+}

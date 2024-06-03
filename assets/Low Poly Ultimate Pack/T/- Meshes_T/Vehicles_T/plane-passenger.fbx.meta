@@ -1,0 +1,229 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0544f666-c788-4f22-83dc-633fd29719d6",
+  "files": [],
+  "subMetas": {
+    "760c3": {
+      "importer": "gltf-mesh",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@760c3",
+      "displayName": "",
+      "id": "760c3",
+      "name": "plane-passenger.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2308
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2b62": {
+      "importer": "gltf-mesh",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@e2b62",
+      "displayName": "",
+      "id": "e2b62",
+      "name": "airplane-passenger-wheels_F.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "14b19": {
+      "importer": "gltf-mesh",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@14b19",
+      "displayName": "",
+      "id": "14b19",
+      "name": "plane-passenger-wheels_BR3.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a601f": {
+      "importer": "gltf-mesh",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@a601f",
+      "displayName": "",
+      "id": "a601f",
+      "name": "plane-passenger-wheels_BR2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e5ebb": {
+      "importer": "gltf-mesh",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@e5ebb",
+      "displayName": "",
+      "id": "e5ebb",
+      "name": "plane-passenger-wheels_BR1.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ed4f2": {
+      "importer": "gltf-mesh",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@ed4f2",
+      "displayName": "",
+      "id": "ed4f2",
+      "name": "plane-passenger-wheels_BL3.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "602db": {
+      "importer": "gltf-mesh",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@602db",
+      "displayName": "",
+      "id": "602db",
+      "name": "plane-passenger-wheels_BL2.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c5043": {
+      "importer": "gltf-mesh",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@c5043",
+      "displayName": "",
+      "id": "c5043",
+      "name": "plane-passenger-wheels_BL1.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 212
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1b68c": {
+      "importer": "gltf-scene",
+      "uuid": "0544f666-c788-4f22-83dc-633fd29719d6@1b68c",
+      "displayName": "",
+      "id": "1b68c",
+      "name": "plane-passenger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0544f666-c788-4f22-83dc-633fd29719d6@760c3",
+        "0544f666-c788-4f22-83dc-633fd29719d6@e2b62",
+        "0544f666-c788-4f22-83dc-633fd29719d6@14b19",
+        "0544f666-c788-4f22-83dc-633fd29719d6@a601f",
+        "0544f666-c788-4f22-83dc-633fd29719d6@e5ebb",
+        "0544f666-c788-4f22-83dc-633fd29719d6@ed4f2",
+        "0544f666-c788-4f22-83dc-633fd29719d6@602db",
+        "0544f666-c788-4f22-83dc-633fd29719d6@c5043"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0544f666-c788-4f22-83dc-633fd29719d6@ccd45"
+      ],
+      "scenes": [
+        "0544f666-c788-4f22-83dc-633fd29719d6@1b68c"
+      ]
+    }
+  }
+}

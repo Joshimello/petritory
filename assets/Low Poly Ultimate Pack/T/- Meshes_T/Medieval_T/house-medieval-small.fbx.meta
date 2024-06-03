@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2e9a4416-bea8-4001-b1cc-07f25b98240b",
+  "files": [],
+  "subMetas": {
+    "f1ff4": {
+      "importer": "gltf-mesh",
+      "uuid": "2e9a4416-bea8-4001-b1cc-07f25b98240b@f1ff4",
+      "displayName": "",
+      "id": "f1ff4",
+      "name": "house-medieval_small.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 405
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2e9a4416-bea8-4001-b1cc-07f25b98240b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a440c": {
+      "importer": "gltf-scene",
+      "uuid": "2e9a4416-bea8-4001-b1cc-07f25b98240b@a440c",
+      "displayName": "",
+      "id": "a440c",
+      "name": "house-medieval-small.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2e9a4416-bea8-4001-b1cc-07f25b98240b@f1ff4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2e9a4416-bea8-4001-b1cc-07f25b98240b@ccd45"
+      ],
+      "scenes": [
+        "2e9a4416-bea8-4001-b1cc-07f25b98240b@a440c"
+      ]
+    }
+  }
+}

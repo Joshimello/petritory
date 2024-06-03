@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "33fc5219-3794-41ba-8eee-7db8ba143181",
+  "files": [],
+  "subMetas": {
+    "39143": {
+      "importer": "gltf-mesh",
+      "uuid": "33fc5219-3794-41ba-8eee-7db8ba143181@39143",
+      "displayName": "",
+      "id": "39143",
+      "name": "man-soldier-us.005.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 552
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "33fc5219-3794-41ba-8eee-7db8ba143181@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "33fc5219-3794-41ba-8eee-7db8ba143181@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "33fc5219-3794-41ba-8eee-7db8ba143181@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "675ff": {
+      "importer": "gltf-material",
+      "uuid": "33fc5219-3794-41ba-8eee-7db8ba143181@675ff",
+      "displayName": "",
+      "id": "675ff",
+      "name": "35 GREEN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "346e8": {
+      "importer": "gltf-material",
+      "uuid": "33fc5219-3794-41ba-8eee-7db8ba143181@346e8",
+      "displayName": "",
+      "id": "346e8",
+      "name": "37 GREEN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05514": {
+      "importer": "gltf-scene",
+      "uuid": "33fc5219-3794-41ba-8eee-7db8ba143181@05514",
+      "displayName": "",
+      "id": "05514",
+      "name": "man-soldier-us.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "33fc5219-3794-41ba-8eee-7db8ba143181@39143"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "33fc5219-3794-41ba-8eee-7db8ba143181@3759b",
+        "33fc5219-3794-41ba-8eee-7db8ba143181@70f6b",
+        "33fc5219-3794-41ba-8eee-7db8ba143181@4276f",
+        "33fc5219-3794-41ba-8eee-7db8ba143181@675ff",
+        "33fc5219-3794-41ba-8eee-7db8ba143181@346e8"
+      ],
+      "scenes": [
+        "33fc5219-3794-41ba-8eee-7db8ba143181@05514"
+      ]
+    }
+  }
+}

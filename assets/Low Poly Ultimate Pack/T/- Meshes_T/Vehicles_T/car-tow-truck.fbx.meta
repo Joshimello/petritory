@@ -1,0 +1,189 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67",
+  "files": [],
+  "subMetas": {
+    "27280": {
+      "importer": "gltf-mesh",
+      "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@27280",
+      "displayName": "",
+      "id": "27280",
+      "name": "car-tow-truck_BR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "62423": {
+      "importer": "gltf-mesh",
+      "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@62423",
+      "displayName": "",
+      "id": "62423",
+      "name": "car-tow-truck-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b1723": {
+      "importer": "gltf-mesh",
+      "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@b1723",
+      "displayName": "",
+      "id": "b1723",
+      "name": "car-tow-truck-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1180
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5db50": {
+      "importer": "gltf-mesh",
+      "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@5db50",
+      "displayName": "",
+      "id": "5db50",
+      "name": "car-tow-truck-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5ad4c": {
+      "importer": "gltf-mesh",
+      "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@5ad4c",
+      "displayName": "",
+      "id": "5ad4c",
+      "name": "car-tow-truck-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "60fee": {
+      "importer": "gltf-material",
+      "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@60fee",
+      "displayName": "",
+      "id": "60fee",
+      "name": "17 GREY-DARKEST.007.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "32adc": {
+      "importer": "gltf-scene",
+      "uuid": "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@32adc",
+      "displayName": "",
+      "id": "32adc",
+      "name": "car-tow-truck.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@b1723",
+        "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@62423",
+        "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@27280",
+        "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@5db50",
+        "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@5ad4c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@ccd45",
+        "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@60fee"
+      ],
+      "scenes": [
+        "a2c48a80-0cfa-4a11-b41d-4d63331d1e67@32adc"
+      ]
+    }
+  }
+}

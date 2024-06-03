@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bbcbf487-4371-4fbb-aed2-7e3ff74ce45a",
+  "files": [],
+  "subMetas": {
+    "33c17": {
+      "importer": "gltf-mesh",
+      "uuid": "bbcbf487-4371-4fbb-aed2-7e3ff74ce45a@33c17",
+      "displayName": "",
+      "id": "33c17",
+      "name": "grave-dirt.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 64
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bbcbf487-4371-4fbb-aed2-7e3ff74ce45a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "80f1a": {
+      "importer": "gltf-scene",
+      "uuid": "bbcbf487-4371-4fbb-aed2-7e3ff74ce45a@80f1a",
+      "displayName": "",
+      "id": "80f1a",
+      "name": "grave-dirt.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bbcbf487-4371-4fbb-aed2-7e3ff74ce45a@33c17"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bbcbf487-4371-4fbb-aed2-7e3ff74ce45a@ccd45"
+      ],
+      "scenes": [
+        "bbcbf487-4371-4fbb-aed2-7e3ff74ce45a@80f1a"
+      ]
+    }
+  }
+}

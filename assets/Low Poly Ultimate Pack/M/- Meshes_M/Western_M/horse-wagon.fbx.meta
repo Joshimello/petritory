@@ -1,0 +1,168 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dca54a48-167b-4bed-938e-63a96552442d",
+  "files": [],
+  "subMetas": {
+    "85050": {
+      "importer": "gltf-mesh",
+      "uuid": "dca54a48-167b-4bed-938e-63a96552442d@85050",
+      "displayName": "",
+      "id": "85050",
+      "name": "horse-wagon.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 306
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dda19": {
+      "importer": "gltf-mesh",
+      "uuid": "dca54a48-167b-4bed-938e-63a96552442d@dda19",
+      "displayName": "",
+      "id": "dda19",
+      "name": "wagon-wheels_front.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 372
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eac3b": {
+      "importer": "gltf-mesh",
+      "uuid": "dca54a48-167b-4bed-938e-63a96552442d@eac3b",
+      "displayName": "",
+      "id": "eac3b",
+      "name": "wagon-wheels_back.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 384
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "dca54a48-167b-4bed-938e-63a96552442d@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "dca54a48-167b-4bed-938e-63a96552442d@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "dca54a48-167b-4bed-938e-63a96552442d@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8d2d5": {
+      "importer": "gltf-scene",
+      "uuid": "dca54a48-167b-4bed-938e-63a96552442d@8d2d5",
+      "displayName": "",
+      "id": "8d2d5",
+      "name": "horse-wagon.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dca54a48-167b-4bed-938e-63a96552442d@85050",
+        "dca54a48-167b-4bed-938e-63a96552442d@dda19",
+        "dca54a48-167b-4bed-938e-63a96552442d@eac3b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dca54a48-167b-4bed-938e-63a96552442d@7441f",
+        "dca54a48-167b-4bed-938e-63a96552442d@7564b",
+        "dca54a48-167b-4bed-938e-63a96552442d@3759b"
+      ],
+      "scenes": [
+        "dca54a48-167b-4bed-938e-63a96552442d@8d2d5"
+      ]
+    }
+  }
+}

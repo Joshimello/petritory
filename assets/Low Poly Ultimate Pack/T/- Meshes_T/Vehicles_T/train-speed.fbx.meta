@@ -1,0 +1,210 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e",
+  "files": [],
+  "subMetas": {
+    "14725": {
+      "importer": "gltf-mesh",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@14725",
+      "displayName": "",
+      "id": "14725",
+      "name": "train-speed-wheel_B1.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "285c1": {
+      "importer": "gltf-mesh",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@285c1",
+      "displayName": "",
+      "id": "285c1",
+      "name": "train-speed-wheel_F2.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c7f0": {
+      "importer": "gltf-mesh",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@4c7f0",
+      "displayName": "",
+      "id": "4c7f0",
+      "name": "train-speed-wheel_F1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f287e": {
+      "importer": "gltf-mesh",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@f287e",
+      "displayName": "",
+      "id": "f287e",
+      "name": "train-speed-wheel_B2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c93fa": {
+      "importer": "gltf-mesh",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@c93fa",
+      "displayName": "",
+      "id": "c93fa",
+      "name": "train-speed-wheel-frame_F.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a0f7f": {
+      "importer": "gltf-mesh",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@a0f7f",
+      "displayName": "",
+      "id": "a0f7f",
+      "name": "train-speed-wheel-frame_B.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4ab67": {
+      "importer": "gltf-mesh",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@4ab67",
+      "displayName": "",
+      "id": "4ab67",
+      "name": "train-speed-base.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 522
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "867ae": {
+      "importer": "gltf-scene",
+      "uuid": "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@867ae",
+      "displayName": "",
+      "id": "867ae",
+      "name": "train-speed.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@285c1",
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@4c7f0",
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@14725",
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@f287e",
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@c93fa",
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@a0f7f",
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@4ab67"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@ccd45"
+      ],
+      "scenes": [
+        "b0ef6572-c74e-483d-a42f-00b2f8d4b61e@867ae"
+      ]
+    }
+  }
+}

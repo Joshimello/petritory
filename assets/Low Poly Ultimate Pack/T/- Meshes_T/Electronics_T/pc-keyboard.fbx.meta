@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d5eb1a30-0973-428f-99dc-b30a4f10c3e1",
+  "files": [],
+  "subMetas": {
+    "53450": {
+      "importer": "gltf-mesh",
+      "uuid": "d5eb1a30-0973-428f-99dc-b30a4f10c3e1@53450",
+      "displayName": "",
+      "id": "53450",
+      "name": "pc-keyboard.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 102
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d5eb1a30-0973-428f-99dc-b30a4f10c3e1@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9c0ef": {
+      "importer": "gltf-scene",
+      "uuid": "d5eb1a30-0973-428f-99dc-b30a4f10c3e1@9c0ef",
+      "displayName": "",
+      "id": "9c0ef",
+      "name": "pc-keyboard.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d5eb1a30-0973-428f-99dc-b30a4f10c3e1@53450"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d5eb1a30-0973-428f-99dc-b30a4f10c3e1@ccd45"
+      ],
+      "scenes": [
+        "d5eb1a30-0973-428f-99dc-b30a4f10c3e1@9c0ef"
+      ]
+    }
+  }
+}

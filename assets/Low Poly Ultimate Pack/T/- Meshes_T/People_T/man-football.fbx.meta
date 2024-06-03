@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "95a74111-7636-4e94-9d3b-0ab26131f154",
+  "files": [],
+  "subMetas": {
+    "22160": {
+      "importer": "gltf-scene",
+      "uuid": "95a74111-7636-4e94-9d3b-0ab26131f154@22160",
+      "displayName": "",
+      "id": "22160",
+      "name": "man-football.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0c5ae": {
+      "importer": "gltf-mesh",
+      "uuid": "95a74111-7636-4e94-9d3b-0ab26131f154@0c5ae",
+      "displayName": "",
+      "id": "0c5ae",
+      "name": "man-football_T.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 448
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "95a74111-7636-4e94-9d3b-0ab26131f154@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "95a74111-7636-4e94-9d3b-0ab26131f154@0c5ae"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "95a74111-7636-4e94-9d3b-0ab26131f154@ccd45"
+      ],
+      "scenes": [
+        "95a74111-7636-4e94-9d3b-0ab26131f154@22160"
+      ]
+    }
+  }
+}

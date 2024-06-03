@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d36f04fc-7b5a-4297-8c13-140168747856",
+  "files": [],
+  "subMetas": {
+    "15166": {
+      "importer": "gltf-scene",
+      "uuid": "d36f04fc-7b5a-4297-8c13-140168747856@15166",
+      "displayName": "",
+      "id": "15166",
+      "name": "bumper-car_blue.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9041": {
+      "importer": "gltf-mesh",
+      "uuid": "d36f04fc-7b5a-4297-8c13-140168747856@c9041",
+      "displayName": "",
+      "id": "c9041",
+      "name": "bumper-car_blue.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 254
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d36f04fc-7b5a-4297-8c13-140168747856@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d36f04fc-7b5a-4297-8c13-140168747856@c9041"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d36f04fc-7b5a-4297-8c13-140168747856@ccd45"
+      ],
+      "scenes": [
+        "d36f04fc-7b5a-4297-8c13-140168747856@15166"
+      ]
+    }
+  }
+}

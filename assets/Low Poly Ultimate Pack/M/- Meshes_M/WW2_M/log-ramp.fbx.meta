@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "facebff6-fe1a-43b6-a618-4bd81bd49272",
+  "files": [],
+  "subMetas": {
+    "9e30e": {
+      "importer": "gltf-mesh",
+      "uuid": "facebff6-fe1a-43b6-a618-4bd81bd49272@9e30e",
+      "displayName": "",
+      "id": "9e30e",
+      "name": "log-ramp.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "facebff6-fe1a-43b6-a618-4bd81bd49272@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "facebff6-fe1a-43b6-a618-4bd81bd49272@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0e3ad": {
+      "importer": "gltf-scene",
+      "uuid": "facebff6-fe1a-43b6-a618-4bd81bd49272@0e3ad",
+      "displayName": "",
+      "id": "0e3ad",
+      "name": "log-ramp.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "facebff6-fe1a-43b6-a618-4bd81bd49272@9e30e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "facebff6-fe1a-43b6-a618-4bd81bd49272@d9c22",
+        "facebff6-fe1a-43b6-a618-4bd81bd49272@70f6b"
+      ],
+      "scenes": [
+        "facebff6-fe1a-43b6-a618-4bd81bd49272@0e3ad"
+      ]
+    }
+  }
+}

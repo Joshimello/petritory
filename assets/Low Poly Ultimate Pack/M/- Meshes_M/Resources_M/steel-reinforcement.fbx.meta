@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3f8417af-7fc8-4379-8d52-44cc62716031",
+  "files": [],
+  "subMetas": {
+    "41ac8": {
+      "importer": "gltf-mesh",
+      "uuid": "3f8417af-7fc8-4379-8d52-44cc62716031@41ac8",
+      "displayName": "",
+      "id": "41ac8",
+      "name": "Cube.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "3f8417af-7fc8-4379-8d52-44cc62716031@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc766": {
+      "importer": "gltf-scene",
+      "uuid": "3f8417af-7fc8-4379-8d52-44cc62716031@fc766",
+      "displayName": "",
+      "id": "fc766",
+      "name": "steel-reinforcement.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3f8417af-7fc8-4379-8d52-44cc62716031@41ac8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3f8417af-7fc8-4379-8d52-44cc62716031@e3080"
+      ],
+      "scenes": [
+        "3f8417af-7fc8-4379-8d52-44cc62716031@fc766"
+      ]
+    }
+  }
+}

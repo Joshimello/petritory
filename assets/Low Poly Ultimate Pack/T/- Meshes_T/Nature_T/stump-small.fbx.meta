@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "de4afa2f-0686-483f-863a-d8d1bcca7512",
+  "files": [],
+  "subMetas": {
+    "1ed3b": {
+      "importer": "gltf-mesh",
+      "uuid": "de4afa2f-0686-483f-863a-d8d1bcca7512@1ed3b",
+      "displayName": "",
+      "id": "1ed3b",
+      "name": "stump-small.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "de4afa2f-0686-483f-863a-d8d1bcca7512@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd3a4": {
+      "importer": "gltf-scene",
+      "uuid": "de4afa2f-0686-483f-863a-d8d1bcca7512@dd3a4",
+      "displayName": "",
+      "id": "dd3a4",
+      "name": "stump-small.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "de4afa2f-0686-483f-863a-d8d1bcca7512@1ed3b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "de4afa2f-0686-483f-863a-d8d1bcca7512@ccd45"
+      ],
+      "scenes": [
+        "de4afa2f-0686-483f-863a-d8d1bcca7512@dd3a4"
+      ]
+    }
+  }
+}

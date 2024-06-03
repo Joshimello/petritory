@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ba1b2d3b-8c2b-406f-89c3-052a1d96020d",
+  "files": [],
+  "subMetas": {
+    "afe2e": {
+      "importer": "gltf-mesh",
+      "uuid": "ba1b2d3b-8c2b-406f-89c3-052a1d96020d@afe2e",
+      "displayName": "",
+      "id": "afe2e",
+      "name": "terrain-world-water.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 290
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ba1b2d3b-8c2b-406f-89c3-052a1d96020d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f22ba": {
+      "importer": "gltf-scene",
+      "uuid": "ba1b2d3b-8c2b-406f-89c3-052a1d96020d@f22ba",
+      "displayName": "",
+      "id": "f22ba",
+      "name": "terrain-world-water.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ba1b2d3b-8c2b-406f-89c3-052a1d96020d@afe2e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ba1b2d3b-8c2b-406f-89c3-052a1d96020d@ccd45"
+      ],
+      "scenes": [
+        "ba1b2d3b-8c2b-406f-89c3-052a1d96020d@f22ba"
+      ]
+    }
+  }
+}

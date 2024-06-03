@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "68e41e5e-5898-4a10-8960-35526c3cca56",
+  "files": [],
+  "subMetas": {
+    "59995": {
+      "importer": "gltf-mesh",
+      "uuid": "68e41e5e-5898-4a10-8960-35526c3cca56@59995",
+      "displayName": "",
+      "id": "59995",
+      "name": "tile-rail-tunnel-double.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 656
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "86831": {
+      "importer": "gltf-scene",
+      "uuid": "68e41e5e-5898-4a10-8960-35526c3cca56@86831",
+      "displayName": "",
+      "id": "86831",
+      "name": "tile-rail-tunnel-double.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "68e41e5e-5898-4a10-8960-35526c3cca56@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "68e41e5e-5898-4a10-8960-35526c3cca56@59995"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "68e41e5e-5898-4a10-8960-35526c3cca56@ccd45"
+      ],
+      "scenes": [
+        "68e41e5e-5898-4a10-8960-35526c3cca56@86831"
+      ]
+    }
+  }
+}

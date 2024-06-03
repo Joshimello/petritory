@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fb9ac483-0b17-4d28-a2f8-222aada89f09",
+  "files": [],
+  "subMetas": {
+    "f2920": {
+      "importer": "gltf-mesh",
+      "uuid": "fb9ac483-0b17-4d28-a2f8-222aada89f09@f2920",
+      "displayName": "",
+      "id": "f2920",
+      "name": "gate-india.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2936
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "fb9ac483-0b17-4d28-a2f8-222aada89f09@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71fbc": {
+      "importer": "gltf-scene",
+      "uuid": "fb9ac483-0b17-4d28-a2f8-222aada89f09@71fbc",
+      "displayName": "",
+      "id": "71fbc",
+      "name": "gate-india.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fb9ac483-0b17-4d28-a2f8-222aada89f09@f2920"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fb9ac483-0b17-4d28-a2f8-222aada89f09@ccd45"
+      ],
+      "scenes": [
+        "fb9ac483-0b17-4d28-a2f8-222aada89f09@71fbc"
+      ]
+    }
+  }
+}

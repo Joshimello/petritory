@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "869fa930-3a0a-4afd-83f3-a8e63de502ae",
+  "files": [],
+  "subMetas": {
+    "07c60": {
+      "importer": "gltf-mesh",
+      "uuid": "869fa930-3a0a-4afd-83f3-a8e63de502ae@07c60",
+      "displayName": "",
+      "id": "07c60",
+      "name": "dungeon-pillar-stone-round.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 268
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "869fa930-3a0a-4afd-83f3-a8e63de502ae@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ac710": {
+      "importer": "gltf-scene",
+      "uuid": "869fa930-3a0a-4afd-83f3-a8e63de502ae@ac710",
+      "displayName": "",
+      "id": "ac710",
+      "name": "dungeon-pillar-stone-round.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "869fa930-3a0a-4afd-83f3-a8e63de502ae@07c60"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "869fa930-3a0a-4afd-83f3-a8e63de502ae@ccd45"
+      ],
+      "scenes": [
+        "869fa930-3a0a-4afd-83f3-a8e63de502ae@ac710"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ef8740cb-2154-4075-8396-765f36af5dd5",
+  "files": [],
+  "subMetas": {
+    "a504c": {
+      "importer": "gltf-mesh",
+      "uuid": "ef8740cb-2154-4075-8396-765f36af5dd5@a504c",
+      "displayName": "",
+      "id": "a504c",
+      "name": "boy-shirt.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 424
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ef8740cb-2154-4075-8396-765f36af5dd5@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46d95": {
+      "importer": "gltf-scene",
+      "uuid": "ef8740cb-2154-4075-8396-765f36af5dd5@46d95",
+      "displayName": "",
+      "id": "46d95",
+      "name": "boy-shirt.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ef8740cb-2154-4075-8396-765f36af5dd5@a504c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ef8740cb-2154-4075-8396-765f36af5dd5@ccd45"
+      ],
+      "scenes": [
+        "ef8740cb-2154-4075-8396-765f36af5dd5@46d95"
+      ]
+    }
+  }
+}

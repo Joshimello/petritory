@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9a16d3d9-b36e-4b2b-801a-546ac71d53ae",
+  "files": [],
+  "subMetas": {
+    "da4ef": {
+      "importer": "gltf-mesh",
+      "uuid": "9a16d3d9-b36e-4b2b-801a-546ac71d53ae@da4ef",
+      "displayName": "",
+      "id": "da4ef",
+      "name": "dungeon-stairs-stone-carpet.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 334
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "9a16d3d9-b36e-4b2b-801a-546ac71d53ae@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "15f1e": {
+      "importer": "gltf-scene",
+      "uuid": "9a16d3d9-b36e-4b2b-801a-546ac71d53ae@15f1e",
+      "displayName": "",
+      "id": "15f1e",
+      "name": "dungeon-stairs-stone-carpet.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9a16d3d9-b36e-4b2b-801a-546ac71d53ae@da4ef"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9a16d3d9-b36e-4b2b-801a-546ac71d53ae@ccd45"
+      ],
+      "scenes": [
+        "9a16d3d9-b36e-4b2b-801a-546ac71d53ae@15f1e"
+      ]
+    }
+  }
+}

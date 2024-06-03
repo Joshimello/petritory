@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3d553d90-69e7-4799-a16f-dbb6f101a66c",
+  "files": [],
+  "subMetas": {
+    "bfcdc": {
+      "importer": "gltf-mesh",
+      "uuid": "3d553d90-69e7-4799-a16f-dbb6f101a66c@bfcdc",
+      "displayName": "",
+      "id": "bfcdc",
+      "name": "sand-castle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 156
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "3d553d90-69e7-4799-a16f-dbb6f101a66c@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0e365": {
+      "importer": "gltf-scene",
+      "uuid": "3d553d90-69e7-4799-a16f-dbb6f101a66c@0e365",
+      "displayName": "",
+      "id": "0e365",
+      "name": "sand-castle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3d553d90-69e7-4799-a16f-dbb6f101a66c@bfcdc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3d553d90-69e7-4799-a16f-dbb6f101a66c@e79de"
+      ],
+      "scenes": [
+        "3d553d90-69e7-4799-a16f-dbb6f101a66c@0e365"
+      ]
+    }
+  }
+}

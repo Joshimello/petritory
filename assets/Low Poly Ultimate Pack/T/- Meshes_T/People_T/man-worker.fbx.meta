@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "734ed98b-f8fb-464f-84de-aa141ce86b6e",
+  "files": [],
+  "subMetas": {
+    "c6718": {
+      "importer": "gltf-mesh",
+      "uuid": "734ed98b-f8fb-464f-84de-aa141ce86b6e@c6718",
+      "displayName": "",
+      "id": "c6718",
+      "name": "man-worker.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 430
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "734ed98b-f8fb-464f-84de-aa141ce86b6e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7131d": {
+      "importer": "gltf-scene",
+      "uuid": "734ed98b-f8fb-464f-84de-aa141ce86b6e@7131d",
+      "displayName": "",
+      "id": "7131d",
+      "name": "man-worker.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "734ed98b-f8fb-464f-84de-aa141ce86b6e@c6718"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "734ed98b-f8fb-464f-84de-aa141ce86b6e@ccd45"
+      ],
+      "scenes": [
+        "734ed98b-f8fb-464f-84de-aa141ce86b6e@7131d"
+      ]
+    }
+  }
+}

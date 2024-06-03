@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4c989b8c-c87d-4333-b1af-f7dd768cf7e8",
+  "files": [],
+  "subMetas": {
+    "3ba6a": {
+      "importer": "gltf-mesh",
+      "uuid": "4c989b8c-c87d-4333-b1af-f7dd768cf7e8@3ba6a",
+      "displayName": "",
+      "id": "3ba6a",
+      "name": "tile-mainroad-tunnel-curve.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 314
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4c989b8c-c87d-4333-b1af-f7dd768cf7e8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d53c2": {
+      "importer": "gltf-scene",
+      "uuid": "4c989b8c-c87d-4333-b1af-f7dd768cf7e8@d53c2",
+      "displayName": "",
+      "id": "d53c2",
+      "name": "tile-mainroad-tunnel-curve.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4c989b8c-c87d-4333-b1af-f7dd768cf7e8@3ba6a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4c989b8c-c87d-4333-b1af-f7dd768cf7e8@ccd45"
+      ],
+      "scenes": [
+        "4c989b8c-c87d-4333-b1af-f7dd768cf7e8@d53c2"
+      ]
+    }
+  }
+}

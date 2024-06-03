@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "429e61f5-ebdb-44ce-9f35-861252a86a4a",
+  "files": [],
+  "subMetas": {
+    "28470": {
+      "importer": "gltf-mesh",
+      "uuid": "429e61f5-ebdb-44ce-9f35-861252a86a4a@28470",
+      "displayName": "",
+      "id": "28470",
+      "name": "pc-desktop.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "429e61f5-ebdb-44ce-9f35-861252a86a4a@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "94f45": {
+      "importer": "gltf-scene",
+      "uuid": "429e61f5-ebdb-44ce-9f35-861252a86a4a@94f45",
+      "displayName": "",
+      "id": "94f45",
+      "name": "pc-desktop.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "429e61f5-ebdb-44ce-9f35-861252a86a4a@28470"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "429e61f5-ebdb-44ce-9f35-861252a86a4a@3759b"
+      ],
+      "scenes": [
+        "429e61f5-ebdb-44ce-9f35-861252a86a4a@94f45"
+      ]
+    }
+  }
+}

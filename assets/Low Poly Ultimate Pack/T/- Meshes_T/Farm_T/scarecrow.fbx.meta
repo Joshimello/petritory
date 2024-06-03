@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e71bb2de-cd50-40fb-8830-c1fabe6f7a7d",
+  "files": [],
+  "subMetas": {
+    "7f319": {
+      "importer": "gltf-mesh",
+      "uuid": "e71bb2de-cd50-40fb-8830-c1fabe6f7a7d@7f319",
+      "displayName": "",
+      "id": "7f319",
+      "name": "scarecrow.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 346
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e71bb2de-cd50-40fb-8830-c1fabe6f7a7d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0f418": {
+      "importer": "gltf-scene",
+      "uuid": "e71bb2de-cd50-40fb-8830-c1fabe6f7a7d@0f418",
+      "displayName": "",
+      "id": "0f418",
+      "name": "scarecrow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e71bb2de-cd50-40fb-8830-c1fabe6f7a7d@7f319"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e71bb2de-cd50-40fb-8830-c1fabe6f7a7d@ccd45"
+      ],
+      "scenes": [
+        "e71bb2de-cd50-40fb-8830-c1fabe6f7a7d@0f418"
+      ]
+    }
+  }
+}

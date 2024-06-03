@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "35499a19-c3d2-4d23-849f-b57676192d9c",
+  "files": [],
+  "subMetas": {
+    "b85ea": {
+      "importer": "gltf-mesh",
+      "uuid": "35499a19-c3d2-4d23-849f-b57676192d9c@b85ea",
+      "displayName": "",
+      "id": "b85ea",
+      "name": "temple-gopuram.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 10846
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "35499a19-c3d2-4d23-849f-b57676192d9c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6b1b2": {
+      "importer": "gltf-scene",
+      "uuid": "35499a19-c3d2-4d23-849f-b57676192d9c@6b1b2",
+      "displayName": "",
+      "id": "6b1b2",
+      "name": "temple-gopuram.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "35499a19-c3d2-4d23-849f-b57676192d9c@b85ea"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "35499a19-c3d2-4d23-849f-b57676192d9c@ccd45"
+      ],
+      "scenes": [
+        "35499a19-c3d2-4d23-849f-b57676192d9c@6b1b2"
+      ]
+    }
+  }
+}

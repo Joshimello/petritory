@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "95165842-14ca-4b5d-9e8c-8f49a33d8ba5",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "24660": {
+      "importer": "gltf-mesh",
+      "uuid": "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@24660",
+      "displayName": "",
+      "id": "24660",
+      "name": "castle-medieval.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 4016
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1aeb9": {
+      "importer": "gltf-scene",
+      "uuid": "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@1aeb9",
+      "displayName": "",
+      "id": "1aeb9",
+      "name": "castle-medieval.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@24660"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@17976",
+        "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@70f6b",
+        "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@ee087",
+        "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@e3080"
+      ],
+      "scenes": [
+        "95165842-14ca-4b5d-9e8c-8f49a33d8ba5@1aeb9"
+      ]
+    }
+  }
+}

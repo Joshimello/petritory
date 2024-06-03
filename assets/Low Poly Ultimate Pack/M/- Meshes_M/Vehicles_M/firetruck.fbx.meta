@@ -1,0 +1,325 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75658": {
+      "importer": "gltf-mesh",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@75658",
+      "displayName": "",
+      "id": "75658",
+      "name": "firetruck-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b1d31": {
+      "importer": "gltf-mesh",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@b1d31",
+      "displayName": "",
+      "id": "b1d31",
+      "name": "firetruck-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1880
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "481b8": {
+      "importer": "gltf-mesh",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@481b8",
+      "displayName": "",
+      "id": "481b8",
+      "name": "firetruckwheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad5eb": {
+      "importer": "gltf-mesh",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@ad5eb",
+      "displayName": "",
+      "id": "ad5eb",
+      "name": "firetruck-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f6588": {
+      "importer": "gltf-mesh",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@f6588",
+      "displayName": "",
+      "id": "f6588",
+      "name": "firetruck-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df3b8": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@df3b8",
+      "displayName": "",
+      "id": "df3b8",
+      "name": "42 BLUE-DARK.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08062": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@08062",
+      "displayName": "",
+      "id": "08062",
+      "name": "17 GREY-DARKEST.002.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b7fdc": {
+      "importer": "gltf-material",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@b7fdc",
+      "displayName": "",
+      "id": "b7fdc",
+      "name": "20 GREY.002.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a8ace": {
+      "importer": "gltf-scene",
+      "uuid": "7c8545e4-24ef-481d-a2d3-3b9febe8c170@a8ace",
+      "displayName": "",
+      "id": "a8ace",
+      "name": "firetruck.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@b1d31",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@481b8",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@ad5eb",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@f6588",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@75658"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@76e16",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@17976",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@1a94b",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@3759b",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@fc633",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@eafeb",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@df3b8",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@e3080",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@08062",
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@b7fdc"
+      ],
+      "scenes": [
+        "7c8545e4-24ef-481d-a2d3-3b9febe8c170@a8ace"
+      ]
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75710": {
+      "importer": "gltf-mesh",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@75710",
+      "displayName": "",
+      "id": "75710",
+      "name": "bus-school-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "29f71": {
+      "importer": "gltf-mesh",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@29f71",
+      "displayName": "",
+      "id": "29f71",
+      "name": "bus-school-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b6b1d": {
+      "importer": "gltf-mesh",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@b6b1d",
+      "displayName": "",
+      "id": "b6b1d",
+      "name": "bus-school-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3a1da": {
+      "importer": "gltf-mesh",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@3a1da",
+      "displayName": "",
+      "id": "3a1da",
+      "name": "bus-school-equipment.001.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 562
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6d433": {
+      "importer": "gltf-mesh",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@6d433",
+      "displayName": "",
+      "id": "6d433",
+      "name": "bus-school-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "79bdf": {
+      "importer": "gltf-mesh",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@79bdf",
+      "displayName": "",
+      "id": "79bdf",
+      "name": "bus-school-base.001.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 744
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "13dbc": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@13dbc",
+      "displayName": "",
+      "id": "13dbc",
+      "name": "17 GREY-DARKEST.001.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6efb": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@e6efb",
+      "displayName": "",
+      "id": "e6efb",
+      "name": "25 RED-DARKEST.002.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b322e": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@b322e",
+      "displayName": "",
+      "id": "b322e",
+      "name": "64 GLASS.001.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4ee66": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@4ee66",
+      "displayName": "",
+      "id": "4ee66",
+      "name": "19 GREY-MEDIUM.001.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7aac7": {
+      "importer": "gltf-scene",
+      "uuid": "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@7aac7",
+      "displayName": "",
+      "id": "7aac7",
+      "name": "bus-school.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@29f71",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@75710",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@b6b1d",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@3a1da",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@6d433",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@79bdf"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@3759b",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@e3080",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@13dbc",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@e6efb",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@b322e",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@4ee66",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@780be",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@17976",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@76e16",
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@eafeb"
+      ],
+      "scenes": [
+        "77fb0bcf-831f-4cdf-b0b8-091924ae0fd7@7aac7"
+      ]
+    }
+  }
+}

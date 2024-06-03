@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9561a06a-bfba-4043-8168-196199b67a91",
+  "files": [],
+  "subMetas": {
+    "180a4": {
+      "importer": "gltf-mesh",
+      "uuid": "9561a06a-bfba-4043-8168-196199b67a91@180a4",
+      "displayName": "",
+      "id": "180a4",
+      "name": "balloon.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "9561a06a-bfba-4043-8168-196199b67a91@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b2631": {
+      "importer": "gltf-scene",
+      "uuid": "9561a06a-bfba-4043-8168-196199b67a91@b2631",
+      "displayName": "",
+      "id": "b2631",
+      "name": "balloon.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9561a06a-bfba-4043-8168-196199b67a91@180a4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9561a06a-bfba-4043-8168-196199b67a91@ccd45"
+      ],
+      "scenes": [
+        "9561a06a-bfba-4043-8168-196199b67a91@b2631"
+      ]
+    }
+  }
+}

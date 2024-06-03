@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6936b96c-20eb-4087-a588-9cb450102609",
+  "files": [],
+  "subMetas": {
+    "d858d": {
+      "importer": "gltf-mesh",
+      "uuid": "6936b96c-20eb-4087-a588-9cb450102609@d858d",
+      "displayName": "",
+      "id": "d858d",
+      "name": "bridge-pillars-large-curve.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "6936b96c-20eb-4087-a588-9cb450102609@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "06172": {
+      "importer": "gltf-scene",
+      "uuid": "6936b96c-20eb-4087-a588-9cb450102609@06172",
+      "displayName": "",
+      "id": "06172",
+      "name": "bridge-pillars-large-curve.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6936b96c-20eb-4087-a588-9cb450102609@d858d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6936b96c-20eb-4087-a588-9cb450102609@ee087"
+      ],
+      "scenes": [
+        "6936b96c-20eb-4087-a588-9cb450102609@06172"
+      ]
+    }
+  }
+}

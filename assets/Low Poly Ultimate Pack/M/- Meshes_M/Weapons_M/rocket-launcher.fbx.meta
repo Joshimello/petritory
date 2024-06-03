@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b595efb3-de28-4e25-8c45-707bd93d6bc7",
+  "files": [],
+  "subMetas": {
+    "97607": {
+      "importer": "gltf-mesh",
+      "uuid": "b595efb3-de28-4e25-8c45-707bd93d6bc7@97607",
+      "displayName": "",
+      "id": "97607",
+      "name": "rocket-launcher.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 342
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "b595efb3-de28-4e25-8c45-707bd93d6bc7@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77b11": {
+      "importer": "gltf-material",
+      "uuid": "b595efb3-de28-4e25-8c45-707bd93d6bc7@77b11",
+      "displayName": "",
+      "id": "77b11",
+      "name": "34 GREEN-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "b595efb3-de28-4e25-8c45-707bd93d6bc7@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "b595efb3-de28-4e25-8c45-707bd93d6bc7@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8339": {
+      "importer": "gltf-scene",
+      "uuid": "b595efb3-de28-4e25-8c45-707bd93d6bc7@d8339",
+      "displayName": "",
+      "id": "d8339",
+      "name": "rocket-launcher.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b595efb3-de28-4e25-8c45-707bd93d6bc7@97607"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b595efb3-de28-4e25-8c45-707bd93d6bc7@3759b",
+        "b595efb3-de28-4e25-8c45-707bd93d6bc7@77b11",
+        "b595efb3-de28-4e25-8c45-707bd93d6bc7@eafeb",
+        "b595efb3-de28-4e25-8c45-707bd93d6bc7@780be"
+      ],
+      "scenes": [
+        "b595efb3-de28-4e25-8c45-707bd93d6bc7@d8339"
+      ]
+    }
+  }
+}

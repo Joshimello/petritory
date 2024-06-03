@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a9c18a60-86e6-47d7-8ac9-9d04f0652e32",
+  "files": [],
+  "subMetas": {
+    "d853c": {
+      "importer": "gltf-mesh",
+      "uuid": "a9c18a60-86e6-47d7-8ac9-9d04f0652e32@d853c",
+      "displayName": "",
+      "id": "d853c",
+      "name": "roses.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 438
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a9c18a60-86e6-47d7-8ac9-9d04f0652e32@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f8d7": {
+      "importer": "gltf-scene",
+      "uuid": "a9c18a60-86e6-47d7-8ac9-9d04f0652e32@5f8d7",
+      "displayName": "",
+      "id": "5f8d7",
+      "name": "roses.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a9c18a60-86e6-47d7-8ac9-9d04f0652e32@d853c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a9c18a60-86e6-47d7-8ac9-9d04f0652e32@ccd45"
+      ],
+      "scenes": [
+        "a9c18a60-86e6-47d7-8ac9-9d04f0652e32@5f8d7"
+      ]
+    }
+  }
+}

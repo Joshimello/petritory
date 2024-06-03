@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dbc2faf8-85c8-4c4a-b359-f604e0f4c7ab",
+  "files": [],
+  "subMetas": {
+    "21de6": {
+      "importer": "gltf-mesh",
+      "uuid": "dbc2faf8-85c8-4c4a-b359-f604e0f4c7ab@21de6",
+      "displayName": "",
+      "id": "21de6",
+      "name": "starfish.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 46
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "dbc2faf8-85c8-4c4a-b359-f604e0f4c7ab@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0e0ba": {
+      "importer": "gltf-scene",
+      "uuid": "dbc2faf8-85c8-4c4a-b359-f604e0f4c7ab@0e0ba",
+      "displayName": "",
+      "id": "0e0ba",
+      "name": "starfish.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dbc2faf8-85c8-4c4a-b359-f604e0f4c7ab@21de6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dbc2faf8-85c8-4c4a-b359-f604e0f4c7ab@9f402"
+      ],
+      "scenes": [
+        "dbc2faf8-85c8-4c4a-b359-f604e0f4c7ab@0e0ba"
+      ]
+    }
+  }
+}

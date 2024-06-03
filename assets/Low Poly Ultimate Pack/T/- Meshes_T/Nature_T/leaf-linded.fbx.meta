@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4172414a-78ea-4d01-b40a-15366706b15e",
+  "files": [],
+  "subMetas": {
+    "bf889": {
+      "importer": "gltf-mesh",
+      "uuid": "4172414a-78ea-4d01-b40a-15366706b15e@bf889",
+      "displayName": "",
+      "id": "bf889",
+      "name": "leaf-linded.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 42
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4172414a-78ea-4d01-b40a-15366706b15e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6c513": {
+      "importer": "gltf-scene",
+      "uuid": "4172414a-78ea-4d01-b40a-15366706b15e@6c513",
+      "displayName": "",
+      "id": "6c513",
+      "name": "leaf-linded.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4172414a-78ea-4d01-b40a-15366706b15e@bf889"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4172414a-78ea-4d01-b40a-15366706b15e@ccd45"
+      ],
+      "scenes": [
+        "4172414a-78ea-4d01-b40a-15366706b15e@6c513"
+      ]
+    }
+  }
+}

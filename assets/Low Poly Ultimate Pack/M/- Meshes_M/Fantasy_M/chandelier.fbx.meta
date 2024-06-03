@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9efbc118-ea97-49bc-a71f-9d476ec6a7da",
+  "files": [],
+  "subMetas": {
+    "b746c": {
+      "importer": "gltf-mesh",
+      "uuid": "9efbc118-ea97-49bc-a71f-9d476ec6a7da@b746c",
+      "displayName": "",
+      "id": "b746c",
+      "name": "chandelier.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 992
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "9efbc118-ea97-49bc-a71f-9d476ec6a7da@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "9efbc118-ea97-49bc-a71f-9d476ec6a7da@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "9efbc118-ea97-49bc-a71f-9d476ec6a7da@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea210": {
+      "importer": "gltf-material",
+      "uuid": "9efbc118-ea97-49bc-a71f-9d476ec6a7da@ea210",
+      "displayName": "",
+      "id": "ea210",
+      "name": "29 ORANGE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "96dda": {
+      "importer": "gltf-scene",
+      "uuid": "9efbc118-ea97-49bc-a71f-9d476ec6a7da@96dda",
+      "displayName": "",
+      "id": "96dda",
+      "name": "chandelier.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9efbc118-ea97-49bc-a71f-9d476ec6a7da@b746c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9efbc118-ea97-49bc-a71f-9d476ec6a7da@a33b3",
+        "9efbc118-ea97-49bc-a71f-9d476ec6a7da@eafeb",
+        "9efbc118-ea97-49bc-a71f-9d476ec6a7da@f542f",
+        "9efbc118-ea97-49bc-a71f-9d476ec6a7da@ea210"
+      ],
+      "scenes": [
+        "9efbc118-ea97-49bc-a71f-9d476ec6a7da@96dda"
+      ]
+    }
+  }
+}

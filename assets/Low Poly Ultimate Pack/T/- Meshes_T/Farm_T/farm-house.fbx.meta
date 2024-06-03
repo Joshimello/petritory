@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b60811ea-c10a-40c3-b24b-9a52cbc6fac2",
+  "files": [],
+  "subMetas": {
+    "37bba": {
+      "importer": "gltf-mesh",
+      "uuid": "b60811ea-c10a-40c3-b24b-9a52cbc6fac2@37bba",
+      "displayName": "",
+      "id": "37bba",
+      "name": "farm-house.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1076
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b60811ea-c10a-40c3-b24b-9a52cbc6fac2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "52b63": {
+      "importer": "gltf-scene",
+      "uuid": "b60811ea-c10a-40c3-b24b-9a52cbc6fac2@52b63",
+      "displayName": "",
+      "id": "52b63",
+      "name": "farm-house.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b60811ea-c10a-40c3-b24b-9a52cbc6fac2@37bba"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b60811ea-c10a-40c3-b24b-9a52cbc6fac2@ccd45"
+      ],
+      "scenes": [
+        "b60811ea-c10a-40c3-b24b-9a52cbc6fac2@52b63"
+      ]
+    }
+  }
+}

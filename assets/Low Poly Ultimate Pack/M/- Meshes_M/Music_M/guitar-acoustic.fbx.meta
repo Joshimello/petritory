@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e",
+  "files": [],
+  "subMetas": {
+    "d79e2": {
+      "importer": "gltf-mesh",
+      "uuid": "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@d79e2",
+      "displayName": "",
+      "id": "d79e2",
+      "name": "guitar-acoustic.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1176
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a81f9": {
+      "importer": "gltf-scene",
+      "uuid": "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@a81f9",
+      "displayName": "",
+      "id": "a81f9",
+      "name": "guitar-acoustic.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@d79e2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@7564b",
+        "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@d8a54",
+        "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@3759b",
+        "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@7441f",
+        "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@f542f"
+      ],
+      "scenes": [
+        "92d05ae1-8d23-4f55-bf34-f707ef9b3c3e@a81f9"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "058212bb-ba6d-4443-8816-7a98a60de4c1",
+  "files": [],
+  "subMetas": {
+    "15303": {
+      "importer": "gltf-scene",
+      "uuid": "058212bb-ba6d-4443-8816-7a98a60de4c1@15303",
+      "displayName": "",
+      "id": "15303",
+      "name": "world-ice.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45e7d": {
+      "importer": "gltf-mesh",
+      "uuid": "058212bb-ba6d-4443-8816-7a98a60de4c1@45e7d",
+      "displayName": "",
+      "id": "45e7d",
+      "name": "world-ice.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 244
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "058212bb-ba6d-4443-8816-7a98a60de4c1@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "058212bb-ba6d-4443-8816-7a98a60de4c1@45e7d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "058212bb-ba6d-4443-8816-7a98a60de4c1@ccd45"
+      ],
+      "scenes": [
+        "058212bb-ba6d-4443-8816-7a98a60de4c1@15303"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7fd45485-188f-4204-afa2-17c601ea1e1f",
+  "files": [],
+  "subMetas": {
+    "81cd2": {
+      "importer": "gltf-mesh",
+      "uuid": "7fd45485-188f-4204-afa2-17c601ea1e1f@81cd2",
+      "displayName": "",
+      "id": "81cd2",
+      "name": "dungeon-floor-wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 282
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ce995": {
+      "importer": "gltf-material",
+      "uuid": "7fd45485-188f-4204-afa2-17c601ea1e1f@ce995",
+      "displayName": "",
+      "id": "ce995",
+      "name": "11 BROWN-MEDIUM.001.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ba12": {
+      "importer": "gltf-scene",
+      "uuid": "7fd45485-188f-4204-afa2-17c601ea1e1f@9ba12",
+      "displayName": "",
+      "id": "9ba12",
+      "name": "dungeon-floor-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7fd45485-188f-4204-afa2-17c601ea1e1f@81cd2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7fd45485-188f-4204-afa2-17c601ea1e1f@ce995"
+      ],
+      "scenes": [
+        "7fd45485-188f-4204-afa2-17c601ea1e1f@9ba12"
+      ]
+    }
+  }
+}

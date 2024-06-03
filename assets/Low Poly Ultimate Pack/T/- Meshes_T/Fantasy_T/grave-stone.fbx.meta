@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "76021fcf-a52c-4f1c-b9f1-3725b9694d5f",
+  "files": [],
+  "subMetas": {
+    "c5160": {
+      "importer": "gltf-mesh",
+      "uuid": "76021fcf-a52c-4f1c-b9f1-3725b9694d5f@c5160",
+      "displayName": "",
+      "id": "c5160",
+      "name": "grave-stone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "76021fcf-a52c-4f1c-b9f1-3725b9694d5f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3fcd2": {
+      "importer": "gltf-scene",
+      "uuid": "76021fcf-a52c-4f1c-b9f1-3725b9694d5f@3fcd2",
+      "displayName": "",
+      "id": "3fcd2",
+      "name": "grave-stone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "76021fcf-a52c-4f1c-b9f1-3725b9694d5f@c5160"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "76021fcf-a52c-4f1c-b9f1-3725b9694d5f@ccd45"
+      ],
+      "scenes": [
+        "76021fcf-a52c-4f1c-b9f1-3725b9694d5f@3fcd2"
+      ]
+    }
+  }
+}

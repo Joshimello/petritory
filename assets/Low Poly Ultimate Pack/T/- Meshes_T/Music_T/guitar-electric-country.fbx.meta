@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "98912842-82c5-4bda-ae3c-c6ae561b90c0",
+  "files": [],
+  "subMetas": {
+    "47257": {
+      "importer": "gltf-mesh",
+      "uuid": "98912842-82c5-4bda-ae3c-c6ae561b90c0@47257",
+      "displayName": "",
+      "id": "47257",
+      "name": "guitar-electric-country.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 527
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "89946": {
+      "importer": "gltf-scene",
+      "uuid": "98912842-82c5-4bda-ae3c-c6ae561b90c0@89946",
+      "displayName": "",
+      "id": "89946",
+      "name": "guitar-electric-country.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "98912842-82c5-4bda-ae3c-c6ae561b90c0@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "98912842-82c5-4bda-ae3c-c6ae561b90c0@47257"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "98912842-82c5-4bda-ae3c-c6ae561b90c0@ccd45"
+      ],
+      "scenes": [
+        "98912842-82c5-4bda-ae3c-c6ae561b90c0@89946"
+      ]
+    }
+  }
+}

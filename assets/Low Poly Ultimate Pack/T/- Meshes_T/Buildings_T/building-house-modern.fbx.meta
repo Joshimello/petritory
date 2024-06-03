@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "def94f59-3a46-4300-874d-f4a7636207d1",
+  "files": [],
+  "subMetas": {
+    "34d02": {
+      "importer": "gltf-mesh",
+      "uuid": "def94f59-3a46-4300-874d-f4a7636207d1@34d02",
+      "displayName": "",
+      "id": "34d02",
+      "name": "building-house-modern.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1395
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "def94f59-3a46-4300-874d-f4a7636207d1@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eeaa9": {
+      "importer": "gltf-scene",
+      "uuid": "def94f59-3a46-4300-874d-f4a7636207d1@eeaa9",
+      "displayName": "",
+      "id": "eeaa9",
+      "name": "building-house-modern.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "def94f59-3a46-4300-874d-f4a7636207d1@34d02"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "def94f59-3a46-4300-874d-f4a7636207d1@ccd45"
+      ],
+      "scenes": [
+        "def94f59-3a46-4300-874d-f4a7636207d1@eeaa9"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e0f70979-6991-4911-8468-8fa8779440bb",
+  "files": [],
+  "subMetas": {
+    "78853": {
+      "importer": "gltf-mesh",
+      "uuid": "e0f70979-6991-4911-8468-8fa8779440bb@78853",
+      "displayName": "",
+      "id": "78853",
+      "name": "raft-flag.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 783
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e0f70979-6991-4911-8468-8fa8779440bb@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ec581": {
+      "importer": "gltf-scene",
+      "uuid": "e0f70979-6991-4911-8468-8fa8779440bb@ec581",
+      "displayName": "",
+      "id": "ec581",
+      "name": "raft-flag.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e0f70979-6991-4911-8468-8fa8779440bb@78853"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e0f70979-6991-4911-8468-8fa8779440bb@ccd45"
+      ],
+      "scenes": [
+        "e0f70979-6991-4911-8468-8fa8779440bb@ec581"
+      ]
+    }
+  }
+}

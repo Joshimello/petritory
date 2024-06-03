@@ -1,0 +1,261 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9",
+  "files": [],
+  "subMetas": {
+    "72e38": {
+      "importer": "gltf-mesh",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@72e38",
+      "displayName": "",
+      "id": "72e38",
+      "name": "locomotive-wagon-wheel-base1.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 100
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3a1c9": {
+      "importer": "gltf-mesh",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@3a1c9",
+      "displayName": "",
+      "id": "3a1c9",
+      "name": "locomotive-wagon-wheel-base2.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 100
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "20c05": {
+      "importer": "gltf-mesh",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@20c05",
+      "displayName": "",
+      "id": "20c05",
+      "name": "locomotive-wagon-wheel4.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dafd0": {
+      "importer": "gltf-mesh",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@dafd0",
+      "displayName": "",
+      "id": "dafd0",
+      "name": "locomotive-wagon-wheel3.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4406b": {
+      "importer": "gltf-mesh",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@4406b",
+      "displayName": "",
+      "id": "4406b",
+      "name": "locomotive-wagon-wheel2.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8e75": {
+      "importer": "gltf-mesh",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@d8e75",
+      "displayName": "",
+      "id": "d8e75",
+      "name": "locomotive-wagon-wheel1.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "56e2b": {
+      "importer": "gltf-mesh",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@56e2b",
+      "displayName": "",
+      "id": "56e2b",
+      "name": "locomotive-wagon-western-base.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 220
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f0c20": {
+      "importer": "gltf-scene",
+      "uuid": "8d369072-1d0a-4bc0-822a-857fa8c951c9@f0c20",
+      "displayName": "",
+      "id": "f0c20",
+      "name": "locomotive-wagon-western.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@72e38",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@3a1c9",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@20c05",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@dafd0",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@4406b",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@d8e75",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@56e2b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@3759b",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@e3080",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@1a94b",
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@70f6b"
+      ],
+      "scenes": [
+        "8d369072-1d0a-4bc0-822a-857fa8c951c9@f0c20"
+      ]
+    }
+  }
+}

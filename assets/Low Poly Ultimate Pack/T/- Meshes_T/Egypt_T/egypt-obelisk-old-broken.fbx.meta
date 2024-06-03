@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "44a49de6-0c0d-4245-b086-c92f760b4bbd",
+  "files": [],
+  "subMetas": {
+    "99f39": {
+      "importer": "gltf-mesh",
+      "uuid": "44a49de6-0c0d-4245-b086-c92f760b4bbd@99f39",
+      "displayName": "",
+      "id": "99f39",
+      "name": "egypt-obelisk-old-broken.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 54
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "44a49de6-0c0d-4245-b086-c92f760b4bbd@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5ea3d": {
+      "importer": "gltf-scene",
+      "uuid": "44a49de6-0c0d-4245-b086-c92f760b4bbd@5ea3d",
+      "displayName": "",
+      "id": "5ea3d",
+      "name": "egypt-obelisk-old-broken.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "44a49de6-0c0d-4245-b086-c92f760b4bbd@99f39"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "44a49de6-0c0d-4245-b086-c92f760b4bbd@ccd45"
+      ],
+      "scenes": [
+        "44a49de6-0c0d-4245-b086-c92f760b4bbd@5ea3d"
+      ]
+    }
+  }
+}

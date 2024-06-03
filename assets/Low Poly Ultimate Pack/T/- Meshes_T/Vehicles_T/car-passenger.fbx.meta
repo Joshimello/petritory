@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6",
+  "files": [],
+  "subMetas": {
+    "d23f3": {
+      "importer": "gltf-mesh",
+      "uuid": "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@d23f3",
+      "displayName": "",
+      "id": "d23f3",
+      "name": "car-passenger-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "951f8": {
+      "importer": "gltf-mesh",
+      "uuid": "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@951f8",
+      "displayName": "",
+      "id": "951f8",
+      "name": "car-passenger-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5c230": {
+      "importer": "gltf-mesh",
+      "uuid": "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@5c230",
+      "displayName": "",
+      "id": "5c230",
+      "name": "car-passenger-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5714": {
+      "importer": "gltf-mesh",
+      "uuid": "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@a5714",
+      "displayName": "",
+      "id": "a5714",
+      "name": "car-passenger-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cbd4b": {
+      "importer": "gltf-mesh",
+      "uuid": "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@cbd4b",
+      "displayName": "",
+      "id": "cbd4b",
+      "name": "car-passenger-base.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 472
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0ff16": {
+      "importer": "gltf-scene",
+      "uuid": "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@0ff16",
+      "displayName": "",
+      "id": "0ff16",
+      "name": "car-passenger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@d23f3",
+        "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@951f8",
+        "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@5c230",
+        "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@a5714",
+        "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@cbd4b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@ccd45"
+      ],
+      "scenes": [
+        "e8aa2ac5-f52b-4ae4-b2e0-64c27919fdf6@0ff16"
+      ]
+    }
+  }
+}

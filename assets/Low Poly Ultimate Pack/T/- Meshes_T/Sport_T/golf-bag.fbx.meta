@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "02990ae1-8c30-4a20-9573-55ce2c538625",
+  "files": [],
+  "subMetas": {
+    "ba20b": {
+      "importer": "gltf-mesh",
+      "uuid": "02990ae1-8c30-4a20-9573-55ce2c538625@ba20b",
+      "displayName": "",
+      "id": "ba20b",
+      "name": "golf-bag.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 394
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "02990ae1-8c30-4a20-9573-55ce2c538625@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fb407": {
+      "importer": "gltf-scene",
+      "uuid": "02990ae1-8c30-4a20-9573-55ce2c538625@fb407",
+      "displayName": "",
+      "id": "fb407",
+      "name": "golf-bag.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "02990ae1-8c30-4a20-9573-55ce2c538625@ba20b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "02990ae1-8c30-4a20-9573-55ce2c538625@ccd45"
+      ],
+      "scenes": [
+        "02990ae1-8c30-4a20-9573-55ce2c538625@fb407"
+      ]
+    }
+  }
+}

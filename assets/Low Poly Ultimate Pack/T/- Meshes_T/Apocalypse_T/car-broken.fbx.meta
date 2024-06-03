@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ca705a0a-1e5d-404d-a16c-b441af37899c",
+  "files": [],
+  "subMetas": {
+    "8ca5a": {
+      "importer": "gltf-mesh",
+      "uuid": "ca705a0a-1e5d-404d-a16c-b441af37899c@8ca5a",
+      "displayName": "",
+      "id": "8ca5a",
+      "name": "car-broken.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 726
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ca705a0a-1e5d-404d-a16c-b441af37899c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "35eb7": {
+      "importer": "gltf-scene",
+      "uuid": "ca705a0a-1e5d-404d-a16c-b441af37899c@35eb7",
+      "displayName": "",
+      "id": "35eb7",
+      "name": "car-broken.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ca705a0a-1e5d-404d-a16c-b441af37899c@8ca5a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ca705a0a-1e5d-404d-a16c-b441af37899c@ccd45"
+      ],
+      "scenes": [
+        "ca705a0a-1e5d-404d-a16c-b441af37899c@35eb7"
+      ]
+    }
+  }
+}

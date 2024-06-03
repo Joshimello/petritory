@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "28dc5d0d-5889-4a64-b70c-b7bc29908ad2",
+  "files": [],
+  "subMetas": {
+    "ebca8": {
+      "importer": "gltf-mesh",
+      "uuid": "28dc5d0d-5889-4a64-b70c-b7bc29908ad2@ebca8",
+      "displayName": "",
+      "id": "ebca8",
+      "name": "tree-round_orange.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 102
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "28dc5d0d-5889-4a64-b70c-b7bc29908ad2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "035fd": {
+      "importer": "gltf-scene",
+      "uuid": "28dc5d0d-5889-4a64-b70c-b7bc29908ad2@035fd",
+      "displayName": "",
+      "id": "035fd",
+      "name": "tree-round_orange.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "28dc5d0d-5889-4a64-b70c-b7bc29908ad2@ebca8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "28dc5d0d-5889-4a64-b70c-b7bc29908ad2@ccd45"
+      ],
+      "scenes": [
+        "28dc5d0d-5889-4a64-b70c-b7bc29908ad2@035fd"
+      ]
+    }
+  }
+}

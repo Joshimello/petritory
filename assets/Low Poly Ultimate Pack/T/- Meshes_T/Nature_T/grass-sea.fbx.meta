@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4ea521bf-81db-4fcd-a1ec-9ef2286ca6a2",
+  "files": [],
+  "subMetas": {
+    "5d634": {
+      "importer": "gltf-mesh",
+      "uuid": "4ea521bf-81db-4fcd-a1ec-9ef2286ca6a2@5d634",
+      "displayName": "",
+      "id": "5d634",
+      "name": "grass-sea.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 282
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4ea521bf-81db-4fcd-a1ec-9ef2286ca6a2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ddabe": {
+      "importer": "gltf-scene",
+      "uuid": "4ea521bf-81db-4fcd-a1ec-9ef2286ca6a2@ddabe",
+      "displayName": "",
+      "id": "ddabe",
+      "name": "grass-sea.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4ea521bf-81db-4fcd-a1ec-9ef2286ca6a2@5d634"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4ea521bf-81db-4fcd-a1ec-9ef2286ca6a2@ccd45"
+      ],
+      "scenes": [
+        "4ea521bf-81db-4fcd-a1ec-9ef2286ca6a2@ddabe"
+      ]
+    }
+  }
+}

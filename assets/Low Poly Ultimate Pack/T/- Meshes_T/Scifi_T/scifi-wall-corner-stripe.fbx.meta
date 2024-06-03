@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "527ff202-c085-402c-87c4-9df569efb229",
+  "files": [],
+  "subMetas": {
+    "ef5d9": {
+      "importer": "gltf-mesh",
+      "uuid": "527ff202-c085-402c-87c4-9df569efb229@ef5d9",
+      "displayName": "",
+      "id": "ef5d9",
+      "name": "scifi-wall-corner-stripe.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "527ff202-c085-402c-87c4-9df569efb229@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07954": {
+      "importer": "gltf-scene",
+      "uuid": "527ff202-c085-402c-87c4-9df569efb229@07954",
+      "displayName": "",
+      "id": "07954",
+      "name": "scifi-wall-corner-stripe.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "527ff202-c085-402c-87c4-9df569efb229@ef5d9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "527ff202-c085-402c-87c4-9df569efb229@ccd45"
+      ],
+      "scenes": [
+        "527ff202-c085-402c-87c4-9df569efb229@07954"
+      ]
+    }
+  }
+}

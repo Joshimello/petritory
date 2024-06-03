@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fbc4e278-ff19-43a7-ac84-3abde049305b",
+  "files": [],
+  "subMetas": {
+    "91a6a": {
+      "importer": "gltf-mesh",
+      "uuid": "fbc4e278-ff19-43a7-ac84-3abde049305b@91a6a",
+      "displayName": "",
+      "id": "91a6a",
+      "name": "statue-knight.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "fbc4e278-ff19-43a7-ac84-3abde049305b@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b592": {
+      "importer": "gltf-scene",
+      "uuid": "fbc4e278-ff19-43a7-ac84-3abde049305b@5b592",
+      "displayName": "",
+      "id": "5b592",
+      "name": "statue-knight.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fbc4e278-ff19-43a7-ac84-3abde049305b@91a6a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fbc4e278-ff19-43a7-ac84-3abde049305b@e3080"
+      ],
+      "scenes": [
+        "fbc4e278-ff19-43a7-ac84-3abde049305b@5b592"
+      ]
+    }
+  }
+}

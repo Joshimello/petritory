@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b0d3c681-d794-4fa7-bfe9-a7da17c160c4",
+  "files": [],
+  "subMetas": {
+    "34568": {
+      "importer": "gltf-scene",
+      "uuid": "b0d3c681-d794-4fa7-bfe9-a7da17c160c4@34568",
+      "displayName": "",
+      "id": "34568",
+      "name": "dungeon-wall-dirt.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08c68": {
+      "importer": "gltf-mesh",
+      "uuid": "b0d3c681-d794-4fa7-bfe9-a7da17c160c4@08c68",
+      "displayName": "",
+      "id": "08c68",
+      "name": "Plane.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 50
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b0d3c681-d794-4fa7-bfe9-a7da17c160c4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b0d3c681-d794-4fa7-bfe9-a7da17c160c4@08c68"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b0d3c681-d794-4fa7-bfe9-a7da17c160c4@ccd45"
+      ],
+      "scenes": [
+        "b0d3c681-d794-4fa7-bfe9-a7da17c160c4@34568"
+      ]
+    }
+  }
+}

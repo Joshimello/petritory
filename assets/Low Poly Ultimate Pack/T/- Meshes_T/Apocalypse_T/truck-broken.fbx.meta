@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0071407b-83c3-43f2-ad0e-9a5b3673412b",
+  "files": [],
+  "subMetas": {
+    "1dc08": {
+      "importer": "gltf-mesh",
+      "uuid": "0071407b-83c3-43f2-ad0e-9a5b3673412b@1dc08",
+      "displayName": "",
+      "id": "1dc08",
+      "name": "truck-base.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 532
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0071407b-83c3-43f2-ad0e-9a5b3673412b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e875f": {
+      "importer": "gltf-scene",
+      "uuid": "0071407b-83c3-43f2-ad0e-9a5b3673412b@e875f",
+      "displayName": "",
+      "id": "e875f",
+      "name": "truck-broken.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0071407b-83c3-43f2-ad0e-9a5b3673412b@1dc08"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0071407b-83c3-43f2-ad0e-9a5b3673412b@ccd45"
+      ],
+      "scenes": [
+        "0071407b-83c3-43f2-ad0e-9a5b3673412b@e875f"
+      ]
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f3097ea0-feb3-4a92-90ed-41b237cd539e",
+  "files": [],
+  "subMetas": {
+    "62d57": {
+      "importer": "gltf-mesh",
+      "uuid": "f3097ea0-feb3-4a92-90ed-41b237cd539e@62d57",
+      "displayName": "",
+      "id": "62d57",
+      "name": "cow.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1236
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "f3097ea0-feb3-4a92-90ed-41b237cd539e@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f497": {
+      "importer": "gltf-material",
+      "uuid": "f3097ea0-feb3-4a92-90ed-41b237cd539e@5f497",
+      "displayName": "",
+      "id": "5f497",
+      "name": "BLACK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "f3097ea0-feb3-4a92-90ed-41b237cd539e@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "f3097ea0-feb3-4a92-90ed-41b237cd539e@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "712d1": {
+      "importer": "gltf-scene",
+      "uuid": "f3097ea0-feb3-4a92-90ed-41b237cd539e@712d1",
+      "displayName": "",
+      "id": "712d1",
+      "name": "cow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f3097ea0-feb3-4a92-90ed-41b237cd539e@62d57"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f3097ea0-feb3-4a92-90ed-41b237cd539e@4276f",
+        "f3097ea0-feb3-4a92-90ed-41b237cd539e@5f497",
+        "f3097ea0-feb3-4a92-90ed-41b237cd539e@7564b",
+        "f3097ea0-feb3-4a92-90ed-41b237cd539e@7441f"
+      ],
+      "scenes": [
+        "f3097ea0-feb3-4a92-90ed-41b237cd539e@712d1"
+      ]
+    }
+  }
+}

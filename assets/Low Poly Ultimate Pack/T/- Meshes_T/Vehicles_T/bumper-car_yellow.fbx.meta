@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a0304d13-2cb3-41ba-b5cd-dc590cc31373",
+  "files": [],
+  "subMetas": {
+    "185e0": {
+      "importer": "gltf-mesh",
+      "uuid": "a0304d13-2cb3-41ba-b5cd-dc590cc31373@185e0",
+      "displayName": "",
+      "id": "185e0",
+      "name": "bumper-car_yellow.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 254
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a0304d13-2cb3-41ba-b5cd-dc590cc31373@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "26cb1": {
+      "importer": "gltf-scene",
+      "uuid": "a0304d13-2cb3-41ba-b5cd-dc590cc31373@26cb1",
+      "displayName": "",
+      "id": "26cb1",
+      "name": "bumper-car_yellow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a0304d13-2cb3-41ba-b5cd-dc590cc31373@185e0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a0304d13-2cb3-41ba-b5cd-dc590cc31373@ccd45"
+      ],
+      "scenes": [
+        "a0304d13-2cb3-41ba-b5cd-dc590cc31373@26cb1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ee78d0d7-f895-4cd1-96b9-f7f2bef6606e",
+  "files": [],
+  "subMetas": {
+    "3ef4a": {
+      "importer": "gltf-mesh",
+      "uuid": "ee78d0d7-f895-4cd1-96b9-f7f2bef6606e@3ef4a",
+      "displayName": "",
+      "id": "3ef4a",
+      "name": "sandbag.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 114
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ee78d0d7-f895-4cd1-96b9-f7f2bef6606e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ecd9f": {
+      "importer": "gltf-scene",
+      "uuid": "ee78d0d7-f895-4cd1-96b9-f7f2bef6606e@ecd9f",
+      "displayName": "",
+      "id": "ecd9f",
+      "name": "sandbag.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ee78d0d7-f895-4cd1-96b9-f7f2bef6606e@3ef4a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ee78d0d7-f895-4cd1-96b9-f7f2bef6606e@ccd45"
+      ],
+      "scenes": [
+        "ee78d0d7-f895-4cd1-96b9-f7f2bef6606e@ecd9f"
+      ]
+    }
+  }
+}

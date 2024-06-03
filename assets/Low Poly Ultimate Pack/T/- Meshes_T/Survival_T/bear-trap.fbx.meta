@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c2fe05f7-029e-4041-9ab0-37770fddceae",
+  "files": [],
+  "subMetas": {
+    "4d5d2": {
+      "importer": "gltf-mesh",
+      "uuid": "c2fe05f7-029e-4041-9ab0-37770fddceae@4d5d2",
+      "displayName": "",
+      "id": "4d5d2",
+      "name": "bear-trap.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 296
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c2fe05f7-029e-4041-9ab0-37770fddceae@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "da0c2": {
+      "importer": "gltf-scene",
+      "uuid": "c2fe05f7-029e-4041-9ab0-37770fddceae@da0c2",
+      "displayName": "",
+      "id": "da0c2",
+      "name": "bear-trap.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c2fe05f7-029e-4041-9ab0-37770fddceae@4d5d2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c2fe05f7-029e-4041-9ab0-37770fddceae@ccd45"
+      ],
+      "scenes": [
+        "c2fe05f7-029e-4041-9ab0-37770fddceae@da0c2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5d5ea030-44f7-41c7-92bd-d0f944c939b5",
+  "files": [],
+  "subMetas": {
+    "a8bcf": {
+      "importer": "gltf-mesh",
+      "uuid": "5d5ea030-44f7-41c7-92bd-d0f944c939b5@a8bcf",
+      "displayName": "",
+      "id": "a8bcf",
+      "name": "lamp.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "5d5ea030-44f7-41c7-92bd-d0f944c939b5@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7fa36": {
+      "importer": "gltf-scene",
+      "uuid": "5d5ea030-44f7-41c7-92bd-d0f944c939b5@7fa36",
+      "displayName": "",
+      "id": "7fa36",
+      "name": "lamp.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5d5ea030-44f7-41c7-92bd-d0f944c939b5@a8bcf"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5d5ea030-44f7-41c7-92bd-d0f944c939b5@ccd45"
+      ],
+      "scenes": [
+        "5d5ea030-44f7-41c7-92bd-d0f944c939b5@7fa36"
+      ]
+    }
+  }
+}

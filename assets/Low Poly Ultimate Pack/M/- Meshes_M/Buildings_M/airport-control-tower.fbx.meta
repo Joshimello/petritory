@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8f7d6": {
+      "importer": "gltf-mesh",
+      "uuid": "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@8f7d6",
+      "displayName": "",
+      "id": "8f7d6",
+      "name": "airport-control-tower.fbx.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1592
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27d07": {
+      "importer": "gltf-scene",
+      "uuid": "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@27d07",
+      "displayName": "",
+      "id": "27d07",
+      "name": "airport-control-tower.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@8f7d6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@76e16",
+        "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@17976",
+        "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@e3080",
+        "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@3759b"
+      ],
+      "scenes": [
+        "e4d0e63b-a859-4ab4-88a6-f043e6fc6f36@27d07"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "30dd82bc-8388-4da9-886c-7a65765436b3",
+  "files": [],
+  "subMetas": {
+    "9081a": {
+      "importer": "gltf-mesh",
+      "uuid": "30dd82bc-8388-4da9-886c-7a65765436b3@9081a",
+      "displayName": "",
+      "id": "9081a",
+      "name": "house-wall-window-two.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "30dd82bc-8388-4da9-886c-7a65765436b3@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d1429": {
+      "importer": "gltf-scene",
+      "uuid": "30dd82bc-8388-4da9-886c-7a65765436b3@d1429",
+      "displayName": "",
+      "id": "d1429",
+      "name": "house-wall-window-two.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "30dd82bc-8388-4da9-886c-7a65765436b3@9081a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "30dd82bc-8388-4da9-886c-7a65765436b3@ccd45"
+      ],
+      "scenes": [
+        "30dd82bc-8388-4da9-886c-7a65765436b3@d1429"
+      ]
+    }
+  }
+}

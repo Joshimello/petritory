@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5ce23607-66a5-40f6-9ecb-7cd75e5d6ea9",
+  "files": [],
+  "subMetas": {
+    "bc7a1": {
+      "importer": "gltf-mesh",
+      "uuid": "5ce23607-66a5-40f6-9ecb-7cd75e5d6ea9@bc7a1",
+      "displayName": "",
+      "id": "bc7a1",
+      "name": "dryer.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 162
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "5ce23607-66a5-40f6-9ecb-7cd75e5d6ea9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1fd4b": {
+      "importer": "gltf-scene",
+      "uuid": "5ce23607-66a5-40f6-9ecb-7cd75e5d6ea9@1fd4b",
+      "displayName": "",
+      "id": "1fd4b",
+      "name": "dryer.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5ce23607-66a5-40f6-9ecb-7cd75e5d6ea9@bc7a1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5ce23607-66a5-40f6-9ecb-7cd75e5d6ea9@ccd45"
+      ],
+      "scenes": [
+        "5ce23607-66a5-40f6-9ecb-7cd75e5d6ea9@1fd4b"
+      ]
+    }
+  }
+}

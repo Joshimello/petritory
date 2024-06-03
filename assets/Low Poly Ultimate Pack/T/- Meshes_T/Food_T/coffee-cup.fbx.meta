@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "94a0e775-8d2e-467a-a20d-7b95df7c1428",
+  "files": [],
+  "subMetas": {
+    "79497": {
+      "importer": "gltf-mesh",
+      "uuid": "94a0e775-8d2e-467a-a20d-7b95df7c1428@79497",
+      "displayName": "",
+      "id": "79497",
+      "name": "coffee-cup.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 178
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "94a0e775-8d2e-467a-a20d-7b95df7c1428@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "758f1": {
+      "importer": "gltf-scene",
+      "uuid": "94a0e775-8d2e-467a-a20d-7b95df7c1428@758f1",
+      "displayName": "",
+      "id": "758f1",
+      "name": "coffee-cup.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "94a0e775-8d2e-467a-a20d-7b95df7c1428@79497"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "94a0e775-8d2e-467a-a20d-7b95df7c1428@ccd45"
+      ],
+      "scenes": [
+        "94a0e775-8d2e-467a-a20d-7b95df7c1428@758f1"
+      ]
+    }
+  }
+}

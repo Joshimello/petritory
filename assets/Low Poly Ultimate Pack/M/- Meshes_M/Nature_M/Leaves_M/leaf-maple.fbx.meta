@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "455eca5e-5e2e-42bc-9d06-791c24c72bcd",
+  "files": [],
+  "subMetas": {
+    "47476": {
+      "importer": "gltf-scene",
+      "uuid": "455eca5e-5e2e-42bc-9d06-791c24c72bcd@47476",
+      "displayName": "",
+      "id": "47476",
+      "name": "leaf-maple.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f76b6": {
+      "importer": "gltf-mesh",
+      "uuid": "455eca5e-5e2e-42bc-9d06-791c24c72bcd@f76b6",
+      "displayName": "",
+      "id": "f76b6",
+      "name": "leaf-maple.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 70
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "455eca5e-5e2e-42bc-9d06-791c24c72bcd@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "455eca5e-5e2e-42bc-9d06-791c24c72bcd@f76b6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "455eca5e-5e2e-42bc-9d06-791c24c72bcd@1a94b"
+      ],
+      "scenes": [
+        "455eca5e-5e2e-42bc-9d06-791c24c72bcd@47476"
+      ]
+    }
+  }
+}

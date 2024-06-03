@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "677988e8-4e40-4901-afd2-bd503325d744",
+  "files": [],
+  "subMetas": {
+    "d32d4": {
+      "importer": "gltf-mesh",
+      "uuid": "677988e8-4e40-4901-afd2-bd503325d744@d32d4",
+      "displayName": "",
+      "id": "d32d4",
+      "name": "boat-sail.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1092
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "677988e8-4e40-4901-afd2-bd503325d744@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "654d2": {
+      "importer": "gltf-scene",
+      "uuid": "677988e8-4e40-4901-afd2-bd503325d744@654d2",
+      "displayName": "",
+      "id": "654d2",
+      "name": "boat-sail.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "677988e8-4e40-4901-afd2-bd503325d744@d32d4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "677988e8-4e40-4901-afd2-bd503325d744@ccd45"
+      ],
+      "scenes": [
+        "677988e8-4e40-4901-afd2-bd503325d744@654d2"
+      ]
+    }
+  }
+}

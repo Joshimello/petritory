@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4cd589df-9766-4492-9202-36d2a5a2d693",
+  "files": [],
+  "subMetas": {
+    "3da46": {
+      "importer": "gltf-mesh",
+      "uuid": "4cd589df-9766-4492-9202-36d2a5a2d693@3da46",
+      "displayName": "",
+      "id": "3da46",
+      "name": "wall-medieval_wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 788
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4cd589df-9766-4492-9202-36d2a5a2d693@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8af9a": {
+      "importer": "gltf-scene",
+      "uuid": "4cd589df-9766-4492-9202-36d2a5a2d693@8af9a",
+      "displayName": "",
+      "id": "8af9a",
+      "name": "wall-medieval-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4cd589df-9766-4492-9202-36d2a5a2d693@3da46"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4cd589df-9766-4492-9202-36d2a5a2d693@ccd45"
+      ],
+      "scenes": [
+        "4cd589df-9766-4492-9202-36d2a5a2d693@8af9a"
+      ]
+    }
+  }
+}

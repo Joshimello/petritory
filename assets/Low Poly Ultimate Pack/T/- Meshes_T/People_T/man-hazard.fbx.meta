@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a8323dee-7905-478a-acba-89effcbe4d0f",
+  "files": [],
+  "subMetas": {
+    "32351": {
+      "importer": "gltf-mesh",
+      "uuid": "a8323dee-7905-478a-acba-89effcbe4d0f@32351",
+      "displayName": "",
+      "id": "32351",
+      "name": "man-hazard.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 484
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a8323dee-7905-478a-acba-89effcbe4d0f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1cd1d": {
+      "importer": "gltf-scene",
+      "uuid": "a8323dee-7905-478a-acba-89effcbe4d0f@1cd1d",
+      "displayName": "",
+      "id": "1cd1d",
+      "name": "man-hazard.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a8323dee-7905-478a-acba-89effcbe4d0f@32351"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a8323dee-7905-478a-acba-89effcbe4d0f@ccd45"
+      ],
+      "scenes": [
+        "a8323dee-7905-478a-acba-89effcbe4d0f@1cd1d"
+      ]
+    }
+  }
+}

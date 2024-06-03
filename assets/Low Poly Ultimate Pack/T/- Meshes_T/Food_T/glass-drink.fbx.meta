@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "00461e97-82b8-44d8-9eea-505ec7ba5e48",
+  "files": [],
+  "subMetas": {
+    "51437": {
+      "importer": "gltf-mesh",
+      "uuid": "00461e97-82b8-44d8-9eea-505ec7ba5e48@51437",
+      "displayName": "",
+      "id": "51437",
+      "name": "glass-drink.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 85
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "00461e97-82b8-44d8-9eea-505ec7ba5e48@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f5db5": {
+      "importer": "gltf-scene",
+      "uuid": "00461e97-82b8-44d8-9eea-505ec7ba5e48@f5db5",
+      "displayName": "",
+      "id": "f5db5",
+      "name": "glass-drink.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "00461e97-82b8-44d8-9eea-505ec7ba5e48@51437"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "00461e97-82b8-44d8-9eea-505ec7ba5e48@ccd45"
+      ],
+      "scenes": [
+        "00461e97-82b8-44d8-9eea-505ec7ba5e48@f5db5"
+      ]
+    }
+  }
+}

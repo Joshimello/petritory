@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "08d12124-a7c6-41cc-b17a-4803854f7cc5",
+  "files": [],
+  "subMetas": {
+    "caf1c": {
+      "importer": "gltf-mesh",
+      "uuid": "08d12124-a7c6-41cc-b17a-4803854f7cc5@caf1c",
+      "displayName": "",
+      "id": "caf1c",
+      "name": "man-soldier-ge.003.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 584
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "08d12124-a7c6-41cc-b17a-4803854f7cc5@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "02429": {
+      "importer": "gltf-scene",
+      "uuid": "08d12124-a7c6-41cc-b17a-4803854f7cc5@02429",
+      "displayName": "",
+      "id": "02429",
+      "name": "man-soldier-ge.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "08d12124-a7c6-41cc-b17a-4803854f7cc5@caf1c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "08d12124-a7c6-41cc-b17a-4803854f7cc5@ccd45"
+      ],
+      "scenes": [
+        "08d12124-a7c6-41cc-b17a-4803854f7cc5@02429"
+      ]
+    }
+  }
+}

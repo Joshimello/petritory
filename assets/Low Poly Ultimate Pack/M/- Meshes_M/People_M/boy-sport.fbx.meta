@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "05bd1aad-7c0e-483e-83dc-011587ae4282",
+  "files": [],
+  "subMetas": {
+    "23545": {
+      "importer": "gltf-scene",
+      "uuid": "05bd1aad-7c0e-483e-83dc-011587ae4282@23545",
+      "displayName": "",
+      "id": "23545",
+      "name": "boy-sport.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5796a": {
+      "importer": "gltf-mesh",
+      "uuid": "05bd1aad-7c0e-483e-83dc-011587ae4282@5796a",
+      "displayName": "",
+      "id": "5796a",
+      "name": "boy-sport.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "05bd1aad-7c0e-483e-83dc-011587ae4282@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "05bd1aad-7c0e-483e-83dc-011587ae4282@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "05bd1aad-7c0e-483e-83dc-011587ae4282@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "05bd1aad-7c0e-483e-83dc-011587ae4282@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "05bd1aad-7c0e-483e-83dc-011587ae4282@5796a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "05bd1aad-7c0e-483e-83dc-011587ae4282@1a94b",
+        "05bd1aad-7c0e-483e-83dc-011587ae4282@3759b",
+        "05bd1aad-7c0e-483e-83dc-011587ae4282@4276f",
+        "05bd1aad-7c0e-483e-83dc-011587ae4282@d8a54"
+      ],
+      "scenes": [
+        "05bd1aad-7c0e-483e-83dc-011587ae4282@23545"
+      ]
+    }
+  }
+}

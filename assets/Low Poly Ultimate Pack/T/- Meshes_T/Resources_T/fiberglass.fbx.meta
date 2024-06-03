@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b9dfe431-7dd7-4147-82e4-77056b853906",
+  "files": [],
+  "subMetas": {
+    "f3cb8": {
+      "importer": "gltf-mesh",
+      "uuid": "b9dfe431-7dd7-4147-82e4-77056b853906@f3cb8",
+      "displayName": "",
+      "id": "f3cb8",
+      "name": "fiberglass.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b9dfe431-7dd7-4147-82e4-77056b853906@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a449": {
+      "importer": "gltf-scene",
+      "uuid": "b9dfe431-7dd7-4147-82e4-77056b853906@1a449",
+      "displayName": "",
+      "id": "1a449",
+      "name": "fiberglass.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b9dfe431-7dd7-4147-82e4-77056b853906@f3cb8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b9dfe431-7dd7-4147-82e4-77056b853906@ccd45"
+      ],
+      "scenes": [
+        "b9dfe431-7dd7-4147-82e4-77056b853906@1a449"
+      ]
+    }
+  }
+}

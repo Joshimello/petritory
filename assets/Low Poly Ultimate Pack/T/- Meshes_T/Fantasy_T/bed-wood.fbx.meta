@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "09984273-3c52-4c15-aaf8-316f03dfcf28",
+  "files": [],
+  "subMetas": {
+    "e4fd6": {
+      "importer": "gltf-mesh",
+      "uuid": "09984273-3c52-4c15-aaf8-316f03dfcf28@e4fd6",
+      "displayName": "",
+      "id": "e4fd6",
+      "name": "bed-wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 170
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "09984273-3c52-4c15-aaf8-316f03dfcf28@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3ebfb": {
+      "importer": "gltf-scene",
+      "uuid": "09984273-3c52-4c15-aaf8-316f03dfcf28@3ebfb",
+      "displayName": "",
+      "id": "3ebfb",
+      "name": "bed-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "09984273-3c52-4c15-aaf8-316f03dfcf28@e4fd6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "09984273-3c52-4c15-aaf8-316f03dfcf28@ccd45"
+      ],
+      "scenes": [
+        "09984273-3c52-4c15-aaf8-316f03dfcf28@3ebfb"
+      ]
+    }
+  }
+}

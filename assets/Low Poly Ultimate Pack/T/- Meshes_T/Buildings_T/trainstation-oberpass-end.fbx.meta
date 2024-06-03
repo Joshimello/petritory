@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "78a94584-bf2b-43e8-96c7-ceaf09a263fa",
+  "files": [],
+  "subMetas": {
+    "2422e": {
+      "importer": "gltf-mesh",
+      "uuid": "78a94584-bf2b-43e8-96c7-ceaf09a263fa@2422e",
+      "displayName": "",
+      "id": "2422e",
+      "name": "trainstation-oberpass-end.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 450
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "78a94584-bf2b-43e8-96c7-ceaf09a263fa@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "536f5": {
+      "importer": "gltf-scene",
+      "uuid": "78a94584-bf2b-43e8-96c7-ceaf09a263fa@536f5",
+      "displayName": "",
+      "id": "536f5",
+      "name": "trainstation-oberpass-end.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "78a94584-bf2b-43e8-96c7-ceaf09a263fa@2422e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "78a94584-bf2b-43e8-96c7-ceaf09a263fa@ccd45"
+      ],
+      "scenes": [
+        "78a94584-bf2b-43e8-96c7-ceaf09a263fa@536f5"
+      ]
+    }
+  }
+}

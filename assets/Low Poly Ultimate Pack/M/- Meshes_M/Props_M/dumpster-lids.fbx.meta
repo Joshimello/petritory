@@ -1,0 +1,168 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c2d671a3-1945-459b-b01f-b13b80957f31",
+  "files": [],
+  "subMetas": {
+    "6f7a0": {
+      "importer": "gltf-mesh",
+      "uuid": "c2d671a3-1945-459b-b01f-b13b80957f31@6f7a0",
+      "displayName": "",
+      "id": "6f7a0",
+      "name": "dumpster-lids-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 328
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cd979": {
+      "importer": "gltf-mesh",
+      "uuid": "c2d671a3-1945-459b-b01f-b13b80957f31@cd979",
+      "displayName": "",
+      "id": "cd979",
+      "name": "dumpster-lid_L.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8e4a": {
+      "importer": "gltf-mesh",
+      "uuid": "c2d671a3-1945-459b-b01f-b13b80957f31@d8e4a",
+      "displayName": "",
+      "id": "d8e4a",
+      "name": "dumpster-lid_B.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "c2d671a3-1945-459b-b01f-b13b80957f31@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "c2d671a3-1945-459b-b01f-b13b80957f31@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "c2d671a3-1945-459b-b01f-b13b80957f31@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4b373": {
+      "importer": "gltf-scene",
+      "uuid": "c2d671a3-1945-459b-b01f-b13b80957f31@4b373",
+      "displayName": "",
+      "id": "4b373",
+      "name": "dumpster-lids.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c2d671a3-1945-459b-b01f-b13b80957f31@6f7a0",
+        "c2d671a3-1945-459b-b01f-b13b80957f31@cd979",
+        "c2d671a3-1945-459b-b01f-b13b80957f31@d8e4a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c2d671a3-1945-459b-b01f-b13b80957f31@3759b",
+        "c2d671a3-1945-459b-b01f-b13b80957f31@ee087",
+        "c2d671a3-1945-459b-b01f-b13b80957f31@e3080"
+      ],
+      "scenes": [
+        "c2d671a3-1945-459b-b01f-b13b80957f31@4b373"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "03e01f53-ce6b-4a7b-aaef-34f64dcfacdb",
+  "files": [],
+  "subMetas": {
+    "572e4": {
+      "importer": "gltf-mesh",
+      "uuid": "03e01f53-ce6b-4a7b-aaef-34f64dcfacdb@572e4",
+      "displayName": "",
+      "id": "572e4",
+      "name": "gems_green.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 146
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "03e01f53-ce6b-4a7b-aaef-34f64dcfacdb@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7caa8": {
+      "importer": "gltf-scene",
+      "uuid": "03e01f53-ce6b-4a7b-aaef-34f64dcfacdb@7caa8",
+      "displayName": "",
+      "id": "7caa8",
+      "name": "gems_green.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "03e01f53-ce6b-4a7b-aaef-34f64dcfacdb@572e4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "03e01f53-ce6b-4a7b-aaef-34f64dcfacdb@ccd45"
+      ],
+      "scenes": [
+        "03e01f53-ce6b-4a7b-aaef-34f64dcfacdb@7caa8"
+      ]
+    }
+  }
+}

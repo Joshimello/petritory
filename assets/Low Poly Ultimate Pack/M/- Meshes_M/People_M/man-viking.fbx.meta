@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6",
+  "files": [],
+  "subMetas": {
+    "52161": {
+      "importer": "gltf-mesh",
+      "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6@52161",
+      "displayName": "",
+      "id": "52161",
+      "name": "man-viking.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 740
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6d3e": {
+      "importer": "gltf-scene",
+      "uuid": "d26f5334-fd75-4841-9ced-e0a8462271f6@e6d3e",
+      "displayName": "",
+      "id": "e6d3e",
+      "name": "man-viking.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d26f5334-fd75-4841-9ced-e0a8462271f6@52161"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d26f5334-fd75-4841-9ced-e0a8462271f6@d8a54",
+        "d26f5334-fd75-4841-9ced-e0a8462271f6@7441f",
+        "d26f5334-fd75-4841-9ced-e0a8462271f6@7564b",
+        "d26f5334-fd75-4841-9ced-e0a8462271f6@4276f",
+        "d26f5334-fd75-4841-9ced-e0a8462271f6@e3080",
+        "d26f5334-fd75-4841-9ced-e0a8462271f6@9f402"
+      ],
+      "scenes": [
+        "d26f5334-fd75-4841-9ced-e0a8462271f6@e6d3e"
+      ]
+    }
+  }
+}

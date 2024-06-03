@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c6d87b15-a20f-4fc4-a179-65873ab07a83",
+  "files": [],
+  "subMetas": {
+    "56768": {
+      "importer": "gltf-mesh",
+      "uuid": "c6d87b15-a20f-4fc4-a179-65873ab07a83@56768",
+      "displayName": "",
+      "id": "56768",
+      "name": "speaker-tower.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c6d87b15-a20f-4fc4-a179-65873ab07a83@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08d69": {
+      "importer": "gltf-scene",
+      "uuid": "c6d87b15-a20f-4fc4-a179-65873ab07a83@08d69",
+      "displayName": "",
+      "id": "08d69",
+      "name": "speaker-tower.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c6d87b15-a20f-4fc4-a179-65873ab07a83@56768"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c6d87b15-a20f-4fc4-a179-65873ab07a83@ccd45"
+      ],
+      "scenes": [
+        "c6d87b15-a20f-4fc4-a179-65873ab07a83@08d69"
+      ]
+    }
+  }
+}

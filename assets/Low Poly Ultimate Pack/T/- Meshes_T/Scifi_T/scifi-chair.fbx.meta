@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3ded82e9-9e58-47b4-81b8-036ff139e8aa",
+  "files": [],
+  "subMetas": {
+    "5ea82": {
+      "importer": "gltf-mesh",
+      "uuid": "3ded82e9-9e58-47b4-81b8-036ff139e8aa@5ea82",
+      "displayName": "",
+      "id": "5ea82",
+      "name": "scifi-chair.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "3ded82e9-9e58-47b4-81b8-036ff139e8aa@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "965c5": {
+      "importer": "gltf-scene",
+      "uuid": "3ded82e9-9e58-47b4-81b8-036ff139e8aa@965c5",
+      "displayName": "",
+      "id": "965c5",
+      "name": "scifi-chair.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3ded82e9-9e58-47b4-81b8-036ff139e8aa@5ea82"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3ded82e9-9e58-47b4-81b8-036ff139e8aa@ccd45"
+      ],
+      "scenes": [
+        "3ded82e9-9e58-47b4-81b8-036ff139e8aa@965c5"
+      ]
+    }
+  }
+}

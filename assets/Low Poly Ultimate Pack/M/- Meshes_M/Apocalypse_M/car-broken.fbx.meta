@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "494a3670-e31e-45f0-be96-3f26eba80a51",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "494a3670-e31e-45f0-be96-3f26eba80a51@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8ca5a": {
+      "importer": "gltf-mesh",
+      "uuid": "494a3670-e31e-45f0-be96-3f26eba80a51@8ca5a",
+      "displayName": "",
+      "id": "8ca5a",
+      "name": "car-broken.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 726
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "494a3670-e31e-45f0-be96-3f26eba80a51@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "494a3670-e31e-45f0-be96-3f26eba80a51@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "494a3670-e31e-45f0-be96-3f26eba80a51@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "494a3670-e31e-45f0-be96-3f26eba80a51@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "35eb7": {
+      "importer": "gltf-scene",
+      "uuid": "494a3670-e31e-45f0-be96-3f26eba80a51@35eb7",
+      "displayName": "",
+      "id": "35eb7",
+      "name": "car-broken.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "494a3670-e31e-45f0-be96-3f26eba80a51@8ca5a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "494a3670-e31e-45f0-be96-3f26eba80a51@9f402",
+        "494a3670-e31e-45f0-be96-3f26eba80a51@17976",
+        "494a3670-e31e-45f0-be96-3f26eba80a51@3759b",
+        "494a3670-e31e-45f0-be96-3f26eba80a51@76e16",
+        "494a3670-e31e-45f0-be96-3f26eba80a51@eafeb"
+      ],
+      "scenes": [
+        "494a3670-e31e-45f0-be96-3f26eba80a51@35eb7"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ace59f59-3309-45e8-a038-c5e766f36e6f",
+  "files": [],
+  "subMetas": {
+    "3585a": {
+      "importer": "gltf-mesh",
+      "uuid": "ace59f59-3309-45e8-a038-c5e766f36e6f@3585a",
+      "displayName": "",
+      "id": "3585a",
+      "name": "house-wall-door-garage.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "ace59f59-3309-45e8-a038-c5e766f36e6f@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "efef5": {
+      "importer": "gltf-scene",
+      "uuid": "ace59f59-3309-45e8-a038-c5e766f36e6f@efef5",
+      "displayName": "",
+      "id": "efef5",
+      "name": "door-garage.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ace59f59-3309-45e8-a038-c5e766f36e6f@3585a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ace59f59-3309-45e8-a038-c5e766f36e6f@76e16"
+      ],
+      "scenes": [
+        "ace59f59-3309-45e8-a038-c5e766f36e6f@efef5"
+      ]
+    }
+  }
+}

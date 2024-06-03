@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "761c548e-3f1a-4acd-a885-9c77bc040aab",
+  "files": [],
+  "subMetas": {
+    "2ba06": {
+      "importer": "gltf-mesh",
+      "uuid": "761c548e-3f1a-4acd-a885-9c77bc040aab@2ba06",
+      "displayName": "",
+      "id": "2ba06",
+      "name": "Circle.003.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 904
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "761c548e-3f1a-4acd-a885-9c77bc040aab@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "847fe": {
+      "importer": "gltf-scene",
+      "uuid": "761c548e-3f1a-4acd-a885-9c77bc040aab@847fe",
+      "displayName": "",
+      "id": "847fe",
+      "name": "lighthouse.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "761c548e-3f1a-4acd-a885-9c77bc040aab@2ba06"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "761c548e-3f1a-4acd-a885-9c77bc040aab@ccd45"
+      ],
+      "scenes": [
+        "761c548e-3f1a-4acd-a885-9c77bc040aab@847fe"
+      ]
+    }
+  }
+}

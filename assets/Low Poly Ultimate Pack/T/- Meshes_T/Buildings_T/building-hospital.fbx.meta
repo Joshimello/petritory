@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f83bf72b-8909-4e3d-9961-efd1e4d3ba7c",
+  "files": [],
+  "subMetas": {
+    "d604b": {
+      "importer": "gltf-mesh",
+      "uuid": "f83bf72b-8909-4e3d-9961-efd1e4d3ba7c@d604b",
+      "displayName": "",
+      "id": "d604b",
+      "name": "building-hospital.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 7382
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f83bf72b-8909-4e3d-9961-efd1e4d3ba7c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "42bfa": {
+      "importer": "gltf-scene",
+      "uuid": "f83bf72b-8909-4e3d-9961-efd1e4d3ba7c@42bfa",
+      "displayName": "",
+      "id": "42bfa",
+      "name": "building-hospital.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f83bf72b-8909-4e3d-9961-efd1e4d3ba7c@d604b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f83bf72b-8909-4e3d-9961-efd1e4d3ba7c@ccd45"
+      ],
+      "scenes": [
+        "f83bf72b-8909-4e3d-9961-efd1e4d3ba7c@42bfa"
+      ]
+    }
+  }
+}

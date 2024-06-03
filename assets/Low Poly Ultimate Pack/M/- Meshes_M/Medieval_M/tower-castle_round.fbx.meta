@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3d6cf37b-3173-4bc5-989b-57836585c09c",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "3d6cf37b-3173-4bc5-989b-57836585c09c@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1cec8": {
+      "importer": "gltf-mesh",
+      "uuid": "3d6cf37b-3173-4bc5-989b-57836585c09c@1cec8",
+      "displayName": "",
+      "id": "1cec8",
+      "name": "tower-castle_round.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 626
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "3d6cf37b-3173-4bc5-989b-57836585c09c@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "3d6cf37b-3173-4bc5-989b-57836585c09c@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "3d6cf37b-3173-4bc5-989b-57836585c09c@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc1ee": {
+      "importer": "gltf-scene",
+      "uuid": "3d6cf37b-3173-4bc5-989b-57836585c09c@bc1ee",
+      "displayName": "",
+      "id": "bc1ee",
+      "name": "tower-castle_round.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3d6cf37b-3173-4bc5-989b-57836585c09c@1cec8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3d6cf37b-3173-4bc5-989b-57836585c09c@e3080",
+        "3d6cf37b-3173-4bc5-989b-57836585c09c@ee087",
+        "3d6cf37b-3173-4bc5-989b-57836585c09c@70f6b",
+        "3d6cf37b-3173-4bc5-989b-57836585c09c@17976"
+      ],
+      "scenes": [
+        "3d6cf37b-3173-4bc5-989b-57836585c09c@bc1ee"
+      ]
+    }
+  }
+}

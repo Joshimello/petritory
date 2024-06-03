@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "be3e3e77-3078-45a8-b03e-7e4371ab2fc7",
+  "files": [],
+  "subMetas": {
+    "2feb1": {
+      "importer": "gltf-mesh",
+      "uuid": "be3e3e77-3078-45a8-b03e-7e4371ab2fc7@2feb1",
+      "displayName": "",
+      "id": "2feb1",
+      "name": "Circle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 180
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "be3e3e77-3078-45a8-b03e-7e4371ab2fc7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7b99c": {
+      "importer": "gltf-scene",
+      "uuid": "be3e3e77-3078-45a8-b03e-7e4371ab2fc7@7b99c",
+      "displayName": "",
+      "id": "7b99c",
+      "name": "hat-witch.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "be3e3e77-3078-45a8-b03e-7e4371ab2fc7@2feb1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "be3e3e77-3078-45a8-b03e-7e4371ab2fc7@ccd45"
+      ],
+      "scenes": [
+        "be3e3e77-3078-45a8-b03e-7e4371ab2fc7@7b99c"
+      ]
+    }
+  }
+}

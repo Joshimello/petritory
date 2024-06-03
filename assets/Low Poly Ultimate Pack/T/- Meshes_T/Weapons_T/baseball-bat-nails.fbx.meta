@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "50ee7e01-15dd-4098-8c76-9b573939d74c",
+  "files": [],
+  "subMetas": {
+    "4a5aa": {
+      "importer": "gltf-mesh",
+      "uuid": "50ee7e01-15dd-4098-8c76-9b573939d74c@4a5aa",
+      "displayName": "",
+      "id": "4a5aa",
+      "name": "baseball-bat-nails.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 190
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "50ee7e01-15dd-4098-8c76-9b573939d74c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "41bd2": {
+      "importer": "gltf-scene",
+      "uuid": "50ee7e01-15dd-4098-8c76-9b573939d74c@41bd2",
+      "displayName": "",
+      "id": "41bd2",
+      "name": "baseball-bat-nails.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "50ee7e01-15dd-4098-8c76-9b573939d74c@4a5aa"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "50ee7e01-15dd-4098-8c76-9b573939d74c@ccd45"
+      ],
+      "scenes": [
+        "50ee7e01-15dd-4098-8c76-9b573939d74c@41bd2"
+      ]
+    }
+  }
+}

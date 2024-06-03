@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b6ae3c9a-80b8-4882-bf82-3af667f0d863",
+  "files": [],
+  "subMetas": {
+    "3fd11": {
+      "importer": "gltf-mesh",
+      "uuid": "b6ae3c9a-80b8-4882-bf82-3af667f0d863@3fd11",
+      "displayName": "",
+      "id": "3fd11",
+      "name": "chair-wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b6ae3c9a-80b8-4882-bf82-3af667f0d863@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad722": {
+      "importer": "gltf-scene",
+      "uuid": "b6ae3c9a-80b8-4882-bf82-3af667f0d863@ad722",
+      "displayName": "",
+      "id": "ad722",
+      "name": "chair-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b6ae3c9a-80b8-4882-bf82-3af667f0d863@3fd11"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b6ae3c9a-80b8-4882-bf82-3af667f0d863@ccd45"
+      ],
+      "scenes": [
+        "b6ae3c9a-80b8-4882-bf82-3af667f0d863@ad722"
+      ]
+    }
+  }
+}

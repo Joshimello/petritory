@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "378443db-559b-4d11-ab56-6f53748cef83",
+  "files": [],
+  "subMetas": {
+    "97185": {
+      "importer": "gltf-scene",
+      "uuid": "378443db-559b-4d11-ab56-6f53748cef83@97185",
+      "displayName": "",
+      "id": "97185",
+      "name": "microphone-stand.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "112e6": {
+      "importer": "gltf-mesh",
+      "uuid": "378443db-559b-4d11-ab56-6f53748cef83@112e6",
+      "displayName": "",
+      "id": "112e6",
+      "name": "microphone-stand.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "378443db-559b-4d11-ab56-6f53748cef83@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "378443db-559b-4d11-ab56-6f53748cef83@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "378443db-559b-4d11-ab56-6f53748cef83@112e6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "378443db-559b-4d11-ab56-6f53748cef83@3759b",
+        "378443db-559b-4d11-ab56-6f53748cef83@e3080"
+      ],
+      "scenes": [
+        "378443db-559b-4d11-ab56-6f53748cef83@97185"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2c5226ac-9aca-4ed7-837b-a136faf51697",
+  "files": [],
+  "subMetas": {
+    "cc52d": {
+      "importer": "gltf-mesh",
+      "uuid": "2c5226ac-9aca-4ed7-837b-a136faf51697@cc52d",
+      "displayName": "",
+      "id": "cc52d",
+      "name": "ski-lift-seat.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 386
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2c5226ac-9aca-4ed7-837b-a136faf51697@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccb67": {
+      "importer": "gltf-scene",
+      "uuid": "2c5226ac-9aca-4ed7-837b-a136faf51697@ccb67",
+      "displayName": "",
+      "id": "ccb67",
+      "name": "ski-lift-seat.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2c5226ac-9aca-4ed7-837b-a136faf51697@cc52d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2c5226ac-9aca-4ed7-837b-a136faf51697@ccd45"
+      ],
+      "scenes": [
+        "2c5226ac-9aca-4ed7-837b-a136faf51697@ccb67"
+      ]
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "29b00": {
+      "importer": "gltf-mesh",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@29b00",
+      "displayName": "",
+      "id": "29b00",
+      "name": "car-truck-cement-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1328
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "12a03": {
+      "importer": "gltf-mesh",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@12a03",
+      "displayName": "",
+      "id": "12a03",
+      "name": "car-truck-cement-mixer.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 268
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "36f38": {
+      "importer": "gltf-mesh",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@36f38",
+      "displayName": "",
+      "id": "36f38",
+      "name": "car-truck-cement-wheel_BL1.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ea9f": {
+      "importer": "gltf-mesh",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@9ea9f",
+      "displayName": "",
+      "id": "9ea9f",
+      "name": "car-truck-cement-wheel_BL2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a92bf": {
+      "importer": "gltf-mesh",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@a92bf",
+      "displayName": "",
+      "id": "a92bf",
+      "name": "car-truck-cement-wheel_BR1.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bd494": {
+      "importer": "gltf-mesh",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@bd494",
+      "displayName": "",
+      "id": "bd494",
+      "name": "car-truck-cement-wheel_BR2.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c012b": {
+      "importer": "gltf-mesh",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@c012b",
+      "displayName": "",
+      "id": "c012b",
+      "name": "car-truck-cement-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "04885": {
+      "importer": "gltf-mesh",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@04885",
+      "displayName": "",
+      "id": "04885",
+      "name": "car-truck-cement-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3a4a": {
+      "importer": "gltf-material",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@b3a4a",
+      "displayName": "",
+      "id": "b3a4a",
+      "name": "60 EMISSION-RED.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea210": {
+      "importer": "gltf-material",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@ea210",
+      "displayName": "",
+      "id": "ea210",
+      "name": "29 ORANGE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cbf1a": {
+      "importer": "gltf-scene",
+      "uuid": "8528565c-742f-4887-8c34-8da4a9dc7eb1@cbf1a",
+      "displayName": "",
+      "id": "cbf1a",
+      "name": "car-truck-cement.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@29b00",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@12a03",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@36f38",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@9ea9f",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@a92bf",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@bd494",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@c012b",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@04885"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@3759b",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@e3080",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@2cb9c",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@17976",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@fc633",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@b3a4a",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@ea210",
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@eafeb"
+      ],
+      "scenes": [
+        "8528565c-742f-4887-8c34-8da4a9dc7eb1@cbf1a"
+      ]
+    }
+  }
+}

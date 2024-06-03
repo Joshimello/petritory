@@ -1,0 +1,232 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46d74": {
+      "importer": "gltf-mesh",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@46d74",
+      "displayName": "",
+      "id": "46d74",
+      "name": "building-antique-china.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3878
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77b11": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@77b11",
+      "displayName": "",
+      "id": "77b11",
+      "name": "34 GREEN-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c7044": {
+      "importer": "gltf-scene",
+      "uuid": "cf391221-d123-4bd4-acee-4d755bc2185f@c7044",
+      "displayName": "",
+      "id": "c7044",
+      "name": "building-antique-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "cf391221-d123-4bd4-acee-4d755bc2185f@46d74"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "cf391221-d123-4bd4-acee-4d755bc2185f@1a94b",
+        "cf391221-d123-4bd4-acee-4d755bc2185f@77b11",
+        "cf391221-d123-4bd4-acee-4d755bc2185f@f542f",
+        "cf391221-d123-4bd4-acee-4d755bc2185f@17976",
+        "cf391221-d123-4bd4-acee-4d755bc2185f@780be",
+        "cf391221-d123-4bd4-acee-4d755bc2185f@70f6b",
+        "cf391221-d123-4bd4-acee-4d755bc2185f@76e16",
+        "cf391221-d123-4bd4-acee-4d755bc2185f@3759b",
+        "cf391221-d123-4bd4-acee-4d755bc2185f@c9bdb"
+      ],
+      "scenes": [
+        "cf391221-d123-4bd4-acee-4d755bc2185f@c7044"
+      ]
+    }
+  }
+}

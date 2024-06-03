@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4b2913a4-2be9-4228-bdda-60767a860204",
+  "files": [],
+  "subMetas": {
+    "61390": {
+      "importer": "gltf-mesh",
+      "uuid": "4b2913a4-2be9-4228-bdda-60767a860204@61390",
+      "displayName": "",
+      "id": "61390",
+      "name": "tile-bridge-road-hill.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "4b2913a4-2be9-4228-bdda-60767a860204@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "4b2913a4-2be9-4228-bdda-60767a860204@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "4b2913a4-2be9-4228-bdda-60767a860204@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "4b2913a4-2be9-4228-bdda-60767a860204@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "4b2913a4-2be9-4228-bdda-60767a860204@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49aaf": {
+      "importer": "gltf-scene",
+      "uuid": "4b2913a4-2be9-4228-bdda-60767a860204@49aaf",
+      "displayName": "",
+      "id": "49aaf",
+      "name": "tile-bridge-road-hill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4b2913a4-2be9-4228-bdda-60767a860204@61390"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4b2913a4-2be9-4228-bdda-60767a860204@b3d93",
+        "4b2913a4-2be9-4228-bdda-60767a860204@ee087",
+        "4b2913a4-2be9-4228-bdda-60767a860204@76e16",
+        "4b2913a4-2be9-4228-bdda-60767a860204@c9bdb",
+        "4b2913a4-2be9-4228-bdda-60767a860204@d8a54"
+      ],
+      "scenes": [
+        "4b2913a4-2be9-4228-bdda-60767a860204@49aaf"
+      ]
+    }
+  }
+}

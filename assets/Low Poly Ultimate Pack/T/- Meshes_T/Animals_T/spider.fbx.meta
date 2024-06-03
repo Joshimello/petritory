@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "13dc80e3-3a26-4e80-919b-c574f52bf7a4",
+  "files": [],
+  "subMetas": {
+    "e3594": {
+      "importer": "gltf-mesh",
+      "uuid": "13dc80e3-3a26-4e80-919b-c574f52bf7a4@e3594",
+      "displayName": "",
+      "id": "e3594",
+      "name": "spider.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 736
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "13dc80e3-3a26-4e80-919b-c574f52bf7a4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd88d": {
+      "importer": "gltf-scene",
+      "uuid": "13dc80e3-3a26-4e80-919b-c574f52bf7a4@dd88d",
+      "displayName": "",
+      "id": "dd88d",
+      "name": "spider.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "13dc80e3-3a26-4e80-919b-c574f52bf7a4@e3594"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "13dc80e3-3a26-4e80-919b-c574f52bf7a4@ccd45"
+      ],
+      "scenes": [
+        "13dc80e3-3a26-4e80-919b-c574f52bf7a4@dd88d"
+      ]
+    }
+  }
+}

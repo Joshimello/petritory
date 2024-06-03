@@ -1,0 +1,350 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27056": {
+      "importer": "gltf-scene",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@27056",
+      "displayName": "",
+      "id": "27056",
+      "name": "car-truck-tanker.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "792a3": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@792a3",
+      "displayName": "",
+      "id": "792a3",
+      "name": "car-truck-tanker-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1351
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fbcb": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@2fbcb",
+      "displayName": "",
+      "id": "2fbcb",
+      "name": "car-truck-tanker-wheel_BL1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d1d0a": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@d1d0a",
+      "displayName": "",
+      "id": "d1d0a",
+      "name": "car-truck-tanker-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc022": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@fc022",
+      "displayName": "",
+      "id": "fc022",
+      "name": "car-truck-tanker-wheel_BL2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6fce8": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@6fce8",
+      "displayName": "",
+      "id": "6fce8",
+      "name": "car-truck-tanker-wheel_BL3.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aa124": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@aa124",
+      "displayName": "",
+      "id": "aa124",
+      "name": "car-truck-tanker-wheel_BR1.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63fcc": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@63fcc",
+      "displayName": "",
+      "id": "63fcc",
+      "name": "car-truck-tanker-wheel_BR3.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0e3ae": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@0e3ae",
+      "displayName": "",
+      "id": "0e3ae",
+      "name": "car-truck-tanker-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8f21": {
+      "importer": "gltf-mesh",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@c8f21",
+      "displayName": "",
+      "id": "c8f21",
+      "name": "car-truck-tanker-wheel_BR2.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3a4a": {
+      "importer": "gltf-material",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@b3a4a",
+      "displayName": "",
+      "id": "b3a4a",
+      "name": "60 EMISSION-RED.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@792a3",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@2fbcb",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@d1d0a",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@fc022",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@6fce8",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@aa124",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@63fcc",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@0e3ae",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@c8f21"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@3759b",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@e3080",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@2cb9c",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@17976",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@fc633",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@b3a4a",
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@9f402"
+      ],
+      "scenes": [
+        "f9e6993a-0bef-4df3-b07b-e1d1d6c7fd02@27056"
+      ]
+    }
+  }
+}

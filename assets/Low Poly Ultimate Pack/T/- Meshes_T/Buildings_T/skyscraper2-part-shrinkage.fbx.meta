@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2671e68f-08ad-4cf3-b093-eee2fdeb253a",
+  "files": [],
+  "subMetas": {
+    "28bb6": {
+      "importer": "gltf-mesh",
+      "uuid": "2671e68f-08ad-4cf3-b093-eee2fdeb253a@28bb6",
+      "displayName": "",
+      "id": "28bb6",
+      "name": "skyscraper2-part-shrinkage.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1088
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2671e68f-08ad-4cf3-b093-eee2fdeb253a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e852e": {
+      "importer": "gltf-scene",
+      "uuid": "2671e68f-08ad-4cf3-b093-eee2fdeb253a@e852e",
+      "displayName": "",
+      "id": "e852e",
+      "name": "skyscraper2-part-shrinkage.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2671e68f-08ad-4cf3-b093-eee2fdeb253a@28bb6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2671e68f-08ad-4cf3-b093-eee2fdeb253a@ccd45"
+      ],
+      "scenes": [
+        "2671e68f-08ad-4cf3-b093-eee2fdeb253a@e852e"
+      ]
+    }
+  }
+}

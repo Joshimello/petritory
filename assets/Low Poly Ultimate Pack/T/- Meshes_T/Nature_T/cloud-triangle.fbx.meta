@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "762ad76e-79a1-4723-ad13-708fcc79fcc3",
+  "files": [],
+  "subMetas": {
+    "979c7": {
+      "importer": "gltf-mesh",
+      "uuid": "762ad76e-79a1-4723-ad13-708fcc79fcc3@979c7",
+      "displayName": "",
+      "id": "979c7",
+      "name": "cloud-triangle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 978
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc901": {
+      "importer": "gltf-material",
+      "uuid": "762ad76e-79a1-4723-ad13-708fcc79fcc3@bc901",
+      "displayName": "",
+      "id": "bc901",
+      "name": "CLOUDS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafad": {
+      "importer": "gltf-scene",
+      "uuid": "762ad76e-79a1-4723-ad13-708fcc79fcc3@eafad",
+      "displayName": "",
+      "id": "eafad",
+      "name": "cloud-triangle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "762ad76e-79a1-4723-ad13-708fcc79fcc3@979c7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "762ad76e-79a1-4723-ad13-708fcc79fcc3@bc901"
+      ],
+      "scenes": [
+        "762ad76e-79a1-4723-ad13-708fcc79fcc3@eafad"
+      ]
+    }
+  }
+}

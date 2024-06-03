@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "12ad0f70-d9a8-4155-8b9d-74a6f17183ea",
+  "files": [],
+  "subMetas": {
+    "f61c4": {
+      "importer": "gltf-mesh",
+      "uuid": "12ad0f70-d9a8-4155-8b9d-74a6f17183ea@f61c4",
+      "displayName": "",
+      "id": "f61c4",
+      "name": "battery-9v.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 148
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "12ad0f70-d9a8-4155-8b9d-74a6f17183ea@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4de84": {
+      "importer": "gltf-scene",
+      "uuid": "12ad0f70-d9a8-4155-8b9d-74a6f17183ea@4de84",
+      "displayName": "",
+      "id": "4de84",
+      "name": "battery-9v.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "12ad0f70-d9a8-4155-8b9d-74a6f17183ea@f61c4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "12ad0f70-d9a8-4155-8b9d-74a6f17183ea@ccd45"
+      ],
+      "scenes": [
+        "12ad0f70-d9a8-4155-8b9d-74a6f17183ea@4de84"
+      ]
+    }
+  }
+}

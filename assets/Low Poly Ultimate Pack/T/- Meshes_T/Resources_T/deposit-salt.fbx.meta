@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1a9b1cb3-c76b-4ea9-bffe-2050f87ece12",
+  "files": [],
+  "subMetas": {
+    "af6d6": {
+      "importer": "gltf-mesh",
+      "uuid": "1a9b1cb3-c76b-4ea9-bffe-2050f87ece12@af6d6",
+      "displayName": "",
+      "id": "af6d6",
+      "name": "deposit-salt.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 68
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5344a": {
+      "importer": "gltf-material",
+      "uuid": "1a9b1cb3-c76b-4ea9-bffe-2050f87ece12@5344a",
+      "displayName": "",
+      "id": "5344a",
+      "name": "47 BLUE-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4329f": {
+      "importer": "gltf-scene",
+      "uuid": "1a9b1cb3-c76b-4ea9-bffe-2050f87ece12@4329f",
+      "displayName": "",
+      "id": "4329f",
+      "name": "deposit-salt.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1a9b1cb3-c76b-4ea9-bffe-2050f87ece12@af6d6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1a9b1cb3-c76b-4ea9-bffe-2050f87ece12@5344a"
+      ],
+      "scenes": [
+        "1a9b1cb3-c76b-4ea9-bffe-2050f87ece12@4329f"
+      ]
+    }
+  }
+}

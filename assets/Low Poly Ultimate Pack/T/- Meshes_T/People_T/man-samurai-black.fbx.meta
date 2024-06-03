@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ca3b19ff-1fc1-4999-85de-fc729d123ab4",
+  "files": [],
+  "subMetas": {
+    "0c2c7": {
+      "importer": "gltf-mesh",
+      "uuid": "ca3b19ff-1fc1-4999-85de-fc729d123ab4@0c2c7",
+      "displayName": "",
+      "id": "0c2c7",
+      "name": "man-samurai-black.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 480
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ca3b19ff-1fc1-4999-85de-fc729d123ab4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "20a96": {
+      "importer": "gltf-scene",
+      "uuid": "ca3b19ff-1fc1-4999-85de-fc729d123ab4@20a96",
+      "displayName": "",
+      "id": "20a96",
+      "name": "man-samurai-black.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ca3b19ff-1fc1-4999-85de-fc729d123ab4@0c2c7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ca3b19ff-1fc1-4999-85de-fc729d123ab4@ccd45"
+      ],
+      "scenes": [
+        "ca3b19ff-1fc1-4999-85de-fc729d123ab4@20a96"
+      ]
+    }
+  }
+}

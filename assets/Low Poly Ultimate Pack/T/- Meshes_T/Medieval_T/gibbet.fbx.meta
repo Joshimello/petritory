@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "61ac8289-f03f-4c86-96f6-8a2dd167ee2b",
+  "files": [],
+  "subMetas": {
+    "cd5dd": {
+      "importer": "gltf-mesh",
+      "uuid": "61ac8289-f03f-4c86-96f6-8a2dd167ee2b@cd5dd",
+      "displayName": "",
+      "id": "cd5dd",
+      "name": "gibbet.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "61ac8289-f03f-4c86-96f6-8a2dd167ee2b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "753f4": {
+      "importer": "gltf-scene",
+      "uuid": "61ac8289-f03f-4c86-96f6-8a2dd167ee2b@753f4",
+      "displayName": "",
+      "id": "753f4",
+      "name": "gibbet.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "61ac8289-f03f-4c86-96f6-8a2dd167ee2b@cd5dd"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "61ac8289-f03f-4c86-96f6-8a2dd167ee2b@ccd45"
+      ],
+      "scenes": [
+        "61ac8289-f03f-4c86-96f6-8a2dd167ee2b@753f4"
+      ]
+    }
+  }
+}

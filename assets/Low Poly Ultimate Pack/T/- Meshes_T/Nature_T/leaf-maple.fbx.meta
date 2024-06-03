@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2852a537-04bb-41c0-a409-2cf3cf33184d",
+  "files": [],
+  "subMetas": {
+    "47476": {
+      "importer": "gltf-scene",
+      "uuid": "2852a537-04bb-41c0-a409-2cf3cf33184d@47476",
+      "displayName": "",
+      "id": "47476",
+      "name": "leaf-maple.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f76b6": {
+      "importer": "gltf-mesh",
+      "uuid": "2852a537-04bb-41c0-a409-2cf3cf33184d@f76b6",
+      "displayName": "",
+      "id": "f76b6",
+      "name": "leaf-maple.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 70
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2852a537-04bb-41c0-a409-2cf3cf33184d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2852a537-04bb-41c0-a409-2cf3cf33184d@f76b6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2852a537-04bb-41c0-a409-2cf3cf33184d@ccd45"
+      ],
+      "scenes": [
+        "2852a537-04bb-41c0-a409-2cf3cf33184d@47476"
+      ]
+    }
+  }
+}

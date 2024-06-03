@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9e32e955-befc-4fc8-a754-ab358181e0f4",
+  "files": [],
+  "subMetas": {
+    "8889f": {
+      "importer": "gltf-mesh",
+      "uuid": "9e32e955-befc-4fc8-a754-ab358181e0f4@8889f",
+      "displayName": "",
+      "id": "8889f",
+      "name": "house-roof-porch.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 40
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "9e32e955-befc-4fc8-a754-ab358181e0f4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ae9d7": {
+      "importer": "gltf-scene",
+      "uuid": "9e32e955-befc-4fc8-a754-ab358181e0f4@ae9d7",
+      "displayName": "",
+      "id": "ae9d7",
+      "name": "house-roof-porch.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9e32e955-befc-4fc8-a754-ab358181e0f4@8889f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9e32e955-befc-4fc8-a754-ab358181e0f4@ccd45"
+      ],
+      "scenes": [
+        "9e32e955-befc-4fc8-a754-ab358181e0f4@ae9d7"
+      ]
+    }
+  }
+}

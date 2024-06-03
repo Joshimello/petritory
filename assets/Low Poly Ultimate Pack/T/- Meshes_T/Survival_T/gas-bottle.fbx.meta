@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6639b4a9-3478-4f8b-b6e3-7136cc17e434",
+  "files": [],
+  "subMetas": {
+    "f51a0": {
+      "importer": "gltf-mesh",
+      "uuid": "6639b4a9-3478-4f8b-b6e3-7136cc17e434@f51a0",
+      "displayName": "",
+      "id": "f51a0",
+      "name": "gas-bottle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "6639b4a9-3478-4f8b-b6e3-7136cc17e434@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "16d02": {
+      "importer": "gltf-scene",
+      "uuid": "6639b4a9-3478-4f8b-b6e3-7136cc17e434@16d02",
+      "displayName": "",
+      "id": "16d02",
+      "name": "gas-bottle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6639b4a9-3478-4f8b-b6e3-7136cc17e434@f51a0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6639b4a9-3478-4f8b-b6e3-7136cc17e434@ccd45"
+      ],
+      "scenes": [
+        "6639b4a9-3478-4f8b-b6e3-7136cc17e434@16d02"
+      ]
+    }
+  }
+}

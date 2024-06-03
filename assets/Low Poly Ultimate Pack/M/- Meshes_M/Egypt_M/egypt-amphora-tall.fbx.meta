@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e4480c67-aaa7-47c0-86d2-9033c7fea19f",
+  "files": [],
+  "subMetas": {
+    "1a995": {
+      "importer": "gltf-mesh",
+      "uuid": "e4480c67-aaa7-47c0-86d2-9033c7fea19f@1a995",
+      "displayName": "",
+      "id": "1a995",
+      "name": "egypt-amphora-tall.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "854ed": {
+      "importer": "gltf-material",
+      "uuid": "e4480c67-aaa7-47c0-86d2-9033c7fea19f@854ed",
+      "displayName": "",
+      "id": "854ed",
+      "name": "12 BROWN.002.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2caf1": {
+      "importer": "gltf-scene",
+      "uuid": "e4480c67-aaa7-47c0-86d2-9033c7fea19f@2caf1",
+      "displayName": "",
+      "id": "2caf1",
+      "name": "egypt-amphora-tall.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e4480c67-aaa7-47c0-86d2-9033c7fea19f@1a995"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e4480c67-aaa7-47c0-86d2-9033c7fea19f@854ed"
+      ],
+      "scenes": [
+        "e4480c67-aaa7-47c0-86d2-9033c7fea19f@2caf1"
+      ]
+    }
+  }
+}

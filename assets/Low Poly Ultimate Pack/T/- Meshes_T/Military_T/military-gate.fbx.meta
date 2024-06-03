@@ -1,0 +1,115 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0",
+  "files": [],
+  "subMetas": {
+    "36554": {
+      "importer": "gltf-scene",
+      "uuid": "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0@36554",
+      "displayName": "",
+      "id": "36554",
+      "name": "military-gate.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5c785": {
+      "importer": "gltf-mesh",
+      "uuid": "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0@5c785",
+      "displayName": "",
+      "id": "5c785",
+      "name": "military-gate-frame.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 66
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8f2f1": {
+      "importer": "gltf-mesh",
+      "uuid": "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0@8f2f1",
+      "displayName": "",
+      "id": "8f2f1",
+      "name": "military-gate-main.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 284
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0@5c785",
+        "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0@8f2f1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0@ccd45"
+      ],
+      "scenes": [
+        "a2a1b3bd-9c26-4c89-9f25-26e765c5d3d0@36554"
+      ]
+    }
+  }
+}

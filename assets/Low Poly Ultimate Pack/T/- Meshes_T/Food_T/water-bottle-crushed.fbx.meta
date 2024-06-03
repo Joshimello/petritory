@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "10c7ca46-0aac-4633-be43-e8acf7035b8c",
+  "files": [],
+  "subMetas": {
+    "9b71c": {
+      "importer": "gltf-mesh",
+      "uuid": "10c7ca46-0aac-4633-be43-e8acf7035b8c@9b71c",
+      "displayName": "",
+      "id": "9b71c",
+      "name": "water-bottle.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "10c7ca46-0aac-4633-be43-e8acf7035b8c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6f1a": {
+      "importer": "gltf-scene",
+      "uuid": "10c7ca46-0aac-4633-be43-e8acf7035b8c@e6f1a",
+      "displayName": "",
+      "id": "e6f1a",
+      "name": "water-bottle-crushed.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "10c7ca46-0aac-4633-be43-e8acf7035b8c@9b71c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "10c7ca46-0aac-4633-be43-e8acf7035b8c@ccd45"
+      ],
+      "scenes": [
+        "10c7ca46-0aac-4633-be43-e8acf7035b8c@e6f1a"
+      ]
+    }
+  }
+}

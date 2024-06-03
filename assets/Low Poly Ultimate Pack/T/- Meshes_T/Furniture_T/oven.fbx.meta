@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5976bee8-9c91-4233-8602-e222362ac9a9",
+  "files": [],
+  "subMetas": {
+    "3a512": {
+      "importer": "gltf-mesh",
+      "uuid": "5976bee8-9c91-4233-8602-e222362ac9a9@3a512",
+      "displayName": "",
+      "id": "3a512",
+      "name": "oven.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 272
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "5976bee8-9c91-4233-8602-e222362ac9a9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8a179": {
+      "importer": "gltf-scene",
+      "uuid": "5976bee8-9c91-4233-8602-e222362ac9a9@8a179",
+      "displayName": "",
+      "id": "8a179",
+      "name": "oven.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5976bee8-9c91-4233-8602-e222362ac9a9@3a512"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5976bee8-9c91-4233-8602-e222362ac9a9@ccd45"
+      ],
+      "scenes": [
+        "5976bee8-9c91-4233-8602-e222362ac9a9@8a179"
+      ]
+    }
+  }
+}

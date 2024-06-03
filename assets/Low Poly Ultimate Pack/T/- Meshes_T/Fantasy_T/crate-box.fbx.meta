@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9ff589bf-afd9-4971-8c42-369dcc16e280",
+  "files": [],
+  "subMetas": {
+    "3d25d": {
+      "importer": "gltf-mesh",
+      "uuid": "9ff589bf-afd9-4971-8c42-369dcc16e280@3d25d",
+      "displayName": "",
+      "id": "3d25d",
+      "name": "crate-box.002.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "9ff589bf-afd9-4971-8c42-369dcc16e280@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ffae9": {
+      "importer": "gltf-scene",
+      "uuid": "9ff589bf-afd9-4971-8c42-369dcc16e280@ffae9",
+      "displayName": "",
+      "id": "ffae9",
+      "name": "crate-box.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9ff589bf-afd9-4971-8c42-369dcc16e280@3d25d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9ff589bf-afd9-4971-8c42-369dcc16e280@ccd45"
+      ],
+      "scenes": [
+        "9ff589bf-afd9-4971-8c42-369dcc16e280@ffae9"
+      ]
+    }
+  }
+}

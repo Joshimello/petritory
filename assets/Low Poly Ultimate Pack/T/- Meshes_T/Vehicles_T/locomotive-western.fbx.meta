@@ -1,0 +1,305 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b",
+  "files": [],
+  "subMetas": {
+    "32981": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@32981",
+      "displayName": "",
+      "id": "32981",
+      "name": "locomotive-western.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40274": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@40274",
+      "displayName": "",
+      "id": "40274",
+      "name": "locomotive-western-base.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 1410
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "31fec": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@31fec",
+      "displayName": "",
+      "id": "31fec",
+      "name": "locomotive-wheel4.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 334
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "593dc": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@593dc",
+      "displayName": "",
+      "id": "593dc",
+      "name": "drive-rod_BL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 18
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a4846": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@a4846",
+      "displayName": "",
+      "id": "a4846",
+      "name": "locomotive-wheel3.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 334
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "22d80": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@22d80",
+      "displayName": "",
+      "id": "22d80",
+      "name": "locomotive-wheel2.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 334
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55a5a": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@55a5a",
+      "displayName": "",
+      "id": "55a5a",
+      "name": "locomotive-wheel1.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee77a": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@ee77a",
+      "displayName": "",
+      "id": "ee77a",
+      "name": "con-rod_L.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 46
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d1c1d": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@d1c1d",
+      "displayName": "",
+      "id": "d1c1d",
+      "name": "drive-rod_FL.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8f066": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@8f066",
+      "displayName": "",
+      "id": "8f066",
+      "name": "con-rod_R.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 46
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "34be0": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@34be0",
+      "displayName": "",
+      "id": "34be0",
+      "name": "drive-rod_BR.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 18
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "af967": {
+      "importer": "gltf-mesh",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@af967",
+      "displayName": "",
+      "id": "af967",
+      "name": "drive-rod_FR.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f3a1d": {
+      "importer": "gltf-scene",
+      "uuid": "045d9b15-ae2c-446c-8a87-5fe735979b6b@f3a1d",
+      "displayName": "",
+      "id": "f3a1d",
+      "name": "locomotive-western.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@32981",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@31fec",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@40274",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@593dc",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@a4846",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@22d80",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@55a5a",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@ee77a",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@d1c1d",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@8f066",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@34be0",
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@af967"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@ccd45"
+      ],
+      "scenes": [
+        "045d9b15-ae2c-446c-8a87-5fe735979b6b@f3a1d"
+      ]
+    }
+  }
+}

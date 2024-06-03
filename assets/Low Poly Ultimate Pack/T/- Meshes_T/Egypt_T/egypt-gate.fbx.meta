@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bda5dde5-54e3-4292-82d1-daf946daccf8",
+  "files": [],
+  "subMetas": {
+    "69982": {
+      "importer": "gltf-mesh",
+      "uuid": "bda5dde5-54e3-4292-82d1-daf946daccf8@69982",
+      "displayName": "",
+      "id": "69982",
+      "name": "egypt-gate.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 366
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bda5dde5-54e3-4292-82d1-daf946daccf8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d25a0": {
+      "importer": "gltf-scene",
+      "uuid": "bda5dde5-54e3-4292-82d1-daf946daccf8@d25a0",
+      "displayName": "",
+      "id": "d25a0",
+      "name": "egypt-gate.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bda5dde5-54e3-4292-82d1-daf946daccf8@69982"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bda5dde5-54e3-4292-82d1-daf946daccf8@ccd45"
+      ],
+      "scenes": [
+        "bda5dde5-54e3-4292-82d1-daf946daccf8@d25a0"
+      ]
+    }
+  }
+}

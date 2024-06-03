@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6bfd1": {
+      "importer": "gltf-mesh",
+      "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3@6bfd1",
+      "displayName": "",
+      "id": "6bfd1",
+      "name": "military-headquarters.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3498
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77b11": {
+      "importer": "gltf-material",
+      "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3@77b11",
+      "displayName": "",
+      "id": "77b11",
+      "name": "34 GREEN-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7d79b": {
+      "importer": "gltf-scene",
+      "uuid": "90ea75d3-542b-46a0-bf11-e2e520936ed3@7d79b",
+      "displayName": "",
+      "id": "7d79b",
+      "name": "military-headquarters.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "90ea75d3-542b-46a0-bf11-e2e520936ed3@6bfd1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "90ea75d3-542b-46a0-bf11-e2e520936ed3@f542f",
+        "90ea75d3-542b-46a0-bf11-e2e520936ed3@77b11",
+        "90ea75d3-542b-46a0-bf11-e2e520936ed3@3759b",
+        "90ea75d3-542b-46a0-bf11-e2e520936ed3@17976",
+        "90ea75d3-542b-46a0-bf11-e2e520936ed3@e3080",
+        "90ea75d3-542b-46a0-bf11-e2e520936ed3@ee087"
+      ],
+      "scenes": [
+        "90ea75d3-542b-46a0-bf11-e2e520936ed3@7d79b"
+      ]
+    }
+  }
+}

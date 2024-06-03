@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f8ed1f7c-5588-44c4-8d5f-e561123b7710",
+  "files": [],
+  "subMetas": {
+    "e2370": {
+      "importer": "gltf-mesh",
+      "uuid": "f8ed1f7c-5588-44c4-8d5f-e561123b7710@e2370",
+      "displayName": "",
+      "id": "e2370",
+      "name": "blood-spill.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 17
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40db3": {
+      "importer": "gltf-material",
+      "uuid": "f8ed1f7c-5588-44c4-8d5f-e561123b7710@40db3",
+      "displayName": "",
+      "id": "40db3",
+      "name": "25 RED-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "80a4c": {
+      "importer": "gltf-scene",
+      "uuid": "f8ed1f7c-5588-44c4-8d5f-e561123b7710@80a4c",
+      "displayName": "",
+      "id": "80a4c",
+      "name": "blood-spill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f8ed1f7c-5588-44c4-8d5f-e561123b7710@e2370"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f8ed1f7c-5588-44c4-8d5f-e561123b7710@40db3"
+      ],
+      "scenes": [
+        "f8ed1f7c-5588-44c4-8d5f-e561123b7710@80a4c"
+      ]
+    }
+  }
+}

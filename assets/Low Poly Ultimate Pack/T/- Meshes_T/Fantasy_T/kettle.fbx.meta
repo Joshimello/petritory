@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a13ab9d0-b2dc-463d-af25-78a8f9033652",
+  "files": [],
+  "subMetas": {
+    "ff444": {
+      "importer": "gltf-mesh",
+      "uuid": "a13ab9d0-b2dc-463d-af25-78a8f9033652@ff444",
+      "displayName": "",
+      "id": "ff444",
+      "name": "kettle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 326
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a13ab9d0-b2dc-463d-af25-78a8f9033652@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "18b35": {
+      "importer": "gltf-scene",
+      "uuid": "a13ab9d0-b2dc-463d-af25-78a8f9033652@18b35",
+      "displayName": "",
+      "id": "18b35",
+      "name": "kettle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a13ab9d0-b2dc-463d-af25-78a8f9033652@ff444"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a13ab9d0-b2dc-463d-af25-78a8f9033652@ccd45"
+      ],
+      "scenes": [
+        "a13ab9d0-b2dc-463d-af25-78a8f9033652@18b35"
+      ]
+    }
+  }
+}

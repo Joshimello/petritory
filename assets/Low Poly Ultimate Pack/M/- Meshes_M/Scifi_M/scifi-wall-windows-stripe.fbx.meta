@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b7c1a": {
+      "importer": "gltf-mesh",
+      "uuid": "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@b7c1a",
+      "displayName": "",
+      "id": "b7c1a",
+      "name": "scifi-wall-windows-stripe.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 224
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f4db9": {
+      "importer": "gltf-scene",
+      "uuid": "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@f4db9",
+      "displayName": "",
+      "id": "f4db9",
+      "name": "scifi-wall-windows-stripe.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@b7c1a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@e3080",
+        "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@eafeb",
+        "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@3759b",
+        "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@17976",
+        "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@9f402"
+      ],
+      "scenes": [
+        "a6c278b2-0fd7-4903-98ec-3d27c4a0aab3@f4db9"
+      ]
+    }
+  }
+}

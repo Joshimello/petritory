@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1c44081a-623c-4d38-b112-dfce92182c6f",
+  "files": [],
+  "subMetas": {
+    "d5b6e": {
+      "importer": "gltf-mesh",
+      "uuid": "1c44081a-623c-4d38-b112-dfce92182c6f@d5b6e",
+      "displayName": "",
+      "id": "d5b6e",
+      "name": "water-wave-circle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 64
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8678": {
+      "importer": "gltf-material",
+      "uuid": "1c44081a-623c-4d38-b112-dfce92182c6f@b8678",
+      "displayName": "",
+      "id": "b8678",
+      "name": "46 BLUE-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1c1ea": {
+      "importer": "gltf-scene",
+      "uuid": "1c44081a-623c-4d38-b112-dfce92182c6f@1c1ea",
+      "displayName": "",
+      "id": "1c1ea",
+      "name": "water-wave-circle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1c44081a-623c-4d38-b112-dfce92182c6f@d5b6e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1c44081a-623c-4d38-b112-dfce92182c6f@b8678"
+      ],
+      "scenes": [
+        "1c44081a-623c-4d38-b112-dfce92182c6f@1c1ea"
+      ]
+    }
+  }
+}

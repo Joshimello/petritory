@@ -1,0 +1,210 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb",
+  "files": [],
+  "subMetas": {
+    "70444": {
+      "importer": "gltf-mesh",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@70444",
+      "displayName": "",
+      "id": "70444",
+      "name": "car-truck-dump-wheel_BR2.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "56df3": {
+      "importer": "gltf-mesh",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@56df3",
+      "displayName": "",
+      "id": "56df3",
+      "name": "car-truck-dump-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1462
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8c10": {
+      "importer": "gltf-mesh",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@c8c10",
+      "displayName": "",
+      "id": "c8c10",
+      "name": "car-truck-dump-wheel_BL1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ca4bd": {
+      "importer": "gltf-mesh",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@ca4bd",
+      "displayName": "",
+      "id": "ca4bd",
+      "name": "car-truck-dump-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f6b81": {
+      "importer": "gltf-mesh",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@f6b81",
+      "displayName": "",
+      "id": "f6b81",
+      "name": "car-truck-dump-wheel_BL2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f7bf0": {
+      "importer": "gltf-mesh",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@f7bf0",
+      "displayName": "",
+      "id": "f7bf0",
+      "name": "car-truck-dump-wheel_BR1.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "65fee": {
+      "importer": "gltf-mesh",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@65fee",
+      "displayName": "",
+      "id": "65fee",
+      "name": "car-truck-dump-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ffb71": {
+      "importer": "gltf-scene",
+      "uuid": "cd66427d-41d8-4288-9e9c-539f2565c4fb@ffb71",
+      "displayName": "",
+      "id": "ffb71",
+      "name": "car-truck-dump.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@56df3",
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@c8c10",
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@ca4bd",
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@f6b81",
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@f7bf0",
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@65fee",
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@70444"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@ccd45"
+      ],
+      "scenes": [
+        "cd66427d-41d8-4288-9e9c-539f2565c4fb@ffb71"
+      ]
+    }
+  }
+}

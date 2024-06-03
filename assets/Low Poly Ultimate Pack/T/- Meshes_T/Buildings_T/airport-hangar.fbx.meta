@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5f69c2d3-b6e2-4e8d-a348-a65fc76ef246",
+  "files": [],
+  "subMetas": {
+    "3d69f": {
+      "importer": "gltf-mesh",
+      "uuid": "5f69c2d3-b6e2-4e8d-a348-a65fc76ef246@3d69f",
+      "displayName": "",
+      "id": "3d69f",
+      "name": "airport-hangar.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1912
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "5f69c2d3-b6e2-4e8d-a348-a65fc76ef246@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bdc73": {
+      "importer": "gltf-scene",
+      "uuid": "5f69c2d3-b6e2-4e8d-a348-a65fc76ef246@bdc73",
+      "displayName": "",
+      "id": "bdc73",
+      "name": "airport-hangar.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5f69c2d3-b6e2-4e8d-a348-a65fc76ef246@3d69f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5f69c2d3-b6e2-4e8d-a348-a65fc76ef246@ccd45"
+      ],
+      "scenes": [
+        "5f69c2d3-b6e2-4e8d-a348-a65fc76ef246@bdc73"
+      ]
+    }
+  }
+}

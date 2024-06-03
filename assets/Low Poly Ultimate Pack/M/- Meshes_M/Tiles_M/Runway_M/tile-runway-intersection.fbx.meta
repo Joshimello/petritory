@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1727a86f-39a7-40b2-80be-827e78979cc4",
+  "files": [],
+  "subMetas": {
+    "0204a": {
+      "importer": "gltf-mesh",
+      "uuid": "1727a86f-39a7-40b2-80be-827e78979cc4@0204a",
+      "displayName": "",
+      "id": "0204a",
+      "name": "tile-runway-intersection.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 204
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "1727a86f-39a7-40b2-80be-827e78979cc4@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "1727a86f-39a7-40b2-80be-827e78979cc4@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "1727a86f-39a7-40b2-80be-827e78979cc4@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "1727a86f-39a7-40b2-80be-827e78979cc4@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75db0": {
+      "importer": "gltf-scene",
+      "uuid": "1727a86f-39a7-40b2-80be-827e78979cc4@75db0",
+      "displayName": "",
+      "id": "75db0",
+      "name": "tile-runway-intersection.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1727a86f-39a7-40b2-80be-827e78979cc4@0204a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1727a86f-39a7-40b2-80be-827e78979cc4@d8a54",
+        "1727a86f-39a7-40b2-80be-827e78979cc4@c9bdb",
+        "1727a86f-39a7-40b2-80be-827e78979cc4@b3d93",
+        "1727a86f-39a7-40b2-80be-827e78979cc4@780be"
+      ],
+      "scenes": [
+        "1727a86f-39a7-40b2-80be-827e78979cc4@75db0"
+      ]
+    }
+  }
+}

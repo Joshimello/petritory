@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b5302758-8d0d-4e63-91c1-5f6caa82ff0c",
+  "files": [],
+  "subMetas": {
+    "9b392": {
+      "importer": "gltf-mesh",
+      "uuid": "b5302758-8d0d-4e63-91c1-5f6caa82ff0c@9b392",
+      "displayName": "",
+      "id": "9b392",
+      "name": "lotus-leaf.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 38
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5dd4a": {
+      "importer": "gltf-material",
+      "uuid": "b5302758-8d0d-4e63-91c1-5f6caa82ff0c@5dd4a",
+      "displayName": "",
+      "id": "5dd4a",
+      "name": "35 GREEN-MEDIUM.001.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d2666": {
+      "importer": "gltf-scene",
+      "uuid": "b5302758-8d0d-4e63-91c1-5f6caa82ff0c@d2666",
+      "displayName": "",
+      "id": "d2666",
+      "name": "lotus-leaf.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b5302758-8d0d-4e63-91c1-5f6caa82ff0c@9b392"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b5302758-8d0d-4e63-91c1-5f6caa82ff0c@5dd4a"
+      ],
+      "scenes": [
+        "b5302758-8d0d-4e63-91c1-5f6caa82ff0c@d2666"
+      ]
+    }
+  }
+}

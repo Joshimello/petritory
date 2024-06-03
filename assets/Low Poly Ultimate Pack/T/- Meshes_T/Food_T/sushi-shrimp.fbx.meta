@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0aba5c80-9918-4331-8534-c35d94068fe2",
+  "files": [],
+  "subMetas": {
+    "5e7a3": {
+      "importer": "gltf-mesh",
+      "uuid": "0aba5c80-9918-4331-8534-c35d94068fe2@5e7a3",
+      "displayName": "",
+      "id": "5e7a3",
+      "name": "sushi-shrimp.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 152
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0aba5c80-9918-4331-8534-c35d94068fe2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55e46": {
+      "importer": "gltf-scene",
+      "uuid": "0aba5c80-9918-4331-8534-c35d94068fe2@55e46",
+      "displayName": "",
+      "id": "55e46",
+      "name": "sushi-shrimp.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0aba5c80-9918-4331-8534-c35d94068fe2@5e7a3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0aba5c80-9918-4331-8534-c35d94068fe2@ccd45"
+      ],
+      "scenes": [
+        "0aba5c80-9918-4331-8534-c35d94068fe2@55e46"
+      ]
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d24dff06-aafc-4e50-b7e6-081b8063ff53",
+  "files": [],
+  "subMetas": {
+    "18659": {
+      "importer": "gltf-mesh",
+      "uuid": "d24dff06-aafc-4e50-b7e6-081b8063ff53@18659",
+      "displayName": "",
+      "id": "18659",
+      "name": "pizza-cheese.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 184
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "d24dff06-aafc-4e50-b7e6-081b8063ff53@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "d24dff06-aafc-4e50-b7e6-081b8063ff53@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "d24dff06-aafc-4e50-b7e6-081b8063ff53@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "675ff": {
+      "importer": "gltf-material",
+      "uuid": "d24dff06-aafc-4e50-b7e6-081b8063ff53@675ff",
+      "displayName": "",
+      "id": "675ff",
+      "name": "35 GREEN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b4ef9": {
+      "importer": "gltf-scene",
+      "uuid": "d24dff06-aafc-4e50-b7e6-081b8063ff53@b4ef9",
+      "displayName": "",
+      "id": "b4ef9",
+      "name": "pizza-cheese.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d24dff06-aafc-4e50-b7e6-081b8063ff53@18659"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d24dff06-aafc-4e50-b7e6-081b8063ff53@1a94b",
+        "d24dff06-aafc-4e50-b7e6-081b8063ff53@e79de",
+        "d24dff06-aafc-4e50-b7e6-081b8063ff53@7564b",
+        "d24dff06-aafc-4e50-b7e6-081b8063ff53@675ff"
+      ],
+      "scenes": [
+        "d24dff06-aafc-4e50-b7e6-081b8063ff53@b4ef9"
+      ]
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f04e5": {
+      "importer": "gltf-mesh",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@f04e5",
+      "displayName": "",
+      "id": "f04e5",
+      "name": "car-hippie-van-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 784
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8c12": {
+      "importer": "gltf-mesh",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@b8c12",
+      "displayName": "",
+      "id": "b8c12",
+      "name": "car-hippie-van-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e0fe7": {
+      "importer": "gltf-mesh",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@e0fe7",
+      "displayName": "",
+      "id": "e0fe7",
+      "name": "car-hippie-van-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f0596": {
+      "importer": "gltf-mesh",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@f0596",
+      "displayName": "",
+      "id": "f0596",
+      "name": "van-hippie-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9080d": {
+      "importer": "gltf-mesh",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@9080d",
+      "displayName": "",
+      "id": "9080d",
+      "name": "car-hippie-van-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8678": {
+      "importer": "gltf-material",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@b8678",
+      "displayName": "",
+      "id": "b8678",
+      "name": "46 BLUE-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f2df6": {
+      "importer": "gltf-material",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@f2df6",
+      "displayName": "",
+      "id": "f2df6",
+      "name": "44 BLUE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d02a": {
+      "importer": "gltf-scene",
+      "uuid": "2707fca7-1818-4d27-a9ab-b18bb83fdb53@9d02a",
+      "displayName": "",
+      "id": "9d02a",
+      "name": "car-hippie-van.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@f04e5",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@b8c12",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@e0fe7",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@f0596",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@9080d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@fc633",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@b8678",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@f2df6",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@1a94b",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@e3080",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@3759b",
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@17976"
+      ],
+      "scenes": [
+        "2707fca7-1818-4d27-a9ab-b18bb83fdb53@9d02a"
+      ]
+    }
+  }
+}

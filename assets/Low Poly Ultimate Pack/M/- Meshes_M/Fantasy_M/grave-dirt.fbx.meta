@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1aec31e5-8ce1-47be-aab8-8c4612577ce4",
+  "files": [],
+  "subMetas": {
+    "33c17": {
+      "importer": "gltf-mesh",
+      "uuid": "1aec31e5-8ce1-47be-aab8-8c4612577ce4@33c17",
+      "displayName": "",
+      "id": "33c17",
+      "name": "grave-dirt.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 64
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48e30": {
+      "importer": "gltf-material",
+      "uuid": "1aec31e5-8ce1-47be-aab8-8c4612577ce4@48e30",
+      "displayName": "",
+      "id": "48e30",
+      "name": "10 BROWN-DARK.001.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "80f1a": {
+      "importer": "gltf-scene",
+      "uuid": "1aec31e5-8ce1-47be-aab8-8c4612577ce4@80f1a",
+      "displayName": "",
+      "id": "80f1a",
+      "name": "grave-dirt.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1aec31e5-8ce1-47be-aab8-8c4612577ce4@33c17"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1aec31e5-8ce1-47be-aab8-8c4612577ce4@48e30"
+      ],
+      "scenes": [
+        "1aec31e5-8ce1-47be-aab8-8c4612577ce4@80f1a"
+      ]
+    }
+  }
+}

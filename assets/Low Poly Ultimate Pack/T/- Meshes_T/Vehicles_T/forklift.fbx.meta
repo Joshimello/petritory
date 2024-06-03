@@ -1,0 +1,191 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6",
+  "files": [],
+  "subMetas": {
+    "4121e": {
+      "importer": "gltf-mesh",
+      "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6@4121e",
+      "displayName": "",
+      "id": "4121e",
+      "name": "forklift-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b31f4": {
+      "importer": "gltf-mesh",
+      "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6@b31f4",
+      "displayName": "",
+      "id": "b31f4",
+      "name": "forklift-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "efda2": {
+      "importer": "gltf-mesh",
+      "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6@efda2",
+      "displayName": "",
+      "id": "efda2",
+      "name": "forklift-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e45e6": {
+      "importer": "gltf-mesh",
+      "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6@e45e6",
+      "displayName": "",
+      "id": "e45e6",
+      "name": "lift.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 76
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f82dc": {
+      "importer": "gltf-mesh",
+      "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6@f82dc",
+      "displayName": "",
+      "id": "f82dc",
+      "name": "forklift-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ceaed": {
+      "importer": "gltf-mesh",
+      "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6@ceaed",
+      "displayName": "",
+      "id": "ceaed",
+      "name": "forklift.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 414
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7cb38": {
+      "importer": "gltf-scene",
+      "uuid": "3826564f-127c-4caf-b79c-cbd53cfa2da6@7cb38",
+      "displayName": "",
+      "id": "7cb38",
+      "name": "forklift.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3826564f-127c-4caf-b79c-cbd53cfa2da6@4121e",
+        "3826564f-127c-4caf-b79c-cbd53cfa2da6@b31f4",
+        "3826564f-127c-4caf-b79c-cbd53cfa2da6@efda2",
+        "3826564f-127c-4caf-b79c-cbd53cfa2da6@e45e6",
+        "3826564f-127c-4caf-b79c-cbd53cfa2da6@f82dc",
+        "3826564f-127c-4caf-b79c-cbd53cfa2da6@ceaed"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3826564f-127c-4caf-b79c-cbd53cfa2da6@ccd45"
+      ],
+      "scenes": [
+        "3826564f-127c-4caf-b79c-cbd53cfa2da6@7cb38"
+      ]
+    }
+  }
+}

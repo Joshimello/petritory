@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0edd8672-fad8-4498-826a-9fb9f94735b5",
+  "files": [],
+  "subMetas": {
+    "37f6e": {
+      "importer": "gltf-mesh",
+      "uuid": "0edd8672-fad8-4498-826a-9fb9f94735b5@37f6e",
+      "displayName": "",
+      "id": "37f6e",
+      "name": "man-shirt_T.003.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 456
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "0edd8672-fad8-4498-826a-9fb9f94735b5@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "0edd8672-fad8-4498-826a-9fb9f94735b5@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "0edd8672-fad8-4498-826a-9fb9f94735b5@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "0edd8672-fad8-4498-826a-9fb9f94735b5@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03bfd": {
+      "importer": "gltf-scene",
+      "uuid": "0edd8672-fad8-4498-826a-9fb9f94735b5@03bfd",
+      "displayName": "",
+      "id": "03bfd",
+      "name": "man-casual.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0edd8672-fad8-4498-826a-9fb9f94735b5@37f6e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0edd8672-fad8-4498-826a-9fb9f94735b5@3759b",
+        "0edd8672-fad8-4498-826a-9fb9f94735b5@4276f",
+        "0edd8672-fad8-4498-826a-9fb9f94735b5@7441f",
+        "0edd8672-fad8-4498-826a-9fb9f94735b5@e79de"
+      ],
+      "scenes": [
+        "0edd8672-fad8-4498-826a-9fb9f94735b5@03bfd"
+      ]
+    }
+  }
+}

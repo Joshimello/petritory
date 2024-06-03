@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "32d8f682-fb28-46ba-b6ae-d75723214e65",
+  "files": [],
+  "subMetas": {
+    "084ce": {
+      "importer": "gltf-mesh",
+      "uuid": "32d8f682-fb28-46ba-b6ae-d75723214e65@084ce",
+      "displayName": "",
+      "id": "084ce",
+      "name": "pc-monitor.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 94
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "32d8f682-fb28-46ba-b6ae-d75723214e65@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "32d8f682-fb28-46ba-b6ae-d75723214e65@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9e20c": {
+      "importer": "gltf-scene",
+      "uuid": "32d8f682-fb28-46ba-b6ae-d75723214e65@9e20c",
+      "displayName": "",
+      "id": "9e20c",
+      "name": "pc-monitor.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "32d8f682-fb28-46ba-b6ae-d75723214e65@084ce"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "32d8f682-fb28-46ba-b6ae-d75723214e65@3759b",
+        "32d8f682-fb28-46ba-b6ae-d75723214e65@eafeb"
+      ],
+      "scenes": [
+        "32d8f682-fb28-46ba-b6ae-d75723214e65@9e20c"
+      ]
+    }
+  }
+}

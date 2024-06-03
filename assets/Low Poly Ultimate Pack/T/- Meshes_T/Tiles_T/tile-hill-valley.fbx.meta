@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0fa5b7f2-e071-4d64-88ac-de227ffc1e1e",
+  "files": [],
+  "subMetas": {
+    "8e783": {
+      "importer": "gltf-mesh",
+      "uuid": "0fa5b7f2-e071-4d64-88ac-de227ffc1e1e@8e783",
+      "displayName": "",
+      "id": "8e783",
+      "name": "tile-hill-valley.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 18
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0fa5b7f2-e071-4d64-88ac-de227ffc1e1e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7bed6": {
+      "importer": "gltf-scene",
+      "uuid": "0fa5b7f2-e071-4d64-88ac-de227ffc1e1e@7bed6",
+      "displayName": "",
+      "id": "7bed6",
+      "name": "tile-hill-valley.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0fa5b7f2-e071-4d64-88ac-de227ffc1e1e@8e783"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0fa5b7f2-e071-4d64-88ac-de227ffc1e1e@ccd45"
+      ],
+      "scenes": [
+        "0fa5b7f2-e071-4d64-88ac-de227ffc1e1e@7bed6"
+      ]
+    }
+  }
+}

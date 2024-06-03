@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "652f853c-7f14-426c-8621-0b1cb9d1655d",
+  "files": [],
+  "subMetas": {
+    "7b74b": {
+      "importer": "gltf-mesh",
+      "uuid": "652f853c-7f14-426c-8621-0b1cb9d1655d@7b74b",
+      "displayName": "",
+      "id": "7b74b",
+      "name": "bus-passenger-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2f824": {
+      "importer": "gltf-mesh",
+      "uuid": "652f853c-7f14-426c-8621-0b1cb9d1655d@2f824",
+      "displayName": "",
+      "id": "2f824",
+      "name": "bus-passenger-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "365e7": {
+      "importer": "gltf-mesh",
+      "uuid": "652f853c-7f14-426c-8621-0b1cb9d1655d@365e7",
+      "displayName": "",
+      "id": "365e7",
+      "name": "bus-passenger-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4861f": {
+      "importer": "gltf-mesh",
+      "uuid": "652f853c-7f14-426c-8621-0b1cb9d1655d@4861f",
+      "displayName": "",
+      "id": "4861f",
+      "name": "bus-passenger-base.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 1060
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c1ec0": {
+      "importer": "gltf-mesh",
+      "uuid": "652f853c-7f14-426c-8621-0b1cb9d1655d@c1ec0",
+      "displayName": "",
+      "id": "c1ec0",
+      "name": "bus-passenger-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 140
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "652f853c-7f14-426c-8621-0b1cb9d1655d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "39a18": {
+      "importer": "gltf-scene",
+      "uuid": "652f853c-7f14-426c-8621-0b1cb9d1655d@39a18",
+      "displayName": "",
+      "id": "39a18",
+      "name": "bus-passenger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "652f853c-7f14-426c-8621-0b1cb9d1655d@7b74b",
+        "652f853c-7f14-426c-8621-0b1cb9d1655d@2f824",
+        "652f853c-7f14-426c-8621-0b1cb9d1655d@365e7",
+        "652f853c-7f14-426c-8621-0b1cb9d1655d@4861f",
+        "652f853c-7f14-426c-8621-0b1cb9d1655d@c1ec0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "652f853c-7f14-426c-8621-0b1cb9d1655d@ccd45"
+      ],
+      "scenes": [
+        "652f853c-7f14-426c-8621-0b1cb9d1655d@39a18"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e101d427-c4ac-48fb-a22b-d5676d9e4154",
+  "files": [],
+  "subMetas": {
+    "ba098": {
+      "importer": "gltf-mesh",
+      "uuid": "e101d427-c4ac-48fb-a22b-d5676d9e4154@ba098",
+      "displayName": "",
+      "id": "ba098",
+      "name": "tile-hill.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 18
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e101d427-c4ac-48fb-a22b-d5676d9e4154@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c5e71": {
+      "importer": "gltf-scene",
+      "uuid": "e101d427-c4ac-48fb-a22b-d5676d9e4154@c5e71",
+      "displayName": "",
+      "id": "c5e71",
+      "name": "tile-hill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e101d427-c4ac-48fb-a22b-d5676d9e4154@ba098"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e101d427-c4ac-48fb-a22b-d5676d9e4154@ccd45"
+      ],
+      "scenes": [
+        "e101d427-c4ac-48fb-a22b-d5676d9e4154@c5e71"
+      ]
+    }
+  }
+}

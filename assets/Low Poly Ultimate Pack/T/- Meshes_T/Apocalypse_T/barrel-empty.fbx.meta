@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "76eedba9-699c-46d5-a577-71b54daeb7e9",
+  "files": [],
+  "subMetas": {
+    "67648": {
+      "importer": "gltf-scene",
+      "uuid": "76eedba9-699c-46d5-a577-71b54daeb7e9@67648",
+      "displayName": "",
+      "id": "67648",
+      "name": "barrel-empty.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "363b4": {
+      "importer": "gltf-mesh",
+      "uuid": "76eedba9-699c-46d5-a577-71b54daeb7e9@363b4",
+      "displayName": "",
+      "id": "363b4",
+      "name": "barrel-empty.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 356
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "76eedba9-699c-46d5-a577-71b54daeb7e9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "76eedba9-699c-46d5-a577-71b54daeb7e9@363b4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "76eedba9-699c-46d5-a577-71b54daeb7e9@ccd45"
+      ],
+      "scenes": [
+        "76eedba9-699c-46d5-a577-71b54daeb7e9@67648"
+      ]
+    }
+  }
+}

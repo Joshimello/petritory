@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "942a8332-83ed-4a2a-a79e-a449d90141d5",
+  "files": [],
+  "subMetas": {
+    "efb78": {
+      "importer": "gltf-mesh",
+      "uuid": "942a8332-83ed-4a2a-a79e-a449d90141d5@efb78",
+      "displayName": "",
+      "id": "efb78",
+      "name": "dungeon-wall-prison.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 250
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "942a8332-83ed-4a2a-a79e-a449d90141d5@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b4d19": {
+      "importer": "gltf-scene",
+      "uuid": "942a8332-83ed-4a2a-a79e-a449d90141d5@b4d19",
+      "displayName": "",
+      "id": "b4d19",
+      "name": "dungeon-wall-prison.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "942a8332-83ed-4a2a-a79e-a449d90141d5@efb78"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "942a8332-83ed-4a2a-a79e-a449d90141d5@3759b"
+      ],
+      "scenes": [
+        "942a8332-83ed-4a2a-a79e-a449d90141d5@b4d19"
+      ]
+    }
+  }
+}

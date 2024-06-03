@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8830fad4-0696-4e54-a134-584149fe5b2d",
+  "files": [],
+  "subMetas": {
+    "c9ed8": {
+      "importer": "gltf-mesh",
+      "uuid": "8830fad4-0696-4e54-a134-584149fe5b2d@c9ed8",
+      "displayName": "",
+      "id": "c9ed8",
+      "name": "apple-core.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 130
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "8830fad4-0696-4e54-a134-584149fe5b2d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4d012": {
+      "importer": "gltf-scene",
+      "uuid": "8830fad4-0696-4e54-a134-584149fe5b2d@4d012",
+      "displayName": "",
+      "id": "4d012",
+      "name": "apple-core.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8830fad4-0696-4e54-a134-584149fe5b2d@c9ed8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8830fad4-0696-4e54-a134-584149fe5b2d@ccd45"
+      ],
+      "scenes": [
+        "8830fad4-0696-4e54-a134-584149fe5b2d@4d012"
+      ]
+    }
+  }
+}

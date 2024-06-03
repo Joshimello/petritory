@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "979df8c8-957b-49e1-bd4e-69a6f66ade81",
+  "files": [],
+  "subMetas": {
+    "05bf2": {
+      "importer": "gltf-mesh",
+      "uuid": "979df8c8-957b-49e1-bd4e-69a6f66ade81@05bf2",
+      "displayName": "",
+      "id": "05bf2",
+      "name": "gear-wheel.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "979df8c8-957b-49e1-bd4e-69a6f66ade81@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27d8a": {
+      "importer": "gltf-scene",
+      "uuid": "979df8c8-957b-49e1-bd4e-69a6f66ade81@27d8a",
+      "displayName": "",
+      "id": "27d8a",
+      "name": "gear-wheel.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "979df8c8-957b-49e1-bd4e-69a6f66ade81@05bf2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "979df8c8-957b-49e1-bd4e-69a6f66ade81@e3080"
+      ],
+      "scenes": [
+        "979df8c8-957b-49e1-bd4e-69a6f66ade81@27d8a"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bb4f1d1a-5a69-40f5-86e4-ffb560f53e92",
+  "files": [],
+  "subMetas": {
+    "26be9": {
+      "importer": "gltf-mesh",
+      "uuid": "bb4f1d1a-5a69-40f5-86e4-ffb560f53e92@26be9",
+      "displayName": "",
+      "id": "26be9",
+      "name": "gravestone-round.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 64
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bb4f1d1a-5a69-40f5-86e4-ffb560f53e92@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de173": {
+      "importer": "gltf-scene",
+      "uuid": "bb4f1d1a-5a69-40f5-86e4-ffb560f53e92@de173",
+      "displayName": "",
+      "id": "de173",
+      "name": "gravestone-round.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bb4f1d1a-5a69-40f5-86e4-ffb560f53e92@26be9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bb4f1d1a-5a69-40f5-86e4-ffb560f53e92@ccd45"
+      ],
+      "scenes": [
+        "bb4f1d1a-5a69-40f5-86e4-ffb560f53e92@de173"
+      ]
+    }
+  }
+}

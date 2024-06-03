@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9d0878aa-4758-44e5-bdd6-593d558e7bd1",
+  "files": [],
+  "subMetas": {
+    "fb037": {
+      "importer": "gltf-mesh",
+      "uuid": "9d0878aa-4758-44e5-bdd6-593d558e7bd1@fb037",
+      "displayName": "",
+      "id": "fb037",
+      "name": "boat.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "9d0878aa-4758-44e5-bdd6-593d558e7bd1@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "9d0878aa-4758-44e5-bdd6-593d558e7bd1@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "9d0878aa-4758-44e5-bdd6-593d558e7bd1@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "9d0878aa-4758-44e5-bdd6-593d558e7bd1@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8e067": {
+      "importer": "gltf-scene",
+      "uuid": "9d0878aa-4758-44e5-bdd6-593d558e7bd1@8e067",
+      "displayName": "",
+      "id": "8e067",
+      "name": "boat.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9d0878aa-4758-44e5-bdd6-593d558e7bd1@fb037"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9d0878aa-4758-44e5-bdd6-593d558e7bd1@f542f",
+        "9d0878aa-4758-44e5-bdd6-593d558e7bd1@d9c22",
+        "9d0878aa-4758-44e5-bdd6-593d558e7bd1@7441f",
+        "9d0878aa-4758-44e5-bdd6-593d558e7bd1@d8a54"
+      ],
+      "scenes": [
+        "9d0878aa-4758-44e5-bdd6-593d558e7bd1@8e067"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0f1c5ce1-f698-4808-b21c-8e1c2faeff80",
+  "files": [],
+  "subMetas": {
+    "3c544": {
+      "importer": "gltf-mesh",
+      "uuid": "0f1c5ce1-f698-4808-b21c-8e1c2faeff80@3c544",
+      "displayName": "",
+      "id": "3c544",
+      "name": "woman-cheerleader.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 738
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0f1c5ce1-f698-4808-b21c-8e1c2faeff80@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bd262": {
+      "importer": "gltf-scene",
+      "uuid": "0f1c5ce1-f698-4808-b21c-8e1c2faeff80@bd262",
+      "displayName": "",
+      "id": "bd262",
+      "name": "woman-cheerleader.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0f1c5ce1-f698-4808-b21c-8e1c2faeff80@3c544"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0f1c5ce1-f698-4808-b21c-8e1c2faeff80@ccd45"
+      ],
+      "scenes": [
+        "0f1c5ce1-f698-4808-b21c-8e1c2faeff80@bd262"
+      ]
+    }
+  }
+}

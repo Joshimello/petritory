@@ -1,0 +1,274 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "28504": {
+      "importer": "gltf-mesh",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@28504",
+      "displayName": "",
+      "id": "28504",
+      "name": "car-taxi-base.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 470
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "42ce5": {
+      "importer": "gltf-mesh",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@42ce5",
+      "displayName": "",
+      "id": "42ce5",
+      "name": "car-taxi-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f4e7e": {
+      "importer": "gltf-mesh",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@f4e7e",
+      "displayName": "",
+      "id": "f4e7e",
+      "name": "car-taxi-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "191e8": {
+      "importer": "gltf-mesh",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@191e8",
+      "displayName": "",
+      "id": "191e8",
+      "name": "car-taxi-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c95dc": {
+      "importer": "gltf-mesh",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@c95dc",
+      "displayName": "",
+      "id": "c95dc",
+      "name": "car-taxi-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ce6f1": {
+      "importer": "gltf-scene",
+      "uuid": "d66ae59d-987d-4a45-baae-125c2ed7af4f@ce6f1",
+      "displayName": "",
+      "id": "ce6f1",
+      "name": "car-taxi.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@42ce5",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@f4e7e",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@191e8",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@28504",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@c95dc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@3759b",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@e3080",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@780be",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@17976",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@76e16",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@eafeb",
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@1a94b"
+      ],
+      "scenes": [
+        "d66ae59d-987d-4a45-baae-125c2ed7af4f@ce6f1"
+      ]
+    }
+  }
+}

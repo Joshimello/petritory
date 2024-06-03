@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b5be5966-49b4-4387-b623-0e3e113ad65c",
+  "files": [],
+  "subMetas": {
+    "eb358": {
+      "importer": "gltf-mesh",
+      "uuid": "b5be5966-49b4-4387-b623-0e3e113ad65c@eb358",
+      "displayName": "",
+      "id": "eb358",
+      "name": "man-beach.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 452
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b5be5966-49b4-4387-b623-0e3e113ad65c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1be7": {
+      "importer": "gltf-scene",
+      "uuid": "b5be5966-49b4-4387-b623-0e3e113ad65c@f1be7",
+      "displayName": "",
+      "id": "f1be7",
+      "name": "man-beach.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b5be5966-49b4-4387-b623-0e3e113ad65c@eb358"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b5be5966-49b4-4387-b623-0e3e113ad65c@ccd45"
+      ],
+      "scenes": [
+        "b5be5966-49b4-4387-b623-0e3e113ad65c@f1be7"
+      ]
+    }
+  }
+}

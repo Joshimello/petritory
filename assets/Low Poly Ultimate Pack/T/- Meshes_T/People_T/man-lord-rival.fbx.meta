@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8535bd30-4172-43b3-9e80-1ecb4a845e32",
+  "files": [],
+  "subMetas": {
+    "58529": {
+      "importer": "gltf-scene",
+      "uuid": "8535bd30-4172-43b3-9e80-1ecb4a845e32@58529",
+      "displayName": "",
+      "id": "58529",
+      "name": "man-lord-rival.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d4f7d": {
+      "importer": "gltf-mesh",
+      "uuid": "8535bd30-4172-43b3-9e80-1ecb4a845e32@d4f7d",
+      "displayName": "",
+      "id": "d4f7d",
+      "name": "man-lord-rival.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 514
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "8535bd30-4172-43b3-9e80-1ecb4a845e32@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8535bd30-4172-43b3-9e80-1ecb4a845e32@d4f7d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8535bd30-4172-43b3-9e80-1ecb4a845e32@ccd45"
+      ],
+      "scenes": [
+        "8535bd30-4172-43b3-9e80-1ecb4a845e32@58529"
+      ]
+    }
+  }
+}

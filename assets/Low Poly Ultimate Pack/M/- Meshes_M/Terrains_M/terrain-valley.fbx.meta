@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d1930a1c-1b4c-4579-a9bf-992d7339695d",
+  "files": [],
+  "subMetas": {
+    "9e027": {
+      "importer": "gltf-mesh",
+      "uuid": "d1930a1c-1b4c-4579-a9bf-992d7339695d@9e027",
+      "displayName": "",
+      "id": "9e027",
+      "name": "terrain-valley.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 344
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "d1930a1c-1b4c-4579-a9bf-992d7339695d@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a118f": {
+      "importer": "gltf-scene",
+      "uuid": "d1930a1c-1b4c-4579-a9bf-992d7339695d@a118f",
+      "displayName": "",
+      "id": "a118f",
+      "name": "terrain-valley.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d1930a1c-1b4c-4579-a9bf-992d7339695d@9e027"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d1930a1c-1b4c-4579-a9bf-992d7339695d@c9bdb"
+      ],
+      "scenes": [
+        "d1930a1c-1b4c-4579-a9bf-992d7339695d@a118f"
+      ]
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42",
+  "files": [],
+  "subMetas": {
+    "27056": {
+      "importer": "gltf-scene",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@27056",
+      "displayName": "",
+      "id": "27056",
+      "name": "car-truck-tanker.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "792a3": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@792a3",
+      "displayName": "",
+      "id": "792a3",
+      "name": "car-truck-tanker-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1351
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fbcb": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@2fbcb",
+      "displayName": "",
+      "id": "2fbcb",
+      "name": "car-truck-tanker-wheel_BL1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d1d0a": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@d1d0a",
+      "displayName": "",
+      "id": "d1d0a",
+      "name": "car-truck-tanker-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc022": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@fc022",
+      "displayName": "",
+      "id": "fc022",
+      "name": "car-truck-tanker-wheel_BL2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6fce8": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@6fce8",
+      "displayName": "",
+      "id": "6fce8",
+      "name": "car-truck-tanker-wheel_BL3.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aa124": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@aa124",
+      "displayName": "",
+      "id": "aa124",
+      "name": "car-truck-tanker-wheel_BR1.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63fcc": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@63fcc",
+      "displayName": "",
+      "id": "63fcc",
+      "name": "car-truck-tanker-wheel_BR3.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0e3ae": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@0e3ae",
+      "displayName": "",
+      "id": "0e3ae",
+      "name": "car-truck-tanker-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8f21": {
+      "importer": "gltf-mesh",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@c8f21",
+      "displayName": "",
+      "id": "c8f21",
+      "name": "car-truck-tanker-wheel_BR2.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "9155fc79-d131-4bd6-8278-eda5e32dfb42@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@792a3",
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@2fbcb",
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@d1d0a",
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@fc022",
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@6fce8",
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@aa124",
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@63fcc",
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@0e3ae",
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@c8f21"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@ccd45"
+      ],
+      "scenes": [
+        "9155fc79-d131-4bd6-8278-eda5e32dfb42@27056"
+      ]
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0ec973d7-96b9-4267-8b86-6f5a2ce43b54",
+  "files": [],
+  "subMetas": {
+    "71195": {
+      "importer": "gltf-mesh",
+      "uuid": "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@71195",
+      "displayName": "",
+      "id": "71195",
+      "name": "car-police-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 698
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4cb42": {
+      "importer": "gltf-mesh",
+      "uuid": "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@4cb42",
+      "displayName": "",
+      "id": "4cb42",
+      "name": "car-police-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fbf47": {
+      "importer": "gltf-mesh",
+      "uuid": "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@fbf47",
+      "displayName": "",
+      "id": "fbf47",
+      "name": "car-police-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8a9f1": {
+      "importer": "gltf-mesh",
+      "uuid": "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@8a9f1",
+      "displayName": "",
+      "id": "8a9f1",
+      "name": "car-police-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "758d7": {
+      "importer": "gltf-mesh",
+      "uuid": "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@758d7",
+      "displayName": "",
+      "id": "758d7",
+      "name": "car-police-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6c76d": {
+      "importer": "gltf-scene",
+      "uuid": "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@6c76d",
+      "displayName": "",
+      "id": "6c76d",
+      "name": "car-police.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@71195",
+        "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@4cb42",
+        "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@fbf47",
+        "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@8a9f1",
+        "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@758d7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@ccd45"
+      ],
+      "scenes": [
+        "0ec973d7-96b9-4267-8b86-6f5a2ce43b54@6c76d"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "99b3c94b-3ad1-47b3-a494-34b4a984c1be",
+  "files": [],
+  "subMetas": {
+    "b7d4b": {
+      "importer": "gltf-mesh",
+      "uuid": "99b3c94b-3ad1-47b3-a494-34b4a984c1be@b7d4b",
+      "displayName": "",
+      "id": "b7d4b",
+      "name": "tree-trunk.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 156
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "99b3c94b-3ad1-47b3-a494-34b4a984c1be@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "da562": {
+      "importer": "gltf-scene",
+      "uuid": "99b3c94b-3ad1-47b3-a494-34b4a984c1be@da562",
+      "displayName": "",
+      "id": "da562",
+      "name": "tree-trunk.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "99b3c94b-3ad1-47b3-a494-34b4a984c1be@b7d4b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "99b3c94b-3ad1-47b3-a494-34b4a984c1be@ccd45"
+      ],
+      "scenes": [
+        "99b3c94b-3ad1-47b3-a494-34b4a984c1be@da562"
+      ]
+    }
+  }
+}

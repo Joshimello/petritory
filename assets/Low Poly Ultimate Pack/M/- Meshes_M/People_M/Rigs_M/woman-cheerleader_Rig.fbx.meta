@@ -1,0 +1,183 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9",
+  "files": [],
+  "subMetas": {
+    "e7f16": {
+      "importer": "gltf-mesh",
+      "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9@e7f16",
+      "displayName": "",
+      "id": "e7f16",
+      "name": "woman-cheerleader_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 738
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d2b1d": {
+      "importer": "gltf-scene",
+      "uuid": "233443ef-585a-4a23-8dd9-e88989aa57f9@d2b1d",
+      "displayName": "",
+      "id": "d2b1d",
+      "name": "woman-cheerleader_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "233443ef-585a-4a23-8dd9-e88989aa57f9@e7f16"
+      ],
+      "skeletons": [
+        "233443ef-585a-4a23-8dd9-e88989aa57f9@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "233443ef-585a-4a23-8dd9-e88989aa57f9@4276f",
+        "233443ef-585a-4a23-8dd9-e88989aa57f9@7564b",
+        "233443ef-585a-4a23-8dd9-e88989aa57f9@3759b",
+        "233443ef-585a-4a23-8dd9-e88989aa57f9@76e16",
+        "233443ef-585a-4a23-8dd9-e88989aa57f9@780be"
+      ],
+      "scenes": [
+        "233443ef-585a-4a23-8dd9-e88989aa57f9@d2b1d"
+      ]
+    }
+  }
+}

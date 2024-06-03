@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "936daabf-2fae-49d5-83d4-40ae0c6577d6",
+  "files": [],
+  "subMetas": {
+    "90023": {
+      "importer": "gltf-mesh",
+      "uuid": "936daabf-2fae-49d5-83d4-40ae0c6577d6@90023",
+      "displayName": "",
+      "id": "90023",
+      "name": "tree-simple.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 72
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "936daabf-2fae-49d5-83d4-40ae0c6577d6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eff3d": {
+      "importer": "gltf-scene",
+      "uuid": "936daabf-2fae-49d5-83d4-40ae0c6577d6@eff3d",
+      "displayName": "",
+      "id": "eff3d",
+      "name": "tree-simple.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "936daabf-2fae-49d5-83d4-40ae0c6577d6@90023"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "936daabf-2fae-49d5-83d4-40ae0c6577d6@ccd45"
+      ],
+      "scenes": [
+        "936daabf-2fae-49d5-83d4-40ae0c6577d6@eff3d"
+      ]
+    }
+  }
+}

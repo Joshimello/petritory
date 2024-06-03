@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bf3f6eb4-5594-40f9-9689-3d9c22a7aa8e",
+  "files": [],
+  "subMetas": {
+    "51df3": {
+      "importer": "gltf-mesh",
+      "uuid": "bf3f6eb4-5594-40f9-9689-3d9c22a7aa8e@51df3",
+      "displayName": "",
+      "id": "51df3",
+      "name": "man-pedestrian-rival-young.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 454
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bf3f6eb4-5594-40f9-9689-3d9c22a7aa8e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "02eec": {
+      "importer": "gltf-scene",
+      "uuid": "bf3f6eb4-5594-40f9-9689-3d9c22a7aa8e@02eec",
+      "displayName": "",
+      "id": "02eec",
+      "name": "man-pedestrian-rival-young.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bf3f6eb4-5594-40f9-9689-3d9c22a7aa8e@51df3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bf3f6eb4-5594-40f9-9689-3d9c22a7aa8e@ccd45"
+      ],
+      "scenes": [
+        "bf3f6eb4-5594-40f9-9689-3d9c22a7aa8e@02eec"
+      ]
+    }
+  }
+}

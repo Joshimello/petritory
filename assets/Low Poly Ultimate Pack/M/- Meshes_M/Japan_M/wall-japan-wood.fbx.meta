@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b40a953a-0e6d-4622-8c1b-7f63a26b5233",
+  "files": [],
+  "subMetas": {
+    "42b5c": {
+      "importer": "gltf-mesh",
+      "uuid": "b40a953a-0e6d-4622-8c1b-7f63a26b5233@42b5c",
+      "displayName": "",
+      "id": "42b5c",
+      "name": "wall-japan_wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 66
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "b40a953a-0e6d-4622-8c1b-7f63a26b5233@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cc685": {
+      "importer": "gltf-scene",
+      "uuid": "b40a953a-0e6d-4622-8c1b-7f63a26b5233@cc685",
+      "displayName": "",
+      "id": "cc685",
+      "name": "wall-japan-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b40a953a-0e6d-4622-8c1b-7f63a26b5233@42b5c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b40a953a-0e6d-4622-8c1b-7f63a26b5233@70f6b"
+      ],
+      "scenes": [
+        "b40a953a-0e6d-4622-8c1b-7f63a26b5233@cc685"
+      ]
+    }
+  }
+}

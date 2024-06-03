@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "46777227-f3ea-44bd-a335-34580c60266c",
+  "files": [],
+  "subMetas": {
+    "c26b0": {
+      "importer": "gltf-mesh",
+      "uuid": "46777227-f3ea-44bd-a335-34580c60266c@c26b0",
+      "displayName": "",
+      "id": "c26b0",
+      "name": "tile-sidewalk-hill.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 34
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "46777227-f3ea-44bd-a335-34580c60266c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "068c8": {
+      "importer": "gltf-scene",
+      "uuid": "46777227-f3ea-44bd-a335-34580c60266c@068c8",
+      "displayName": "",
+      "id": "068c8",
+      "name": "tile-sidewalk-hill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "46777227-f3ea-44bd-a335-34580c60266c@c26b0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "46777227-f3ea-44bd-a335-34580c60266c@ccd45"
+      ],
+      "scenes": [
+        "46777227-f3ea-44bd-a335-34580c60266c@068c8"
+      ]
+    }
+  }
+}

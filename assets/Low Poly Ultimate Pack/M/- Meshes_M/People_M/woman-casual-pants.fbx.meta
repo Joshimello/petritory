@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "13a9548d-6661-40cf-90b9-24c1abf2aa00",
+  "files": [],
+  "subMetas": {
+    "3b466": {
+      "importer": "gltf-mesh",
+      "uuid": "13a9548d-6661-40cf-90b9-24c1abf2aa00@3b466",
+      "displayName": "",
+      "id": "3b466",
+      "name": "woman-casual-pants.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 396
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "13a9548d-6661-40cf-90b9-24c1abf2aa00@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "13a9548d-6661-40cf-90b9-24c1abf2aa00@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "13a9548d-6661-40cf-90b9-24c1abf2aa00@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "13a9548d-6661-40cf-90b9-24c1abf2aa00@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2f69": {
+      "importer": "gltf-material",
+      "uuid": "13a9548d-6661-40cf-90b9-24c1abf2aa00@e2f69",
+      "displayName": "",
+      "id": "e2f69",
+      "name": "41 BLUE-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8da92": {
+      "importer": "gltf-scene",
+      "uuid": "13a9548d-6661-40cf-90b9-24c1abf2aa00@8da92",
+      "displayName": "",
+      "id": "8da92",
+      "name": "woman-casual-pants.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "13a9548d-6661-40cf-90b9-24c1abf2aa00@3b466"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "13a9548d-6661-40cf-90b9-24c1abf2aa00@4276f",
+        "13a9548d-6661-40cf-90b9-24c1abf2aa00@76e16",
+        "13a9548d-6661-40cf-90b9-24c1abf2aa00@eafeb",
+        "13a9548d-6661-40cf-90b9-24c1abf2aa00@e79de",
+        "13a9548d-6661-40cf-90b9-24c1abf2aa00@e2f69"
+      ],
+      "scenes": [
+        "13a9548d-6661-40cf-90b9-24c1abf2aa00@8da92"
+      ]
+    }
+  }
+}

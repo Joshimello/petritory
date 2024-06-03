@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "af322405-7479-48a2-9262-1d949280fb6e",
+  "files": [],
+  "subMetas": {
+    "2a96d": {
+      "importer": "gltf-mesh",
+      "uuid": "af322405-7479-48a2-9262-1d949280fb6e@2a96d",
+      "displayName": "",
+      "id": "2a96d",
+      "name": "soccer-gate.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 260
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "af322405-7479-48a2-9262-1d949280fb6e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b64d8": {
+      "importer": "gltf-scene",
+      "uuid": "af322405-7479-48a2-9262-1d949280fb6e@b64d8",
+      "displayName": "",
+      "id": "b64d8",
+      "name": "soccer-gate.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "af322405-7479-48a2-9262-1d949280fb6e@2a96d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "af322405-7479-48a2-9262-1d949280fb6e@ccd45"
+      ],
+      "scenes": [
+        "af322405-7479-48a2-9262-1d949280fb6e@b64d8"
+      ]
+    }
+  }
+}

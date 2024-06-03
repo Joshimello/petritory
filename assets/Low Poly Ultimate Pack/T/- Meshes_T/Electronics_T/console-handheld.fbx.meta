@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "daef1012-3178-482e-b733-b470c399accd",
+  "files": [],
+  "subMetas": {
+    "e8ae0": {
+      "importer": "gltf-mesh",
+      "uuid": "daef1012-3178-482e-b733-b470c399accd@e8ae0",
+      "displayName": "",
+      "id": "e8ae0",
+      "name": "console-handheld.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 210
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "daef1012-3178-482e-b733-b470c399accd@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2c778": {
+      "importer": "gltf-scene",
+      "uuid": "daef1012-3178-482e-b733-b470c399accd@2c778",
+      "displayName": "",
+      "id": "2c778",
+      "name": "console-handheld.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "daef1012-3178-482e-b733-b470c399accd@e8ae0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "daef1012-3178-482e-b733-b470c399accd@ccd45"
+      ],
+      "scenes": [
+        "daef1012-3178-482e-b733-b470c399accd@2c778"
+      ]
+    }
+  }
+}

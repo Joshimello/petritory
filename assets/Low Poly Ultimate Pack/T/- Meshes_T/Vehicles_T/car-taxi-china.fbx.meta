@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e",
+  "files": [],
+  "subMetas": {
+    "88103": {
+      "importer": "gltf-mesh",
+      "uuid": "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@88103",
+      "displayName": "",
+      "id": "88103",
+      "name": "car-taxi-china-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 470
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7c377": {
+      "importer": "gltf-mesh",
+      "uuid": "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@7c377",
+      "displayName": "",
+      "id": "7c377",
+      "name": "car-taxi-china-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "57cd9": {
+      "importer": "gltf-mesh",
+      "uuid": "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@57cd9",
+      "displayName": "",
+      "id": "57cd9",
+      "name": "car-taxi-china-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "af4e7": {
+      "importer": "gltf-mesh",
+      "uuid": "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@af4e7",
+      "displayName": "",
+      "id": "af4e7",
+      "name": "car-taxi-china-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfa13": {
+      "importer": "gltf-mesh",
+      "uuid": "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@bfa13",
+      "displayName": "",
+      "id": "bfa13",
+      "name": "car-taxi-china-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aaedc": {
+      "importer": "gltf-scene",
+      "uuid": "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@aaedc",
+      "displayName": "",
+      "id": "aaedc",
+      "name": "car-taxi-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@88103",
+        "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@7c377",
+        "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@57cd9",
+        "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@af4e7",
+        "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@bfa13"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@ccd45"
+      ],
+      "scenes": [
+        "d6b97b30-96f1-47bf-b2ee-0a6273fa2f2e@aaedc"
+      ]
+    }
+  }
+}

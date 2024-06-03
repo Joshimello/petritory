@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c5eaa442-807c-4156-b3bc-a7ac31aa19a4",
+  "files": [],
+  "subMetas": {
+    "f20eb": {
+      "importer": "gltf-mesh",
+      "uuid": "c5eaa442-807c-4156-b3bc-a7ac31aa19a4@f20eb",
+      "displayName": "",
+      "id": "f20eb",
+      "name": "rum-bottle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 158
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c5eaa442-807c-4156-b3bc-a7ac31aa19a4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75b68": {
+      "importer": "gltf-scene",
+      "uuid": "c5eaa442-807c-4156-b3bc-a7ac31aa19a4@75b68",
+      "displayName": "",
+      "id": "75b68",
+      "name": "rum-bottle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c5eaa442-807c-4156-b3bc-a7ac31aa19a4@f20eb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c5eaa442-807c-4156-b3bc-a7ac31aa19a4@ccd45"
+      ],
+      "scenes": [
+        "c5eaa442-807c-4156-b3bc-a7ac31aa19a4@75b68"
+      ]
+    }
+  }
+}

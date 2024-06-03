@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b7d51e06-4c79-44fc-8085-4c659eb69ad5",
+  "files": [],
+  "subMetas": {
+    "84940": {
+      "importer": "gltf-scene",
+      "uuid": "b7d51e06-4c79-44fc-8085-4c659eb69ad5@84940",
+      "displayName": "",
+      "id": "84940",
+      "name": "fence-stone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ac3b0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7d51e06-4c79-44fc-8085-4c659eb69ad5@ac3b0",
+      "displayName": "",
+      "id": "ac3b0",
+      "name": "fence-stone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b7d51e06-4c79-44fc-8085-4c659eb69ad5@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b7d51e06-4c79-44fc-8085-4c659eb69ad5@ac3b0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b7d51e06-4c79-44fc-8085-4c659eb69ad5@ccd45"
+      ],
+      "scenes": [
+        "b7d51e06-4c79-44fc-8085-4c659eb69ad5@84940"
+      ]
+    }
+  }
+}

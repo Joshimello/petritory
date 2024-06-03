@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "eb534234-81b4-4c19-92f7-64cb27ad12ff",
+  "files": [],
+  "subMetas": {
+    "e6789": {
+      "importer": "gltf-mesh",
+      "uuid": "eb534234-81b4-4c19-92f7-64cb27ad12ff@e6789",
+      "displayName": "",
+      "id": "e6789",
+      "name": "pistol-bullet.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "eb534234-81b4-4c19-92f7-64cb27ad12ff@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fa750": {
+      "importer": "gltf-scene",
+      "uuid": "eb534234-81b4-4c19-92f7-64cb27ad12ff@fa750",
+      "displayName": "",
+      "id": "fa750",
+      "name": "pistol-bullet.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "eb534234-81b4-4c19-92f7-64cb27ad12ff@e6789"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "eb534234-81b4-4c19-92f7-64cb27ad12ff@ccd45"
+      ],
+      "scenes": [
+        "eb534234-81b4-4c19-92f7-64cb27ad12ff@fa750"
+      ]
+    }
+  }
+}

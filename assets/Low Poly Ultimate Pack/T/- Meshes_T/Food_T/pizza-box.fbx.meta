@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c98ce91b-e358-460d-9450-904e8c24bdc5",
+  "files": [],
+  "subMetas": {
+    "dcfec": {
+      "importer": "gltf-mesh",
+      "uuid": "c98ce91b-e358-460d-9450-904e8c24bdc5@dcfec",
+      "displayName": "",
+      "id": "dcfec",
+      "name": "pizza-box.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c98ce91b-e358-460d-9450-904e8c24bdc5@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd7c2": {
+      "importer": "gltf-scene",
+      "uuid": "c98ce91b-e358-460d-9450-904e8c24bdc5@dd7c2",
+      "displayName": "",
+      "id": "dd7c2",
+      "name": "pizza-box.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c98ce91b-e358-460d-9450-904e8c24bdc5@dcfec"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c98ce91b-e358-460d-9450-904e8c24bdc5@ccd45"
+      ],
+      "scenes": [
+        "c98ce91b-e358-460d-9450-904e8c24bdc5@dd7c2"
+      ]
+    }
+  }
+}

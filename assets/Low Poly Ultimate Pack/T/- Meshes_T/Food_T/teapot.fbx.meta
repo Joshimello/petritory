@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bab1f996-daa5-40a3-8ca4-dacdb4814319",
+  "files": [],
+  "subMetas": {
+    "d68fa": {
+      "importer": "gltf-mesh",
+      "uuid": "bab1f996-daa5-40a3-8ca4-dacdb4814319@d68fa",
+      "displayName": "",
+      "id": "d68fa",
+      "name": "teapot.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 258
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bab1f996-daa5-40a3-8ca4-dacdb4814319@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46b05": {
+      "importer": "gltf-scene",
+      "uuid": "bab1f996-daa5-40a3-8ca4-dacdb4814319@46b05",
+      "displayName": "",
+      "id": "46b05",
+      "name": "teapot.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bab1f996-daa5-40a3-8ca4-dacdb4814319@d68fa"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bab1f996-daa5-40a3-8ca4-dacdb4814319@ccd45"
+      ],
+      "scenes": [
+        "bab1f996-daa5-40a3-8ca4-dacdb4814319@46b05"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fae45e09-0555-4247-be9d-2987f0303c92",
+  "files": [],
+  "subMetas": {
+    "26473": {
+      "importer": "gltf-mesh",
+      "uuid": "fae45e09-0555-4247-be9d-2987f0303c92@26473",
+      "displayName": "",
+      "id": "26473",
+      "name": "lounger.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 348
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "fae45e09-0555-4247-be9d-2987f0303c92@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5bfa0": {
+      "importer": "gltf-scene",
+      "uuid": "fae45e09-0555-4247-be9d-2987f0303c92@5bfa0",
+      "displayName": "",
+      "id": "5bfa0",
+      "name": "lounger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fae45e09-0555-4247-be9d-2987f0303c92@26473"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fae45e09-0555-4247-be9d-2987f0303c92@ccd45"
+      ],
+      "scenes": [
+        "fae45e09-0555-4247-be9d-2987f0303c92@5bfa0"
+      ]
+    }
+  }
+}

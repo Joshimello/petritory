@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "921fbdae-92f7-4e2f-bd15-27d617ca9661",
+  "files": [],
+  "subMetas": {
+    "f94cb": {
+      "importer": "gltf-mesh",
+      "uuid": "921fbdae-92f7-4e2f-bd15-27d617ca9661@f94cb",
+      "displayName": "",
+      "id": "f94cb",
+      "name": "trainstation-oberpass-start.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 783
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "921fbdae-92f7-4e2f-bd15-27d617ca9661@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "446e6": {
+      "importer": "gltf-scene",
+      "uuid": "921fbdae-92f7-4e2f-bd15-27d617ca9661@446e6",
+      "displayName": "",
+      "id": "446e6",
+      "name": "trainstation-oberpass-start.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "921fbdae-92f7-4e2f-bd15-27d617ca9661@f94cb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "921fbdae-92f7-4e2f-bd15-27d617ca9661@ccd45"
+      ],
+      "scenes": [
+        "921fbdae-92f7-4e2f-bd15-27d617ca9661@446e6"
+      ]
+    }
+  }
+}

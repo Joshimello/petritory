@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "806e49e1-20b4-4687-ba7d-d1ac3cd34ee3",
+  "files": [],
+  "subMetas": {
+    "ea6b4": {
+      "importer": "gltf-mesh",
+      "uuid": "806e49e1-20b4-4687-ba7d-d1ac3cd34ee3@ea6b4",
+      "displayName": "",
+      "id": "ea6b4",
+      "name": "castle-gate_small.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1298
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "806e49e1-20b4-4687-ba7d-d1ac3cd34ee3@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8afd1": {
+      "importer": "gltf-scene",
+      "uuid": "806e49e1-20b4-4687-ba7d-d1ac3cd34ee3@8afd1",
+      "displayName": "",
+      "id": "8afd1",
+      "name": "gate-medieval-small.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "806e49e1-20b4-4687-ba7d-d1ac3cd34ee3@ea6b4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "806e49e1-20b4-4687-ba7d-d1ac3cd34ee3@ccd45"
+      ],
+      "scenes": [
+        "806e49e1-20b4-4687-ba7d-d1ac3cd34ee3@8afd1"
+      ]
+    }
+  }
+}

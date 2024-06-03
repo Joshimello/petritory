@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ab623537-6cf7-460b-8a6e-1a376420cec0",
+  "files": [],
+  "subMetas": {
+    "9689e": {
+      "importer": "gltf-mesh",
+      "uuid": "ab623537-6cf7-460b-8a6e-1a376420cec0@9689e",
+      "displayName": "",
+      "id": "9689e",
+      "name": "palm-angle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 369
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ab623537-6cf7-460b-8a6e-1a376420cec0@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "561c0": {
+      "importer": "gltf-scene",
+      "uuid": "ab623537-6cf7-460b-8a6e-1a376420cec0@561c0",
+      "displayName": "",
+      "id": "561c0",
+      "name": "palm-angle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ab623537-6cf7-460b-8a6e-1a376420cec0@9689e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ab623537-6cf7-460b-8a6e-1a376420cec0@ccd45"
+      ],
+      "scenes": [
+        "ab623537-6cf7-460b-8a6e-1a376420cec0@561c0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6e6b9e4f-29c4-4bc6-9422-79ebce22a018",
+  "files": [],
+  "subMetas": {
+    "f0d37": {
+      "importer": "gltf-mesh",
+      "uuid": "6e6b9e4f-29c4-4bc6-9422-79ebce22a018@f0d37",
+      "displayName": "",
+      "id": "f0d37",
+      "name": "man-pedestrian-rival.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 494
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "6e6b9e4f-29c4-4bc6-9422-79ebce22a018@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fa913": {
+      "importer": "gltf-scene",
+      "uuid": "6e6b9e4f-29c4-4bc6-9422-79ebce22a018@fa913",
+      "displayName": "",
+      "id": "fa913",
+      "name": "man-pedestrian-rival.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6e6b9e4f-29c4-4bc6-9422-79ebce22a018@f0d37"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6e6b9e4f-29c4-4bc6-9422-79ebce22a018@ccd45"
+      ],
+      "scenes": [
+        "6e6b9e4f-29c4-4bc6-9422-79ebce22a018@fa913"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2c453ed3-7c6f-4b82-a157-9cd57a419583",
+  "files": [],
+  "subMetas": {
+    "d1d0a": {
+      "importer": "gltf-mesh",
+      "uuid": "2c453ed3-7c6f-4b82-a157-9cd57a419583@d1d0a",
+      "displayName": "",
+      "id": "d1d0a",
+      "name": "hexagon-land.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 377
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2c453ed3-7c6f-4b82-a157-9cd57a419583@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3b680": {
+      "importer": "gltf-scene",
+      "uuid": "2c453ed3-7c6f-4b82-a157-9cd57a419583@3b680",
+      "displayName": "",
+      "id": "3b680",
+      "name": "hexagon-land.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2c453ed3-7c6f-4b82-a157-9cd57a419583@d1d0a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2c453ed3-7c6f-4b82-a157-9cd57a419583@ccd45"
+      ],
+      "scenes": [
+        "2c453ed3-7c6f-4b82-a157-9cd57a419583@3b680"
+      ]
+    }
+  }
+}

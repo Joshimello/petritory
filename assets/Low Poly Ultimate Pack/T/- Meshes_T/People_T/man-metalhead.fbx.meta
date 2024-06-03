@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "53100b00-af58-4079-933f-f2bfa9eb0a9c",
+  "files": [],
+  "subMetas": {
+    "69840": {
+      "importer": "gltf-scene",
+      "uuid": "53100b00-af58-4079-933f-f2bfa9eb0a9c@69840",
+      "displayName": "",
+      "id": "69840",
+      "name": "man-metalhead.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "78bb4": {
+      "importer": "gltf-mesh",
+      "uuid": "53100b00-af58-4079-933f-f2bfa9eb0a9c@78bb4",
+      "displayName": "",
+      "id": "78bb4",
+      "name": "man-metalhead.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 552
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "53100b00-af58-4079-933f-f2bfa9eb0a9c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "53100b00-af58-4079-933f-f2bfa9eb0a9c@78bb4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "53100b00-af58-4079-933f-f2bfa9eb0a9c@ccd45"
+      ],
+      "scenes": [
+        "53100b00-af58-4079-933f-f2bfa9eb0a9c@69840"
+      ]
+    }
+  }
+}

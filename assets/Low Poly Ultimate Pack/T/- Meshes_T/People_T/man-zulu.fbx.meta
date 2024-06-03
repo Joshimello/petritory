@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "da8eb259-81d8-49bb-93cb-c643bf8d7304",
+  "files": [],
+  "subMetas": {
+    "fb4e4": {
+      "importer": "gltf-mesh",
+      "uuid": "da8eb259-81d8-49bb-93cb-c643bf8d7304@fb4e4",
+      "displayName": "",
+      "id": "fb4e4",
+      "name": "man-zulu.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 500
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "da8eb259-81d8-49bb-93cb-c643bf8d7304@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "97a72": {
+      "importer": "gltf-scene",
+      "uuid": "da8eb259-81d8-49bb-93cb-c643bf8d7304@97a72",
+      "displayName": "",
+      "id": "97a72",
+      "name": "man-zulu.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "da8eb259-81d8-49bb-93cb-c643bf8d7304@fb4e4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "da8eb259-81d8-49bb-93cb-c643bf8d7304@ccd45"
+      ],
+      "scenes": [
+        "da8eb259-81d8-49bb-93cb-c643bf8d7304@97a72"
+      ]
+    }
+  }
+}

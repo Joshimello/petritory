@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ddd5a0ee-dcac-4a49-8e82-46562cc25336",
+  "files": [],
+  "subMetas": {
+    "164a0": {
+      "importer": "gltf-mesh",
+      "uuid": "ddd5a0ee-dcac-4a49-8e82-46562cc25336@164a0",
+      "displayName": "",
+      "id": "164a0",
+      "name": "rice-box.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 56
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ddd5a0ee-dcac-4a49-8e82-46562cc25336@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1c058": {
+      "importer": "gltf-scene",
+      "uuid": "ddd5a0ee-dcac-4a49-8e82-46562cc25336@1c058",
+      "displayName": "",
+      "id": "1c058",
+      "name": "rice-box.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ddd5a0ee-dcac-4a49-8e82-46562cc25336@164a0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ddd5a0ee-dcac-4a49-8e82-46562cc25336@ccd45"
+      ],
+      "scenes": [
+        "ddd5a0ee-dcac-4a49-8e82-46562cc25336@1c058"
+      ]
+    }
+  }
+}

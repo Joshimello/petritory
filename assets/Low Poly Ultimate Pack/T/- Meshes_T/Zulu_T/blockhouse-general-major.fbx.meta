@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "383b8771-3ab1-4817-b389-4b9ba1fcfcfa",
+  "files": [],
+  "subMetas": {
+    "edf3a": {
+      "importer": "gltf-mesh",
+      "uuid": "383b8771-3ab1-4817-b389-4b9ba1fcfcfa@edf3a",
+      "displayName": "",
+      "id": "edf3a",
+      "name": "blockhouse-general-major.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2852
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "383b8771-3ab1-4817-b389-4b9ba1fcfcfa@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a26fd": {
+      "importer": "gltf-scene",
+      "uuid": "383b8771-3ab1-4817-b389-4b9ba1fcfcfa@a26fd",
+      "displayName": "",
+      "id": "a26fd",
+      "name": "blockhouse-general-major.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "383b8771-3ab1-4817-b389-4b9ba1fcfcfa@edf3a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "383b8771-3ab1-4817-b389-4b9ba1fcfcfa@ccd45"
+      ],
+      "scenes": [
+        "383b8771-3ab1-4817-b389-4b9ba1fcfcfa@a26fd"
+      ]
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3916128c-96a4-4395-8940-1052aea2ef9c",
+  "files": [],
+  "subMetas": {
+    "7e2c0": {
+      "importer": "gltf-mesh",
+      "uuid": "3916128c-96a4-4395-8940-1052aea2ef9c@7e2c0",
+      "displayName": "",
+      "id": "7e2c0",
+      "name": "man-monk_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 488
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "3916128c-96a4-4395-8940-1052aea2ef9c@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "3916128c-96a4-4395-8940-1052aea2ef9c@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "3916128c-96a4-4395-8940-1052aea2ef9c@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "3916128c-96a4-4395-8940-1052aea2ef9c@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "3916128c-96a4-4395-8940-1052aea2ef9c@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e4244": {
+      "importer": "gltf-scene",
+      "uuid": "3916128c-96a4-4395-8940-1052aea2ef9c@e4244",
+      "displayName": "",
+      "id": "e4244",
+      "name": "man-monk_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3916128c-96a4-4395-8940-1052aea2ef9c@7e2c0"
+      ],
+      "skeletons": [
+        "3916128c-96a4-4395-8940-1052aea2ef9c@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "3916128c-96a4-4395-8940-1052aea2ef9c@4276f",
+        "3916128c-96a4-4395-8940-1052aea2ef9c@d8a54",
+        "3916128c-96a4-4395-8940-1052aea2ef9c@7564b",
+        "3916128c-96a4-4395-8940-1052aea2ef9c@70f6b"
+      ],
+      "scenes": [
+        "3916128c-96a4-4395-8940-1052aea2ef9c@e4244"
+      ]
+    }
+  }
+}

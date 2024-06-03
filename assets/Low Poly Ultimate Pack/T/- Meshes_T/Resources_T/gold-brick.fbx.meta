@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6329bd1d-574e-481c-b95e-0c5ac2c8d1fe",
+  "files": [],
+  "subMetas": {
+    "65663": {
+      "importer": "gltf-scene",
+      "uuid": "6329bd1d-574e-481c-b95e-0c5ac2c8d1fe@65663",
+      "displayName": "",
+      "id": "65663",
+      "name": "gold-brick.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a1c3d": {
+      "importer": "gltf-mesh",
+      "uuid": "6329bd1d-574e-481c-b95e-0c5ac2c8d1fe@a1c3d",
+      "displayName": "",
+      "id": "a1c3d",
+      "name": "gold-brick.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 60
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "6329bd1d-574e-481c-b95e-0c5ac2c8d1fe@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6329bd1d-574e-481c-b95e-0c5ac2c8d1fe@a1c3d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6329bd1d-574e-481c-b95e-0c5ac2c8d1fe@ccd45"
+      ],
+      "scenes": [
+        "6329bd1d-574e-481c-b95e-0c5ac2c8d1fe@65663"
+      ]
+    }
+  }
+}

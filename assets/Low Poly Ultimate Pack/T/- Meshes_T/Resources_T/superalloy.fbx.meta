@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "611882cc-5784-4bad-b8e7-4aa30f515d4e",
+  "files": [],
+  "subMetas": {
+    "60ab4": {
+      "importer": "gltf-mesh",
+      "uuid": "611882cc-5784-4bad-b8e7-4aa30f515d4e@60ab4",
+      "displayName": "",
+      "id": "60ab4",
+      "name": "superalloy.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "611882cc-5784-4bad-b8e7-4aa30f515d4e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0561a": {
+      "importer": "gltf-scene",
+      "uuid": "611882cc-5784-4bad-b8e7-4aa30f515d4e@0561a",
+      "displayName": "",
+      "id": "0561a",
+      "name": "superalloy.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "611882cc-5784-4bad-b8e7-4aa30f515d4e@60ab4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "611882cc-5784-4bad-b8e7-4aa30f515d4e@ccd45"
+      ],
+      "scenes": [
+        "611882cc-5784-4bad-b8e7-4aa30f515d4e@0561a"
+      ]
+    }
+  }
+}

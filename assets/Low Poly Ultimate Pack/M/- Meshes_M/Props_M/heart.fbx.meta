@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3800657b-0e19-4c02-919b-43de15523715",
+  "files": [],
+  "subMetas": {
+    "60206": {
+      "importer": "gltf-scene",
+      "uuid": "3800657b-0e19-4c02-919b-43de15523715@60206",
+      "displayName": "",
+      "id": "60206",
+      "name": "heart.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a6645": {
+      "importer": "gltf-mesh",
+      "uuid": "3800657b-0e19-4c02-919b-43de15523715@a6645",
+      "displayName": "",
+      "id": "a6645",
+      "name": "heart.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 100
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "3800657b-0e19-4c02-919b-43de15523715@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3800657b-0e19-4c02-919b-43de15523715@a6645"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3800657b-0e19-4c02-919b-43de15523715@1a94b"
+      ],
+      "scenes": [
+        "3800657b-0e19-4c02-919b-43de15523715@60206"
+      ]
+    }
+  }
+}

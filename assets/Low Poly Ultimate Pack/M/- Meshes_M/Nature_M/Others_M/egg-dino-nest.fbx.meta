@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2aa22475-15c7-4763-8e82-3598d060a1a5",
+  "files": [],
+  "subMetas": {
+    "41870": {
+      "importer": "gltf-mesh",
+      "uuid": "2aa22475-15c7-4763-8e82-3598d060a1a5@41870",
+      "displayName": "",
+      "id": "41870",
+      "name": "egg-dino-nest.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 764
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "2aa22475-15c7-4763-8e82-3598d060a1a5@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "2aa22475-15c7-4763-8e82-3598d060a1a5@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "2aa22475-15c7-4763-8e82-3598d060a1a5@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "2aa22475-15c7-4763-8e82-3598d060a1a5@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7df8b": {
+      "importer": "gltf-scene",
+      "uuid": "2aa22475-15c7-4763-8e82-3598d060a1a5@7df8b",
+      "displayName": "",
+      "id": "7df8b",
+      "name": "egg-dino-nest.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2aa22475-15c7-4763-8e82-3598d060a1a5@41870"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2aa22475-15c7-4763-8e82-3598d060a1a5@e79de",
+        "2aa22475-15c7-4763-8e82-3598d060a1a5@d8a54",
+        "2aa22475-15c7-4763-8e82-3598d060a1a5@70f6b",
+        "2aa22475-15c7-4763-8e82-3598d060a1a5@7441f"
+      ],
+      "scenes": [
+        "2aa22475-15c7-4763-8e82-3598d060a1a5@7df8b"
+      ]
+    }
+  }
+}

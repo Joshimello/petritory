@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "696ff509-7041-4ed1-b99d-b62391767ee3",
+  "files": [],
+  "subMetas": {
+    "2645c": {
+      "importer": "gltf-mesh",
+      "uuid": "696ff509-7041-4ed1-b99d-b62391767ee3@2645c",
+      "displayName": "",
+      "id": "2645c",
+      "name": "bridge-road-curve.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 304
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "696ff509-7041-4ed1-b99d-b62391767ee3@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a01ca": {
+      "importer": "gltf-scene",
+      "uuid": "696ff509-7041-4ed1-b99d-b62391767ee3@a01ca",
+      "displayName": "",
+      "id": "a01ca",
+      "name": "bridge-road-curve.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "696ff509-7041-4ed1-b99d-b62391767ee3@2645c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "696ff509-7041-4ed1-b99d-b62391767ee3@ccd45"
+      ],
+      "scenes": [
+        "696ff509-7041-4ed1-b99d-b62391767ee3@a01ca"
+      ]
+    }
+  }
+}

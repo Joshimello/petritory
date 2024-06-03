@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e3869731-0ae8-4177-87dd-3e99f7e7fb6f",
+  "files": [],
+  "subMetas": {
+    "170e2": {
+      "importer": "gltf-mesh",
+      "uuid": "e3869731-0ae8-4177-87dd-3e99f7e7fb6f@170e2",
+      "displayName": "",
+      "id": "170e2",
+      "name": "snowflake.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 178
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5344a": {
+      "importer": "gltf-material",
+      "uuid": "e3869731-0ae8-4177-87dd-3e99f7e7fb6f@5344a",
+      "displayName": "",
+      "id": "5344a",
+      "name": "47 BLUE-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cdd2a": {
+      "importer": "gltf-scene",
+      "uuid": "e3869731-0ae8-4177-87dd-3e99f7e7fb6f@cdd2a",
+      "displayName": "",
+      "id": "cdd2a",
+      "name": "snowflake.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e3869731-0ae8-4177-87dd-3e99f7e7fb6f@170e2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e3869731-0ae8-4177-87dd-3e99f7e7fb6f@5344a"
+      ],
+      "scenes": [
+        "e3869731-0ae8-4177-87dd-3e99f7e7fb6f@cdd2a"
+      ]
+    }
+  }
+}

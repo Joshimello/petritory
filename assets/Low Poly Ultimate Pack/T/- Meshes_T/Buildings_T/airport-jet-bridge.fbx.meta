@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "aee5d2a2-ff59-405e-aa98-77b9435a1411",
+  "files": [],
+  "subMetas": {
+    "8ebec": {
+      "importer": "gltf-mesh",
+      "uuid": "aee5d2a2-ff59-405e-aa98-77b9435a1411@8ebec",
+      "displayName": "",
+      "id": "8ebec",
+      "name": "airport-jet-bridge.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 696
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "aee5d2a2-ff59-405e-aa98-77b9435a1411@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f57de": {
+      "importer": "gltf-scene",
+      "uuid": "aee5d2a2-ff59-405e-aa98-77b9435a1411@f57de",
+      "displayName": "",
+      "id": "f57de",
+      "name": "airport-jet-bridge.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "aee5d2a2-ff59-405e-aa98-77b9435a1411@8ebec"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "aee5d2a2-ff59-405e-aa98-77b9435a1411@ccd45"
+      ],
+      "scenes": [
+        "aee5d2a2-ff59-405e-aa98-77b9435a1411@f57de"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c94915c4-aa22-4c62-8efd-0fa23b165450",
+  "files": [],
+  "subMetas": {
+    "52991": {
+      "importer": "gltf-scene",
+      "uuid": "c94915c4-aa22-4c62-8efd-0fa23b165450@52991",
+      "displayName": "",
+      "id": "52991",
+      "name": "scifi-wall-corridor.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7aa19": {
+      "importer": "gltf-mesh",
+      "uuid": "c94915c4-aa22-4c62-8efd-0fa23b165450@7aa19",
+      "displayName": "",
+      "id": "7aa19",
+      "name": "scifi-wall-corridor.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "c94915c4-aa22-4c62-8efd-0fa23b165450@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c94915c4-aa22-4c62-8efd-0fa23b165450@7aa19"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c94915c4-aa22-4c62-8efd-0fa23b165450@e3080"
+      ],
+      "scenes": [
+        "c94915c4-aa22-4c62-8efd-0fa23b165450@52991"
+      ]
+    }
+  }
+}

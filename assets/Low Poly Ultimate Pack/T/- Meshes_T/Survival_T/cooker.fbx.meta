@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a4d28d03-3682-407f-9aa6-b93fa56978cd",
+  "files": [],
+  "subMetas": {
+    "e3071": {
+      "importer": "gltf-mesh",
+      "uuid": "a4d28d03-3682-407f-9aa6-b93fa56978cd@e3071",
+      "displayName": "",
+      "id": "e3071",
+      "name": "cooker.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 228
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a4d28d03-3682-407f-9aa6-b93fa56978cd@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a7a19": {
+      "importer": "gltf-scene",
+      "uuid": "a4d28d03-3682-407f-9aa6-b93fa56978cd@a7a19",
+      "displayName": "",
+      "id": "a7a19",
+      "name": "cooker.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a4d28d03-3682-407f-9aa6-b93fa56978cd@e3071"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a4d28d03-3682-407f-9aa6-b93fa56978cd@ccd45"
+      ],
+      "scenes": [
+        "a4d28d03-3682-407f-9aa6-b93fa56978cd@a7a19"
+      ]
+    }
+  }
+}

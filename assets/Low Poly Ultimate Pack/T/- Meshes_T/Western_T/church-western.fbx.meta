@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "23573071-3700-44c5-942a-8ec9a19a7f37",
+  "files": [],
+  "subMetas": {
+    "0d261": {
+      "importer": "gltf-mesh",
+      "uuid": "23573071-3700-44c5-942a-8ec9a19a7f37@0d261",
+      "displayName": "",
+      "id": "0d261",
+      "name": "church-western.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1040
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "23573071-3700-44c5-942a-8ec9a19a7f37@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4b5da": {
+      "importer": "gltf-scene",
+      "uuid": "23573071-3700-44c5-942a-8ec9a19a7f37@4b5da",
+      "displayName": "",
+      "id": "4b5da",
+      "name": "church-western.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "23573071-3700-44c5-942a-8ec9a19a7f37@0d261"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "23573071-3700-44c5-942a-8ec9a19a7f37@ccd45"
+      ],
+      "scenes": [
+        "23573071-3700-44c5-942a-8ec9a19a7f37@4b5da"
+      ]
+    }
+  }
+}

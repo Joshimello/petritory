@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "615b6044-94da-4fbf-b2bb-c9b30c127c0b",
+  "files": [],
+  "subMetas": {
+    "a597e": {
+      "importer": "gltf-mesh",
+      "uuid": "615b6044-94da-4fbf-b2bb-c9b30c127c0b@a597e",
+      "displayName": "",
+      "id": "a597e",
+      "name": "scifi-pillar-light.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "615b6044-94da-4fbf-b2bb-c9b30c127c0b@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dffd5": {
+      "importer": "gltf-material",
+      "uuid": "615b6044-94da-4fbf-b2bb-c9b30c127c0b@dffd5",
+      "displayName": "",
+      "id": "dffd5",
+      "name": "54 EMISSION-BLUE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bbdb5": {
+      "importer": "gltf-scene",
+      "uuid": "615b6044-94da-4fbf-b2bb-c9b30c127c0b@bbdb5",
+      "displayName": "",
+      "id": "bbdb5",
+      "name": "scifi-pillar-light.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "615b6044-94da-4fbf-b2bb-c9b30c127c0b@a597e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "615b6044-94da-4fbf-b2bb-c9b30c127c0b@e3080",
+        "615b6044-94da-4fbf-b2bb-c9b30c127c0b@dffd5"
+      ],
+      "scenes": [
+        "615b6044-94da-4fbf-b2bb-c9b30c127c0b@bbdb5"
+      ]
+    }
+  }
+}

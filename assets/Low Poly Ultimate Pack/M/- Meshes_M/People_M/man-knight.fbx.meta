@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5d51a8e1-fc5d-4788-9b2a-3b494666fcee",
+  "files": [],
+  "subMetas": {
+    "d7846": {
+      "importer": "gltf-mesh",
+      "uuid": "5d51a8e1-fc5d-4788-9b2a-3b494666fcee@d7846",
+      "displayName": "",
+      "id": "d7846",
+      "name": "man-knight.004.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 432
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "5d51a8e1-fc5d-4788-9b2a-3b494666fcee@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6c9bf": {
+      "importer": "gltf-scene",
+      "uuid": "5d51a8e1-fc5d-4788-9b2a-3b494666fcee@6c9bf",
+      "displayName": "",
+      "id": "6c9bf",
+      "name": "man-knight.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5d51a8e1-fc5d-4788-9b2a-3b494666fcee@d7846"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5d51a8e1-fc5d-4788-9b2a-3b494666fcee@e3080"
+      ],
+      "scenes": [
+        "5d51a8e1-fc5d-4788-9b2a-3b494666fcee@6c9bf"
+      ]
+    }
+  }
+}

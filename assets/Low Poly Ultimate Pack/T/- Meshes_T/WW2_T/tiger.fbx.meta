@@ -1,0 +1,343 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a",
+  "files": [],
+  "subMetas": {
+    "9aec9": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@9aec9",
+      "displayName": "",
+      "id": "9aec9",
+      "name": "tiger-body.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 268
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "988a5": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@988a5",
+      "displayName": "",
+      "id": "988a5",
+      "name": "tiger-wheel10.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dbe98": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@dbe98",
+      "displayName": "",
+      "id": "dbe98",
+      "name": "tiger-wheel1.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "911ce": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@911ce",
+      "displayName": "",
+      "id": "911ce",
+      "name": "tiger-wheel2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55aa2": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@55aa2",
+      "displayName": "",
+      "id": "55aa2",
+      "name": "tiger-wheel3.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45c33": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@45c33",
+      "displayName": "",
+      "id": "45c33",
+      "name": "tiger-wheel4.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "82c64": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@82c64",
+      "displayName": "",
+      "id": "82c64",
+      "name": "tiger-wheel5.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a24e2": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@a24e2",
+      "displayName": "",
+      "id": "a24e2",
+      "name": "tiger-wheel6.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f025": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@9f025",
+      "displayName": "",
+      "id": "9f025",
+      "name": "tiger-wheel7.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fcdbe": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@fcdbe",
+      "displayName": "",
+      "id": "fcdbe",
+      "name": "tiger-wheel8.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3347a": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@3347a",
+      "displayName": "",
+      "id": "3347a",
+      "name": "tiger-wheel9.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9b03": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@f9b03",
+      "displayName": "",
+      "id": "f9b03",
+      "name": "tiger-belt.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ce4c": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@7ce4c",
+      "displayName": "",
+      "id": "7ce4c",
+      "name": "tiger-head.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 150
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f48b3": {
+      "importer": "gltf-mesh",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@f48b3",
+      "displayName": "",
+      "id": "f48b3",
+      "name": "tiger-cannon.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 232
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f2dfc": {
+      "importer": "gltf-scene",
+      "uuid": "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@f2dfc",
+      "displayName": "",
+      "id": "f2dfc",
+      "name": "tiger.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@9aec9",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@988a5",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@dbe98",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@911ce",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@55aa2",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@45c33",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@82c64",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@a24e2",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@9f025",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@fcdbe",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@3347a",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@f9b03",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@7ce4c",
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@f48b3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@ccd45"
+      ],
+      "scenes": [
+        "f7ebef8d-5ba5-466f-8b39-ed966861bf4a@f2dfc"
+      ]
+    }
+  }
+}

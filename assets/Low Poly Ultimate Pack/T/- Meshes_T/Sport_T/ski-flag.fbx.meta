@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "24e3ae8d-1dd8-48c1-8c04-27386a358760",
+  "files": [],
+  "subMetas": {
+    "343fe": {
+      "importer": "gltf-mesh",
+      "uuid": "24e3ae8d-1dd8-48c1-8c04-27386a358760@343fe",
+      "displayName": "",
+      "id": "343fe",
+      "name": "ski-flag.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "24e3ae8d-1dd8-48c1-8c04-27386a358760@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "838d0": {
+      "importer": "gltf-scene",
+      "uuid": "24e3ae8d-1dd8-48c1-8c04-27386a358760@838d0",
+      "displayName": "",
+      "id": "838d0",
+      "name": "ski-flag.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "24e3ae8d-1dd8-48c1-8c04-27386a358760@343fe"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "24e3ae8d-1dd8-48c1-8c04-27386a358760@ccd45"
+      ],
+      "scenes": [
+        "24e3ae8d-1dd8-48c1-8c04-27386a358760@838d0"
+      ]
+    }
+  }
+}

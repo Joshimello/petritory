@@ -1,0 +1,134 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "23ee05a0-635f-47fd-80cb-fbcacd389b04",
+  "files": [],
+  "subMetas": {
+    "e3382": {
+      "importer": "gltf-mesh",
+      "uuid": "23ee05a0-635f-47fd-80cb-fbcacd389b04@e3382",
+      "displayName": "",
+      "id": "e3382",
+      "name": "windmill-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "23cb1": {
+      "importer": "gltf-mesh",
+      "uuid": "23ee05a0-635f-47fd-80cb-fbcacd389b04@23cb1",
+      "displayName": "",
+      "id": "23cb1",
+      "name": "windmill-head.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "16bca": {
+      "importer": "gltf-mesh",
+      "uuid": "23ee05a0-635f-47fd-80cb-fbcacd389b04@16bca",
+      "displayName": "",
+      "id": "16bca",
+      "name": "windmill-propeller.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 54
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "23ee05a0-635f-47fd-80cb-fbcacd389b04@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "96c6b": {
+      "importer": "gltf-scene",
+      "uuid": "23ee05a0-635f-47fd-80cb-fbcacd389b04@96c6b",
+      "displayName": "",
+      "id": "96c6b",
+      "name": "windmill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "23ee05a0-635f-47fd-80cb-fbcacd389b04@e3382",
+        "23ee05a0-635f-47fd-80cb-fbcacd389b04@23cb1",
+        "23ee05a0-635f-47fd-80cb-fbcacd389b04@16bca"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "23ee05a0-635f-47fd-80cb-fbcacd389b04@ccd45"
+      ],
+      "scenes": [
+        "23ee05a0-635f-47fd-80cb-fbcacd389b04@96c6b"
+      ]
+    }
+  }
+}

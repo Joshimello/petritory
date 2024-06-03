@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ad5e97e3-f3cc-467e-b27d-3e84e45846c8",
+  "files": [],
+  "subMetas": {
+    "f608b": {
+      "importer": "gltf-mesh",
+      "uuid": "ad5e97e3-f3cc-467e-b27d-3e84e45846c8@f608b",
+      "displayName": "",
+      "id": "f608b",
+      "name": "nuclear-power-plant.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 6101
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ad5e97e3-f3cc-467e-b27d-3e84e45846c8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "650cd": {
+      "importer": "gltf-scene",
+      "uuid": "ad5e97e3-f3cc-467e-b27d-3e84e45846c8@650cd",
+      "displayName": "",
+      "id": "650cd",
+      "name": "nuclear-power-plant.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ad5e97e3-f3cc-467e-b27d-3e84e45846c8@f608b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ad5e97e3-f3cc-467e-b27d-3e84e45846c8@ccd45"
+      ],
+      "scenes": [
+        "ad5e97e3-f3cc-467e-b27d-3e84e45846c8@650cd"
+      ]
+    }
+  }
+}

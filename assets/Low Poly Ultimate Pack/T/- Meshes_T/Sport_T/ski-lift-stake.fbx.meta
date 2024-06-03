@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a2beda17-b3f1-434e-bfda-d4199b4e07a6",
+  "files": [],
+  "subMetas": {
+    "84aba": {
+      "importer": "gltf-mesh",
+      "uuid": "a2beda17-b3f1-434e-bfda-d4199b4e07a6@84aba",
+      "displayName": "",
+      "id": "84aba",
+      "name": "ski-lift-stake.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 840
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a2beda17-b3f1-434e-bfda-d4199b4e07a6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "513cd": {
+      "importer": "gltf-scene",
+      "uuid": "a2beda17-b3f1-434e-bfda-d4199b4e07a6@513cd",
+      "displayName": "",
+      "id": "513cd",
+      "name": "ski-lift-stake.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a2beda17-b3f1-434e-bfda-d4199b4e07a6@84aba"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a2beda17-b3f1-434e-bfda-d4199b4e07a6@ccd45"
+      ],
+      "scenes": [
+        "a2beda17-b3f1-434e-bfda-d4199b4e07a6@513cd"
+      ]
+    }
+  }
+}

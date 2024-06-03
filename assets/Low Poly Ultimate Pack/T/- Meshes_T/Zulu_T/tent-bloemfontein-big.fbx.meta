@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bc458001-e653-4d70-83c7-c58b3de20ca1",
+  "files": [],
+  "subMetas": {
+    "f7753": {
+      "importer": "gltf-mesh",
+      "uuid": "bc458001-e653-4d70-83c7-c58b3de20ca1@f7753",
+      "displayName": "",
+      "id": "f7753",
+      "name": "tent-bloemfontein-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 169
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bc458001-e653-4d70-83c7-c58b3de20ca1@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "31ef9": {
+      "importer": "gltf-scene",
+      "uuid": "bc458001-e653-4d70-83c7-c58b3de20ca1@31ef9",
+      "displayName": "",
+      "id": "31ef9",
+      "name": "tent-bloemfontein-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bc458001-e653-4d70-83c7-c58b3de20ca1@f7753"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bc458001-e653-4d70-83c7-c58b3de20ca1@ccd45"
+      ],
+      "scenes": [
+        "bc458001-e653-4d70-83c7-c58b3de20ca1@31ef9"
+      ]
+    }
+  }
+}

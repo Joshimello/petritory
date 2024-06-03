@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e8f2e44c-ef5c-4ca8-9c32-6ba62896f5d6",
+  "files": [],
+  "subMetas": {
+    "aeaac": {
+      "importer": "gltf-mesh",
+      "uuid": "e8f2e44c-ef5c-4ca8-9c32-6ba62896f5d6@aeaac",
+      "displayName": "",
+      "id": "aeaac",
+      "name": "Circle.002.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e8f2e44c-ef5c-4ca8-9c32-6ba62896f5d6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e0ca": {
+      "importer": "gltf-scene",
+      "uuid": "e8f2e44c-ef5c-4ca8-9c32-6ba62896f5d6@3e0ca",
+      "displayName": "",
+      "id": "3e0ca",
+      "name": "cheese-slice.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e8f2e44c-ef5c-4ca8-9c32-6ba62896f5d6@aeaac"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e8f2e44c-ef5c-4ca8-9c32-6ba62896f5d6@ccd45"
+      ],
+      "scenes": [
+        "e8f2e44c-ef5c-4ca8-9c32-6ba62896f5d6@3e0ca"
+      ]
+    }
+  }
+}

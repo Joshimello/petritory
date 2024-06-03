@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e1659ccb-ec60-4582-be43-20bce17b3bb7",
+  "files": [],
+  "subMetas": {
+    "3903a": {
+      "importer": "gltf-mesh",
+      "uuid": "e1659ccb-ec60-4582-be43-20bce17b3bb7@3903a",
+      "displayName": "",
+      "id": "3903a",
+      "name": "man-knight-soldier.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 599
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "e1659ccb-ec60-4582-be43-20bce17b3bb7@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "e1659ccb-ec60-4582-be43-20bce17b3bb7@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "e1659ccb-ec60-4582-be43-20bce17b3bb7@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "e1659ccb-ec60-4582-be43-20bce17b3bb7@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5efe3": {
+      "importer": "gltf-scene",
+      "uuid": "e1659ccb-ec60-4582-be43-20bce17b3bb7@5efe3",
+      "displayName": "",
+      "id": "5efe3",
+      "name": "man-knight-soldier.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e1659ccb-ec60-4582-be43-20bce17b3bb7@3903a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e1659ccb-ec60-4582-be43-20bce17b3bb7@e3080",
+        "e1659ccb-ec60-4582-be43-20bce17b3bb7@1a94b",
+        "e1659ccb-ec60-4582-be43-20bce17b3bb7@2cb9c",
+        "e1659ccb-ec60-4582-be43-20bce17b3bb7@a33b3"
+      ],
+      "scenes": [
+        "e1659ccb-ec60-4582-be43-20bce17b3bb7@5efe3"
+      ]
+    }
+  }
+}

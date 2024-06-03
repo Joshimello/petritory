@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6bb2131c-69e1-4d82-84f3-65f313893753",
+  "files": [],
+  "subMetas": {
+    "672d1": {
+      "importer": "gltf-mesh",
+      "uuid": "6bb2131c-69e1-4d82-84f3-65f313893753@672d1",
+      "displayName": "",
+      "id": "672d1",
+      "name": "gingerbread-man.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 450
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "6bb2131c-69e1-4d82-84f3-65f313893753@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bbcd6": {
+      "importer": "gltf-scene",
+      "uuid": "6bb2131c-69e1-4d82-84f3-65f313893753@bbcd6",
+      "displayName": "",
+      "id": "bbcd6",
+      "name": "gingerbread-man.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6bb2131c-69e1-4d82-84f3-65f313893753@672d1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6bb2131c-69e1-4d82-84f3-65f313893753@ccd45"
+      ],
+      "scenes": [
+        "6bb2131c-69e1-4d82-84f3-65f313893753@bbcd6"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "98390ad0-526b-4e88-9041-218fff2e5023",
+  "files": [],
+  "subMetas": {
+    "4c015": {
+      "importer": "gltf-mesh",
+      "uuid": "98390ad0-526b-4e88-9041-218fff2e5023@4c015",
+      "displayName": "",
+      "id": "4c015",
+      "name": "fence-vineyard.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 214
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "98390ad0-526b-4e88-9041-218fff2e5023@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ada81": {
+      "importer": "gltf-scene",
+      "uuid": "98390ad0-526b-4e88-9041-218fff2e5023@ada81",
+      "displayName": "",
+      "id": "ada81",
+      "name": "fence-vineyard.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "98390ad0-526b-4e88-9041-218fff2e5023@4c015"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "98390ad0-526b-4e88-9041-218fff2e5023@ccd45"
+      ],
+      "scenes": [
+        "98390ad0-526b-4e88-9041-218fff2e5023@ada81"
+      ]
+    }
+  }
+}

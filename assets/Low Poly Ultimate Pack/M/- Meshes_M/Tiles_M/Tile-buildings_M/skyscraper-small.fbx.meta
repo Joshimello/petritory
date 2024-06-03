@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d482638e-ba80-41b4-8830-6edbcbbd80ce",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "d482638e-ba80-41b4-8830-6edbcbbd80ce@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cf369": {
+      "importer": "gltf-mesh",
+      "uuid": "d482638e-ba80-41b4-8830-6edbcbbd80ce@cf369",
+      "displayName": "",
+      "id": "cf369",
+      "name": "skyscraper-small.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "d482638e-ba80-41b4-8830-6edbcbbd80ce@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "d482638e-ba80-41b4-8830-6edbcbbd80ce@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "d482638e-ba80-41b4-8830-6edbcbbd80ce@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "d482638e-ba80-41b4-8830-6edbcbbd80ce@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4eef3": {
+      "importer": "gltf-scene",
+      "uuid": "d482638e-ba80-41b4-8830-6edbcbbd80ce@4eef3",
+      "displayName": "",
+      "id": "4eef3",
+      "name": "skyscraper-small.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d482638e-ba80-41b4-8830-6edbcbbd80ce@cf369"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d482638e-ba80-41b4-8830-6edbcbbd80ce@ee087",
+        "d482638e-ba80-41b4-8830-6edbcbbd80ce@c9bdb",
+        "d482638e-ba80-41b4-8830-6edbcbbd80ce@d8a54",
+        "d482638e-ba80-41b4-8830-6edbcbbd80ce@b3d93",
+        "d482638e-ba80-41b4-8830-6edbcbbd80ce@17976"
+      ],
+      "scenes": [
+        "d482638e-ba80-41b4-8830-6edbcbbd80ce@4eef3"
+      ]
+    }
+  }
+}

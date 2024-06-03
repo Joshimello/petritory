@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "141f8bab-2f00-42dd-aaff-535d5d41f7c3",
+  "files": [],
+  "subMetas": {
+    "71e86": {
+      "importer": "gltf-mesh",
+      "uuid": "141f8bab-2f00-42dd-aaff-535d5d41f7c3@71e86",
+      "displayName": "",
+      "id": "71e86",
+      "name": "world-oasis.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 367
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "141f8bab-2f00-42dd-aaff-535d5d41f7c3@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6a372": {
+      "importer": "gltf-scene",
+      "uuid": "141f8bab-2f00-42dd-aaff-535d5d41f7c3@6a372",
+      "displayName": "",
+      "id": "6a372",
+      "name": "world-oasis.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "141f8bab-2f00-42dd-aaff-535d5d41f7c3@71e86"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "141f8bab-2f00-42dd-aaff-535d5d41f7c3@ccd45"
+      ],
+      "scenes": [
+        "141f8bab-2f00-42dd-aaff-535d5d41f7c3@6a372"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "64356406-e349-4433-89cc-321c8062b7ec",
+  "files": [],
+  "subMetas": {
+    "82f0a": {
+      "importer": "gltf-mesh",
+      "uuid": "64356406-e349-4433-89cc-321c8062b7ec@82f0a",
+      "displayName": "",
+      "id": "82f0a",
+      "name": "pumkin.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 334
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "64356406-e349-4433-89cc-321c8062b7ec@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2559a": {
+      "importer": "gltf-scene",
+      "uuid": "64356406-e349-4433-89cc-321c8062b7ec@2559a",
+      "displayName": "",
+      "id": "2559a",
+      "name": "pumkin.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "64356406-e349-4433-89cc-321c8062b7ec@82f0a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "64356406-e349-4433-89cc-321c8062b7ec@ccd45"
+      ],
+      "scenes": [
+        "64356406-e349-4433-89cc-321c8062b7ec@2559a"
+      ]
+    }
+  }
+}

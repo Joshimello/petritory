@@ -1,0 +1,183 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5",
+  "files": [],
+  "subMetas": {
+    "6276a": {
+      "importer": "gltf-mesh",
+      "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5@6276a",
+      "displayName": "",
+      "id": "6276a",
+      "name": "man-native-warrior_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 490
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6bc85": {
+      "importer": "gltf-material",
+      "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5@6bc85",
+      "displayName": "",
+      "id": "6bc85",
+      "name": "5 SKIN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d5d46": {
+      "importer": "gltf-scene",
+      "uuid": "918dd6d8-cd11-431f-b15e-0b6b11f996b5@d5d46",
+      "displayName": "",
+      "id": "d5d46",
+      "name": "man-native-warrior_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "918dd6d8-cd11-431f-b15e-0b6b11f996b5@6276a"
+      ],
+      "skeletons": [
+        "918dd6d8-cd11-431f-b15e-0b6b11f996b5@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "918dd6d8-cd11-431f-b15e-0b6b11f996b5@6bc85",
+        "918dd6d8-cd11-431f-b15e-0b6b11f996b5@1a94b",
+        "918dd6d8-cd11-431f-b15e-0b6b11f996b5@7564b",
+        "918dd6d8-cd11-431f-b15e-0b6b11f996b5@f542f",
+        "918dd6d8-cd11-431f-b15e-0b6b11f996b5@3759b"
+      ],
+      "scenes": [
+        "918dd6d8-cd11-431f-b15e-0b6b11f996b5@d5d46"
+      ]
+    }
+  }
+}

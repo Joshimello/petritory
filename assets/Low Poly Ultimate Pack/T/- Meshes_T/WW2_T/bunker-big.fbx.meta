@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c2326860-324b-4d2d-b892-1db7e3c87061",
+  "files": [],
+  "subMetas": {
+    "8eab4": {
+      "importer": "gltf-mesh",
+      "uuid": "c2326860-324b-4d2d-b892-1db7e3c87061@8eab4",
+      "displayName": "",
+      "id": "8eab4",
+      "name": "bunker-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 342
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c2326860-324b-4d2d-b892-1db7e3c87061@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03cd5": {
+      "importer": "gltf-scene",
+      "uuid": "c2326860-324b-4d2d-b892-1db7e3c87061@03cd5",
+      "displayName": "",
+      "id": "03cd5",
+      "name": "bunker-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c2326860-324b-4d2d-b892-1db7e3c87061@8eab4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c2326860-324b-4d2d-b892-1db7e3c87061@ccd45"
+      ],
+      "scenes": [
+        "c2326860-324b-4d2d-b892-1db7e3c87061@03cd5"
+      ]
+    }
+  }
+}

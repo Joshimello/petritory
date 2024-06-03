@@ -1,0 +1,166 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8f18460f-be28-4b32-ad15-acc34a7eb104",
+  "files": [],
+  "subMetas": {
+    "349f4": {
+      "importer": "gltf-mesh",
+      "uuid": "8f18460f-be28-4b32-ad15-acc34a7eb104@349f4",
+      "displayName": "",
+      "id": "349f4",
+      "name": "man-worker_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 430
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "8f18460f-be28-4b32-ad15-acc34a7eb104@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "8f18460f-be28-4b32-ad15-acc34a7eb104@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "8f18460f-be28-4b32-ad15-acc34a7eb104@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "8f18460f-be28-4b32-ad15-acc34a7eb104@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "8f18460f-be28-4b32-ad15-acc34a7eb104@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c054c": {
+      "importer": "gltf-scene",
+      "uuid": "8f18460f-be28-4b32-ad15-acc34a7eb104@c054c",
+      "displayName": "",
+      "id": "c054c",
+      "name": "man-worker_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8f18460f-be28-4b32-ad15-acc34a7eb104@349f4"
+      ],
+      "skeletons": [
+        "8f18460f-be28-4b32-ad15-acc34a7eb104@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "8f18460f-be28-4b32-ad15-acc34a7eb104@4276f",
+        "8f18460f-be28-4b32-ad15-acc34a7eb104@d8a54",
+        "8f18460f-be28-4b32-ad15-acc34a7eb104@f542f",
+        "8f18460f-be28-4b32-ad15-acc34a7eb104@e79de"
+      ],
+      "scenes": [
+        "8f18460f-be28-4b32-ad15-acc34a7eb104@c054c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "608b6feb-831d-4835-a163-6de759d289b9",
+  "files": [],
+  "subMetas": {
+    "76a10": {
+      "importer": "gltf-mesh",
+      "uuid": "608b6feb-831d-4835-a163-6de759d289b9@76a10",
+      "displayName": "",
+      "id": "76a10",
+      "name": "man-knight.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 432
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "608b6feb-831d-4835-a163-6de759d289b9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6c9bf": {
+      "importer": "gltf-scene",
+      "uuid": "608b6feb-831d-4835-a163-6de759d289b9@6c9bf",
+      "displayName": "",
+      "id": "6c9bf",
+      "name": "man-knight.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "608b6feb-831d-4835-a163-6de759d289b9@76a10"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "608b6feb-831d-4835-a163-6de759d289b9@ccd45"
+      ],
+      "scenes": [
+        "608b6feb-831d-4835-a163-6de759d289b9@6c9bf"
+      ]
+    }
+  }
+}

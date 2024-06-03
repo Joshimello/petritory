@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "61278d32-72c1-4641-be0f-430fe699ae8e",
+  "files": [],
+  "subMetas": {
+    "61606": {
+      "importer": "gltf-mesh",
+      "uuid": "61278d32-72c1-4641-be0f-430fe699ae8e@61606",
+      "displayName": "",
+      "id": "61606",
+      "name": "logs.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "61278d32-72c1-4641-be0f-430fe699ae8e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40fe7": {
+      "importer": "gltf-scene",
+      "uuid": "61278d32-72c1-4641-be0f-430fe699ae8e@40fe7",
+      "displayName": "",
+      "id": "40fe7",
+      "name": "logs.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "61278d32-72c1-4641-be0f-430fe699ae8e@61606"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "61278d32-72c1-4641-be0f-430fe699ae8e@ccd45"
+      ],
+      "scenes": [
+        "61278d32-72c1-4641-be0f-430fe699ae8e@40fe7"
+      ]
+    }
+  }
+}

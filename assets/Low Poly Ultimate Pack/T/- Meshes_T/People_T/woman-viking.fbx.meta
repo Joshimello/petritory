@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "37565659-a30b-4339-9f3f-b10c49892827",
+  "files": [],
+  "subMetas": {
+    "85272": {
+      "importer": "gltf-scene",
+      "uuid": "37565659-a30b-4339-9f3f-b10c49892827@85272",
+      "displayName": "",
+      "id": "85272",
+      "name": "woman-viking.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fb5b5": {
+      "importer": "gltf-mesh",
+      "uuid": "37565659-a30b-4339-9f3f-b10c49892827@fb5b5",
+      "displayName": "",
+      "id": "fb5b5",
+      "name": "woman-viking.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 538
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "37565659-a30b-4339-9f3f-b10c49892827@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "37565659-a30b-4339-9f3f-b10c49892827@fb5b5"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "37565659-a30b-4339-9f3f-b10c49892827@ccd45"
+      ],
+      "scenes": [
+        "37565659-a30b-4339-9f3f-b10c49892827@85272"
+      ]
+    }
+  }
+}

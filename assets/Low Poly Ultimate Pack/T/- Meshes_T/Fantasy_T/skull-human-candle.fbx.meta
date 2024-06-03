@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "577de9c3-5969-4260-8d1c-e61ef7a0e50e",
+  "files": [],
+  "subMetas": {
+    "71ff0": {
+      "importer": "gltf-mesh",
+      "uuid": "577de9c3-5969-4260-8d1c-e61ef7a0e50e@71ff0",
+      "displayName": "",
+      "id": "71ff0",
+      "name": "skull-human-candle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 215
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "577de9c3-5969-4260-8d1c-e61ef7a0e50e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3d30c": {
+      "importer": "gltf-scene",
+      "uuid": "577de9c3-5969-4260-8d1c-e61ef7a0e50e@3d30c",
+      "displayName": "",
+      "id": "3d30c",
+      "name": "skull-human-candle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "577de9c3-5969-4260-8d1c-e61ef7a0e50e@71ff0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "577de9c3-5969-4260-8d1c-e61ef7a0e50e@ccd45"
+      ],
+      "scenes": [
+        "577de9c3-5969-4260-8d1c-e61ef7a0e50e@3d30c"
+      ]
+    }
+  }
+}

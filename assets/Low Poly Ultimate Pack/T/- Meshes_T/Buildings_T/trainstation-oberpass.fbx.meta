@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "99efaaba-1cd9-40e9-98a6-796cff5e9f5d",
+  "files": [],
+  "subMetas": {
+    "16878": {
+      "importer": "gltf-mesh",
+      "uuid": "99efaaba-1cd9-40e9-98a6-796cff5e9f5d@16878",
+      "displayName": "",
+      "id": "16878",
+      "name": "trainstation-oberpass.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 464
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "99efaaba-1cd9-40e9-98a6-796cff5e9f5d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "64ae9": {
+      "importer": "gltf-scene",
+      "uuid": "99efaaba-1cd9-40e9-98a6-796cff5e9f5d@64ae9",
+      "displayName": "",
+      "id": "64ae9",
+      "name": "trainstation-oberpass.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "99efaaba-1cd9-40e9-98a6-796cff5e9f5d@16878"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "99efaaba-1cd9-40e9-98a6-796cff5e9f5d@ccd45"
+      ],
+      "scenes": [
+        "99efaaba-1cd9-40e9-98a6-796cff5e9f5d@64ae9"
+      ]
+    }
+  }
+}

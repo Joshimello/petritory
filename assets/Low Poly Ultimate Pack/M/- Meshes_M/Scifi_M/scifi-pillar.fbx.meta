@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ff9cd187-dad3-4829-95bc-c5a4b602f56c",
+  "files": [],
+  "subMetas": {
+    "2977c": {
+      "importer": "gltf-mesh",
+      "uuid": "ff9cd187-dad3-4829-95bc-c5a4b602f56c@2977c",
+      "displayName": "",
+      "id": "2977c",
+      "name": "scifi-pillar.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "ff9cd187-dad3-4829-95bc-c5a4b602f56c@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2c816": {
+      "importer": "gltf-scene",
+      "uuid": "ff9cd187-dad3-4829-95bc-c5a4b602f56c@2c816",
+      "displayName": "",
+      "id": "2c816",
+      "name": "scifi-pillar.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ff9cd187-dad3-4829-95bc-c5a4b602f56c@2977c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ff9cd187-dad3-4829-95bc-c5a4b602f56c@e3080"
+      ],
+      "scenes": [
+        "ff9cd187-dad3-4829-95bc-c5a4b602f56c@2c816"
+      ]
+    }
+  }
+}

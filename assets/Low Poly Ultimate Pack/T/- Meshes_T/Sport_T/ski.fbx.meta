@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e85f8891-1907-4b0d-ba1e-7329f15ad474",
+  "files": [],
+  "subMetas": {
+    "0aacb": {
+      "importer": "gltf-mesh",
+      "uuid": "e85f8891-1907-4b0d-ba1e-7329f15ad474@0aacb",
+      "displayName": "",
+      "id": "0aacb",
+      "name": "ski.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 173
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e85f8891-1907-4b0d-ba1e-7329f15ad474@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2a368": {
+      "importer": "gltf-scene",
+      "uuid": "e85f8891-1907-4b0d-ba1e-7329f15ad474@2a368",
+      "displayName": "",
+      "id": "2a368",
+      "name": "ski.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e85f8891-1907-4b0d-ba1e-7329f15ad474@0aacb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e85f8891-1907-4b0d-ba1e-7329f15ad474@ccd45"
+      ],
+      "scenes": [
+        "e85f8891-1907-4b0d-ba1e-7329f15ad474@2a368"
+      ]
+    }
+  }
+}

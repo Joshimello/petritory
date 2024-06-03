@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "80a1021f-6661-488b-bcee-55f61aee074f",
+  "files": [],
+  "subMetas": {
+    "4f280": {
+      "importer": "gltf-mesh",
+      "uuid": "80a1021f-6661-488b-bcee-55f61aee074f@4f280",
+      "displayName": "",
+      "id": "4f280",
+      "name": "stone-brick.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 34
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "80a1021f-6661-488b-bcee-55f61aee074f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "21a0a": {
+      "importer": "gltf-scene",
+      "uuid": "80a1021f-6661-488b-bcee-55f61aee074f@21a0a",
+      "displayName": "",
+      "id": "21a0a",
+      "name": "stone-brick.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "80a1021f-6661-488b-bcee-55f61aee074f@4f280"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "80a1021f-6661-488b-bcee-55f61aee074f@ccd45"
+      ],
+      "scenes": [
+        "80a1021f-6661-488b-bcee-55f61aee074f@21a0a"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4aa01785-05f8-4ece-b427-a082cce566a2",
+  "files": [],
+  "subMetas": {
+    "0598f": {
+      "importer": "gltf-mesh",
+      "uuid": "4aa01785-05f8-4ece-b427-a082cce566a2@0598f",
+      "displayName": "",
+      "id": "0598f",
+      "name": "boat-china.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2550
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4aa01785-05f8-4ece-b427-a082cce566a2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cc5f9": {
+      "importer": "gltf-scene",
+      "uuid": "4aa01785-05f8-4ece-b427-a082cce566a2@cc5f9",
+      "displayName": "",
+      "id": "cc5f9",
+      "name": "boat-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4aa01785-05f8-4ece-b427-a082cce566a2@0598f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4aa01785-05f8-4ece-b427-a082cce566a2@ccd45"
+      ],
+      "scenes": [
+        "4aa01785-05f8-4ece-b427-a082cce566a2@cc5f9"
+      ]
+    }
+  }
+}

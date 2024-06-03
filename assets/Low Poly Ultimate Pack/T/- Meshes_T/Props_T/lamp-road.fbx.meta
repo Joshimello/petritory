@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3da5e1cc-bf32-4da7-a266-375174433e84",
+  "files": [],
+  "subMetas": {
+    "980bc": {
+      "importer": "gltf-mesh",
+      "uuid": "3da5e1cc-bf32-4da7-a266-375174433e84@980bc",
+      "displayName": "",
+      "id": "980bc",
+      "name": "lamp-road.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 164
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "3da5e1cc-bf32-4da7-a266-375174433e84@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd1f0": {
+      "importer": "gltf-scene",
+      "uuid": "3da5e1cc-bf32-4da7-a266-375174433e84@dd1f0",
+      "displayName": "",
+      "id": "dd1f0",
+      "name": "lamp-road.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3da5e1cc-bf32-4da7-a266-375174433e84@980bc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3da5e1cc-bf32-4da7-a266-375174433e84@ccd45"
+      ],
+      "scenes": [
+        "3da5e1cc-bf32-4da7-a266-375174433e84@dd1f0"
+      ]
+    }
+  }
+}

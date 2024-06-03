@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3b02bbec-6d45-4080-9654-e3c6f1f0433f",
+  "files": [],
+  "subMetas": {
+    "74f59": {
+      "importer": "gltf-mesh",
+      "uuid": "3b02bbec-6d45-4080-9654-e3c6f1f0433f@74f59",
+      "displayName": "",
+      "id": "74f59",
+      "name": "body-bag.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "3b02bbec-6d45-4080-9654-e3c6f1f0433f@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "06862": {
+      "importer": "gltf-scene",
+      "uuid": "3b02bbec-6d45-4080-9654-e3c6f1f0433f@06862",
+      "displayName": "",
+      "id": "06862",
+      "name": "body-bag.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3b02bbec-6d45-4080-9654-e3c6f1f0433f@74f59"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3b02bbec-6d45-4080-9654-e3c6f1f0433f@3759b"
+      ],
+      "scenes": [
+        "3b02bbec-6d45-4080-9654-e3c6f1f0433f@06862"
+      ]
+    }
+  }
+}

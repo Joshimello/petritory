@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a01bf31a-1bd9-4366-90cc-646d0ce8ed75",
+  "files": [],
+  "subMetas": {
+    "98866": {
+      "importer": "gltf-scene",
+      "uuid": "a01bf31a-1bd9-4366-90cc-646d0ce8ed75@98866",
+      "displayName": "",
+      "id": "98866",
+      "name": "pyramid-old.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e5a81": {
+      "importer": "gltf-mesh",
+      "uuid": "a01bf31a-1bd9-4366-90cc-646d0ce8ed75@e5a81",
+      "displayName": "",
+      "id": "e5a81",
+      "name": "pyramid-old.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a01bf31a-1bd9-4366-90cc-646d0ce8ed75@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a01bf31a-1bd9-4366-90cc-646d0ce8ed75@e5a81"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a01bf31a-1bd9-4366-90cc-646d0ce8ed75@ccd45"
+      ],
+      "scenes": [
+        "a01bf31a-1bd9-4366-90cc-646d0ce8ed75@98866"
+      ]
+    }
+  }
+}

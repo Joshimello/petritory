@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a1f14118-d234-4f97-bd14-0d05865f2033",
+  "files": [],
+  "subMetas": {
+    "f5841": {
+      "importer": "gltf-mesh",
+      "uuid": "a1f14118-d234-4f97-bd14-0d05865f2033@f5841",
+      "displayName": "",
+      "id": "f5841",
+      "name": "beach-bag.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 224
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a1f14118-d234-4f97-bd14-0d05865f2033@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "22c84": {
+      "importer": "gltf-scene",
+      "uuid": "a1f14118-d234-4f97-bd14-0d05865f2033@22c84",
+      "displayName": "",
+      "id": "22c84",
+      "name": "beach-bag.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a1f14118-d234-4f97-bd14-0d05865f2033@f5841"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a1f14118-d234-4f97-bd14-0d05865f2033@ccd45"
+      ],
+      "scenes": [
+        "a1f14118-d234-4f97-bd14-0d05865f2033@22c84"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "824fcb67-4c4c-4a26-a207-8e22f18a5a93",
+  "files": [],
+  "subMetas": {
+    "34347": {
+      "importer": "gltf-mesh",
+      "uuid": "824fcb67-4c4c-4a26-a207-8e22f18a5a93@34347",
+      "displayName": "",
+      "id": "34347",
+      "name": "zulu-iqukwane.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 262
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "824fcb67-4c4c-4a26-a207-8e22f18a5a93@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f085d": {
+      "importer": "gltf-scene",
+      "uuid": "824fcb67-4c4c-4a26-a207-8e22f18a5a93@f085d",
+      "displayName": "",
+      "id": "f085d",
+      "name": "zulu-iqukwane.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "824fcb67-4c4c-4a26-a207-8e22f18a5a93@34347"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "824fcb67-4c4c-4a26-a207-8e22f18a5a93@ccd45"
+      ],
+      "scenes": [
+        "824fcb67-4c4c-4a26-a207-8e22f18a5a93@f085d"
+      ]
+    }
+  }
+}

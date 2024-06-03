@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b23908b6-7df8-4ea0-bef5-65c567154767",
+  "files": [],
+  "subMetas": {
+    "79299": {
+      "importer": "gltf-scene",
+      "uuid": "b23908b6-7df8-4ea0-bef5-65c567154767@79299",
+      "displayName": "",
+      "id": "79299",
+      "name": "float.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "00b76": {
+      "importer": "gltf-mesh",
+      "uuid": "b23908b6-7df8-4ea0-bef5-65c567154767@00b76",
+      "displayName": "",
+      "id": "00b76",
+      "name": "float.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 132
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "b23908b6-7df8-4ea0-bef5-65c567154767@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b23908b6-7df8-4ea0-bef5-65c567154767@00b76"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b23908b6-7df8-4ea0-bef5-65c567154767@1a94b"
+      ],
+      "scenes": [
+        "b23908b6-7df8-4ea0-bef5-65c567154767@79299"
+      ]
+    }
+  }
+}

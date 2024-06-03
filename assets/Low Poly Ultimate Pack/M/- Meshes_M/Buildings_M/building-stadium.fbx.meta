@@ -1,0 +1,266 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ef522": {
+      "importer": "gltf-mesh",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@ef522",
+      "displayName": "",
+      "id": "ef522",
+      "name": "building-stadium.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 10508
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77b11": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@77b11",
+      "displayName": "",
+      "id": "77b11",
+      "name": "34 GREEN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6bc85": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@6bc85",
+      "displayName": "",
+      "id": "6bc85",
+      "name": "5 SKIN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "675ff": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@675ff",
+      "displayName": "",
+      "id": "675ff",
+      "name": "35 GREEN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e5d83": {
+      "importer": "gltf-scene",
+      "uuid": "05a789ec-eeee-4e3f-a29f-c6e58f851009@e5d83",
+      "displayName": "",
+      "id": "e5d83",
+      "name": "building-stadium.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@ef522"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@77b11",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@c9bdb",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@17976",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@76e16",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@d8a54",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@6bc85",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@675ff",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@3759b",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@ee087",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@fc633",
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@e3080"
+      ],
+      "scenes": [
+        "05a789ec-eeee-4e3f-a29f-c6e58f851009@e5d83"
+      ]
+    }
+  }
+}

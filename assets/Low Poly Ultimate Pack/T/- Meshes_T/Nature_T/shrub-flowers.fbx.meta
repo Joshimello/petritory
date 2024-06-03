@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "805b5c01-9718-4c99-a7d7-82fb4a08389e",
+  "files": [],
+  "subMetas": {
+    "06ed1": {
+      "importer": "gltf-mesh",
+      "uuid": "805b5c01-9718-4c99-a7d7-82fb4a08389e@06ed1",
+      "displayName": "",
+      "id": "06ed1",
+      "name": "shrub-flowers.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 369
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "805b5c01-9718-4c99-a7d7-82fb4a08389e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c974e": {
+      "importer": "gltf-scene",
+      "uuid": "805b5c01-9718-4c99-a7d7-82fb4a08389e@c974e",
+      "displayName": "",
+      "id": "c974e",
+      "name": "shrub-flowers.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "805b5c01-9718-4c99-a7d7-82fb4a08389e@06ed1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "805b5c01-9718-4c99-a7d7-82fb4a08389e@ccd45"
+      ],
+      "scenes": [
+        "805b5c01-9718-4c99-a7d7-82fb4a08389e@c974e"
+      ]
+    }
+  }
+}

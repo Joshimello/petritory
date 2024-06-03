@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3871cd95-d256-4ec2-95af-3ba53301ff64",
+  "files": [],
+  "subMetas": {
+    "e71cb": {
+      "importer": "gltf-mesh",
+      "uuid": "3871cd95-d256-4ec2-95af-3ba53301ff64@e71cb",
+      "displayName": "",
+      "id": "e71cb",
+      "name": "pilar-palm.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 268
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bb80b": {
+      "importer": "gltf-material",
+      "uuid": "3871cd95-d256-4ec2-95af-3ba53301ff64@bb80b",
+      "displayName": "",
+      "id": "bb80b",
+      "name": "13 BROWN-LIGHT.007.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc31a": {
+      "importer": "gltf-scene",
+      "uuid": "3871cd95-d256-4ec2-95af-3ba53301ff64@bc31a",
+      "displayName": "",
+      "id": "bc31a",
+      "name": "egypt-pillar-palm.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3871cd95-d256-4ec2-95af-3ba53301ff64@e71cb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3871cd95-d256-4ec2-95af-3ba53301ff64@bb80b"
+      ],
+      "scenes": [
+        "3871cd95-d256-4ec2-95af-3ba53301ff64@bc31a"
+      ]
+    }
+  }
+}

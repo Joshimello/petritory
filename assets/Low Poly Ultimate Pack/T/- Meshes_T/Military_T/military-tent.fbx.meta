@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f1adaa57-c646-4241-8081-6dc47f2666e9",
+  "files": [],
+  "subMetas": {
+    "14fef": {
+      "importer": "gltf-mesh",
+      "uuid": "f1adaa57-c646-4241-8081-6dc47f2666e9@14fef",
+      "displayName": "",
+      "id": "14fef",
+      "name": "military-tent.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 410
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f1adaa57-c646-4241-8081-6dc47f2666e9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4288e": {
+      "importer": "gltf-scene",
+      "uuid": "f1adaa57-c646-4241-8081-6dc47f2666e9@4288e",
+      "displayName": "",
+      "id": "4288e",
+      "name": "military-tent.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f1adaa57-c646-4241-8081-6dc47f2666e9@14fef"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f1adaa57-c646-4241-8081-6dc47f2666e9@ccd45"
+      ],
+      "scenes": [
+        "f1adaa57-c646-4241-8081-6dc47f2666e9@4288e"
+      ]
+    }
+  }
+}

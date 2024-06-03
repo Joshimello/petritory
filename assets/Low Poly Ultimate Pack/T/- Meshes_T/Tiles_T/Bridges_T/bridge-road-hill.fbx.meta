@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f4ca52ab-9637-42cb-b8e0-2c4775a1859c",
+  "files": [],
+  "subMetas": {
+    "d5100": {
+      "importer": "gltf-mesh",
+      "uuid": "f4ca52ab-9637-42cb-b8e0-2c4775a1859c@d5100",
+      "displayName": "",
+      "id": "d5100",
+      "name": "bridge-road-hill.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f4ca52ab-9637-42cb-b8e0-2c4775a1859c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2a36": {
+      "importer": "gltf-scene",
+      "uuid": "f4ca52ab-9637-42cb-b8e0-2c4775a1859c@e2a36",
+      "displayName": "",
+      "id": "e2a36",
+      "name": "bridge-road-hill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f4ca52ab-9637-42cb-b8e0-2c4775a1859c@d5100"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f4ca52ab-9637-42cb-b8e0-2c4775a1859c@ccd45"
+      ],
+      "scenes": [
+        "f4ca52ab-9637-42cb-b8e0-2c4775a1859c@e2a36"
+      ]
+    }
+  }
+}

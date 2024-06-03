@@ -1,0 +1,283 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e4198": {
+      "importer": "gltf-mesh",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@e4198",
+      "displayName": "",
+      "id": "e4198",
+      "name": "tile-race-track-single-pit-lane.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3485
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a33b3": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@a33b3",
+      "displayName": "",
+      "id": "a33b3",
+      "name": "19 GREY-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea210": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@ea210",
+      "displayName": "",
+      "id": "ea210",
+      "name": "29 ORANGE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e8763": {
+      "importer": "gltf-scene",
+      "uuid": "391d5a16-0b20-4b3d-a055-70ece1b7ca13@e8763",
+      "displayName": "",
+      "id": "e8763",
+      "name": "tile-race-track-single-pit-lane.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@e4198"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@ee087",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@a33b3",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@b3d93",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@3759b",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@17976",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@ea210",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@c9bb8",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@e3080",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@f542f",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@1a94b",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@d8a54",
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@2cb9c"
+      ],
+      "scenes": [
+        "391d5a16-0b20-4b3d-a055-70ece1b7ca13@e8763"
+      ]
+    }
+  }
+}

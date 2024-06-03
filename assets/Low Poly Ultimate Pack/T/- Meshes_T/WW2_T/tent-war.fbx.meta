@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e3ac4be8-c2ae-447c-ade4-29fd2eb02234",
+  "files": [],
+  "subMetas": {
+    "1ffc3": {
+      "importer": "gltf-mesh",
+      "uuid": "e3ac4be8-c2ae-447c-ade4-29fd2eb02234@1ffc3",
+      "displayName": "",
+      "id": "1ffc3",
+      "name": "tent-war.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 196
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e3ac4be8-c2ae-447c-ade4-29fd2eb02234@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3c1d9": {
+      "importer": "gltf-scene",
+      "uuid": "e3ac4be8-c2ae-447c-ade4-29fd2eb02234@3c1d9",
+      "displayName": "",
+      "id": "3c1d9",
+      "name": "tent-war.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e3ac4be8-c2ae-447c-ade4-29fd2eb02234@1ffc3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e3ac4be8-c2ae-447c-ade4-29fd2eb02234@ccd45"
+      ],
+      "scenes": [
+        "e3ac4be8-c2ae-447c-ade4-29fd2eb02234@3c1d9"
+      ]
+    }
+  }
+}

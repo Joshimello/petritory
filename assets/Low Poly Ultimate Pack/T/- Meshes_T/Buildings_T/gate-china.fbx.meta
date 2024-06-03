@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "aa9773c3-207b-41ca-9b67-20ac1fc21dd3",
+  "files": [],
+  "subMetas": {
+    "38680": {
+      "importer": "gltf-mesh",
+      "uuid": "aa9773c3-207b-41ca-9b67-20ac1fc21dd3@38680",
+      "displayName": "",
+      "id": "38680",
+      "name": "gate-china.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 426
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "aa9773c3-207b-41ca-9b67-20ac1fc21dd3@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3492e": {
+      "importer": "gltf-scene",
+      "uuid": "aa9773c3-207b-41ca-9b67-20ac1fc21dd3@3492e",
+      "displayName": "",
+      "id": "3492e",
+      "name": "gate-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "aa9773c3-207b-41ca-9b67-20ac1fc21dd3@38680"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "aa9773c3-207b-41ca-9b67-20ac1fc21dd3@ccd45"
+      ],
+      "scenes": [
+        "aa9773c3-207b-41ca-9b67-20ac1fc21dd3@3492e"
+      ]
+    }
+  }
+}

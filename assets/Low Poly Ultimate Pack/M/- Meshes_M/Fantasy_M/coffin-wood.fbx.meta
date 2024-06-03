@@ -1,0 +1,132 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd",
+  "files": [],
+  "subMetas": {
+    "19a22": {
+      "importer": "gltf-mesh",
+      "uuid": "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@19a22",
+      "displayName": "",
+      "id": "19a22",
+      "name": "coffin-wood-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 132
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b56ed": {
+      "importer": "gltf-mesh",
+      "uuid": "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@b56ed",
+      "displayName": "",
+      "id": "b56ed",
+      "name": "coffin-wood-cover.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bce42": {
+      "importer": "gltf-scene",
+      "uuid": "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@bce42",
+      "displayName": "",
+      "id": "bce42",
+      "name": "coffin-wood.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@19a22",
+        "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@b56ed"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@70f6b",
+        "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@d9c22"
+      ],
+      "scenes": [
+        "643fdc3f-3a2c-4cfa-9ca1-50dbdd3ffbcd@bce42"
+      ]
+    }
+  }
+}

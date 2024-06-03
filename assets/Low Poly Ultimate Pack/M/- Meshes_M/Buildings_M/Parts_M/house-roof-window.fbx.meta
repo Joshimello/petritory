@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9247eb67-b747-4b81-b6bf-94d66d95d26a",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "9247eb67-b747-4b81-b6bf-94d66d95d26a@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "78d4c": {
+      "importer": "gltf-mesh",
+      "uuid": "9247eb67-b747-4b81-b6bf-94d66d95d26a@78d4c",
+      "displayName": "",
+      "id": "78d4c",
+      "name": "house-roof-window.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "9247eb67-b747-4b81-b6bf-94d66d95d26a@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "9247eb67-b747-4b81-b6bf-94d66d95d26a@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "9247eb67-b747-4b81-b6bf-94d66d95d26a@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "9247eb67-b747-4b81-b6bf-94d66d95d26a@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a0e10": {
+      "importer": "gltf-scene",
+      "uuid": "9247eb67-b747-4b81-b6bf-94d66d95d26a@a0e10",
+      "displayName": "",
+      "id": "a0e10",
+      "name": "house-roof-window.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9247eb67-b747-4b81-b6bf-94d66d95d26a@78d4c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9247eb67-b747-4b81-b6bf-94d66d95d26a@2cb9c",
+        "9247eb67-b747-4b81-b6bf-94d66d95d26a@17976",
+        "9247eb67-b747-4b81-b6bf-94d66d95d26a@7564b",
+        "9247eb67-b747-4b81-b6bf-94d66d95d26a@76e16",
+        "9247eb67-b747-4b81-b6bf-94d66d95d26a@d8a54"
+      ],
+      "scenes": [
+        "9247eb67-b747-4b81-b6bf-94d66d95d26a@a0e10"
+      ]
+    }
+  }
+}

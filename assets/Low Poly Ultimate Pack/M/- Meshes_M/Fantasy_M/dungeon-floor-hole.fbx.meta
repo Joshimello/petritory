@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ac10332d-8a1f-42d2-bcfb-cd14c99ad617",
+  "files": [],
+  "subMetas": {
+    "86491": {
+      "importer": "gltf-material",
+      "uuid": "ac10332d-8a1f-42d2-bcfb-cd14c99ad617@86491",
+      "displayName": "",
+      "id": "86491",
+      "name": "61 EMISSION-ORANGE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "13b28": {
+      "importer": "gltf-mesh",
+      "uuid": "ac10332d-8a1f-42d2-bcfb-cd14c99ad617@13b28",
+      "displayName": "",
+      "id": "13b28",
+      "name": "dungeon-floor-hole.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 131
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "ac10332d-8a1f-42d2-bcfb-cd14c99ad617@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "59d42": {
+      "importer": "gltf-scene",
+      "uuid": "ac10332d-8a1f-42d2-bcfb-cd14c99ad617@59d42",
+      "displayName": "",
+      "id": "59d42",
+      "name": "dungeon-floor-hole.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ac10332d-8a1f-42d2-bcfb-cd14c99ad617@13b28"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ac10332d-8a1f-42d2-bcfb-cd14c99ad617@b3d93",
+        "ac10332d-8a1f-42d2-bcfb-cd14c99ad617@86491"
+      ],
+      "scenes": [
+        "ac10332d-8a1f-42d2-bcfb-cd14c99ad617@59d42"
+      ]
+    }
+  }
+}

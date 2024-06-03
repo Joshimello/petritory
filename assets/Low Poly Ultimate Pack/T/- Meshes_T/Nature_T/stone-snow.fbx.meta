@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4c6e0148-bc7e-41ce-aa1b-33f810e240b8",
+  "files": [],
+  "subMetas": {
+    "b252e": {
+      "importer": "gltf-mesh",
+      "uuid": "4c6e0148-bc7e-41ce-aa1b-33f810e240b8@b252e",
+      "displayName": "",
+      "id": "b252e",
+      "name": "stone-snow.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 77
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4c6e0148-bc7e-41ce-aa1b-33f810e240b8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8badb": {
+      "importer": "gltf-scene",
+      "uuid": "4c6e0148-bc7e-41ce-aa1b-33f810e240b8@8badb",
+      "displayName": "",
+      "id": "8badb",
+      "name": "stone-snow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4c6e0148-bc7e-41ce-aa1b-33f810e240b8@b252e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4c6e0148-bc7e-41ce-aa1b-33f810e240b8@ccd45"
+      ],
+      "scenes": [
+        "4c6e0148-bc7e-41ce-aa1b-33f810e240b8@8badb"
+      ]
+    }
+  }
+}

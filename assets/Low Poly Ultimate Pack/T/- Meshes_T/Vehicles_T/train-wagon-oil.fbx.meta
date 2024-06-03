@@ -1,0 +1,210 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "895df92a-b888-42a2-a546-fd530be9a463",
+  "files": [],
+  "subMetas": {
+    "32246": {
+      "importer": "gltf-mesh",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@32246",
+      "displayName": "",
+      "id": "32246",
+      "name": "train-wagon-oil-wheel_B2.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b46c": {
+      "importer": "gltf-mesh",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@9b46c",
+      "displayName": "",
+      "id": "9b46c",
+      "name": "train-wagon-oil-wheel_F2.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "349e3": {
+      "importer": "gltf-mesh",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@349e3",
+      "displayName": "",
+      "id": "349e3",
+      "name": "train-wagon-oil-wheel_F1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a1790": {
+      "importer": "gltf-mesh",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@a1790",
+      "displayName": "",
+      "id": "a1790",
+      "name": "train-wagon-oil-wheel-front_F.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d0d00": {
+      "importer": "gltf-mesh",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@d0d00",
+      "displayName": "",
+      "id": "d0d00",
+      "name": "train-wagon-oil-wheel_B1.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8c318": {
+      "importer": "gltf-mesh",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@8c318",
+      "displayName": "",
+      "id": "8c318",
+      "name": "train-wagon-oil-wheel-front_B.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "154f2": {
+      "importer": "gltf-mesh",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@154f2",
+      "displayName": "",
+      "id": "154f2",
+      "name": "train-wagon-oil-base.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 674
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a6d98": {
+      "importer": "gltf-scene",
+      "uuid": "895df92a-b888-42a2-a546-fd530be9a463@a6d98",
+      "displayName": "",
+      "id": "a6d98",
+      "name": "train-wagon-oil.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "895df92a-b888-42a2-a546-fd530be9a463@9b46c",
+        "895df92a-b888-42a2-a546-fd530be9a463@349e3",
+        "895df92a-b888-42a2-a546-fd530be9a463@a1790",
+        "895df92a-b888-42a2-a546-fd530be9a463@d0d00",
+        "895df92a-b888-42a2-a546-fd530be9a463@32246",
+        "895df92a-b888-42a2-a546-fd530be9a463@8c318",
+        "895df92a-b888-42a2-a546-fd530be9a463@154f2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "895df92a-b888-42a2-a546-fd530be9a463@ccd45"
+      ],
+      "scenes": [
+        "895df92a-b888-42a2-a546-fd530be9a463@a6d98"
+      ]
+    }
+  }
+}

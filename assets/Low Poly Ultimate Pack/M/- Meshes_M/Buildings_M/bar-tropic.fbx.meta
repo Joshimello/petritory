@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3b622ac6-5614-4234-9aa4-6b1513646466",
+  "files": [],
+  "subMetas": {
+    "6a557": {
+      "importer": "gltf-mesh",
+      "uuid": "3b622ac6-5614-4234-9aa4-6b1513646466@6a557",
+      "displayName": "",
+      "id": "6a557",
+      "name": "bar-tropic.002.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 400
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "3b622ac6-5614-4234-9aa4-6b1513646466@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "3b622ac6-5614-4234-9aa4-6b1513646466@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "3b622ac6-5614-4234-9aa4-6b1513646466@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "3b622ac6-5614-4234-9aa4-6b1513646466@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "09b01": {
+      "importer": "gltf-scene",
+      "uuid": "3b622ac6-5614-4234-9aa4-6b1513646466@09b01",
+      "displayName": "",
+      "id": "09b01",
+      "name": "bar-tropic.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3b622ac6-5614-4234-9aa4-6b1513646466@6a557"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3b622ac6-5614-4234-9aa4-6b1513646466@d9c22",
+        "3b622ac6-5614-4234-9aa4-6b1513646466@3759b",
+        "3b622ac6-5614-4234-9aa4-6b1513646466@70f6b",
+        "3b622ac6-5614-4234-9aa4-6b1513646466@780be"
+      ],
+      "scenes": [
+        "3b622ac6-5614-4234-9aa4-6b1513646466@09b01"
+      ]
+    }
+  }
+}

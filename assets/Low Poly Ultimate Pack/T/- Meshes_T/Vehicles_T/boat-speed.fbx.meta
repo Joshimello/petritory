@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ba2fb773-2922-412a-b73e-92e4aad84f33",
+  "files": [],
+  "subMetas": {
+    "c24b0": {
+      "importer": "gltf-mesh",
+      "uuid": "ba2fb773-2922-412a-b73e-92e4aad84f33@c24b0",
+      "displayName": "",
+      "id": "c24b0",
+      "name": "boat-speed.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1048
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ba2fb773-2922-412a-b73e-92e4aad84f33@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08f43": {
+      "importer": "gltf-scene",
+      "uuid": "ba2fb773-2922-412a-b73e-92e4aad84f33@08f43",
+      "displayName": "",
+      "id": "08f43",
+      "name": "boat-speed.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ba2fb773-2922-412a-b73e-92e4aad84f33@c24b0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ba2fb773-2922-412a-b73e-92e4aad84f33@ccd45"
+      ],
+      "scenes": [
+        "ba2fb773-2922-412a-b73e-92e4aad84f33@08f43"
+      ]
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "04929758-7c17-4fd1-864f-4627437f6122",
+  "files": [],
+  "subMetas": {
+    "666f9": {
+      "importer": "gltf-mesh",
+      "uuid": "04929758-7c17-4fd1-864f-4627437f6122@666f9",
+      "displayName": "",
+      "id": "666f9",
+      "name": "man-cowboy.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 610
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "04929758-7c17-4fd1-864f-4627437f6122@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "04929758-7c17-4fd1-864f-4627437f6122@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "04929758-7c17-4fd1-864f-4627437f6122@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "04929758-7c17-4fd1-864f-4627437f6122@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "012e5": {
+      "importer": "gltf-scene",
+      "uuid": "04929758-7c17-4fd1-864f-4627437f6122@012e5",
+      "displayName": "",
+      "id": "012e5",
+      "name": "man-cowboy.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "04929758-7c17-4fd1-864f-4627437f6122@666f9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "04929758-7c17-4fd1-864f-4627437f6122@4276f",
+        "04929758-7c17-4fd1-864f-4627437f6122@d8a54",
+        "04929758-7c17-4fd1-864f-4627437f6122@7564b",
+        "04929758-7c17-4fd1-864f-4627437f6122@d9c22"
+      ],
+      "scenes": [
+        "04929758-7c17-4fd1-864f-4627437f6122@012e5"
+      ]
+    }
+  }
+}

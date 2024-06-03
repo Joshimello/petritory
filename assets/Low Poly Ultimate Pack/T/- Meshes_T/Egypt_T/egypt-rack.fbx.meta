@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ceca4488-4923-451e-a6a5-ef4990151045",
+  "files": [],
+  "subMetas": {
+    "41fce": {
+      "importer": "gltf-mesh",
+      "uuid": "ceca4488-4923-451e-a6a5-ef4990151045@41fce",
+      "displayName": "",
+      "id": "41fce",
+      "name": "Circle.006.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 228
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ceca4488-4923-451e-a6a5-ef4990151045@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aac16": {
+      "importer": "gltf-scene",
+      "uuid": "ceca4488-4923-451e-a6a5-ef4990151045@aac16",
+      "displayName": "",
+      "id": "aac16",
+      "name": "egypt-rack.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ceca4488-4923-451e-a6a5-ef4990151045@41fce"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ceca4488-4923-451e-a6a5-ef4990151045@ccd45"
+      ],
+      "scenes": [
+        "ceca4488-4923-451e-a6a5-ef4990151045@aac16"
+      ]
+    }
+  }
+}

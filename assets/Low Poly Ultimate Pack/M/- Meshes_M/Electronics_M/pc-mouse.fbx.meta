@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "314bb333-8f2d-48b2-b3fe-066c3910e7e3",
+  "files": [],
+  "subMetas": {
+    "623a8": {
+      "importer": "gltf-mesh",
+      "uuid": "314bb333-8f2d-48b2-b3fe-066c3910e7e3@623a8",
+      "displayName": "",
+      "id": "623a8",
+      "name": "pc-mouse.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 60
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "314bb333-8f2d-48b2-b3fe-066c3910e7e3@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2eaf2": {
+      "importer": "gltf-scene",
+      "uuid": "314bb333-8f2d-48b2-b3fe-066c3910e7e3@2eaf2",
+      "displayName": "",
+      "id": "2eaf2",
+      "name": "pc-mouse.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "314bb333-8f2d-48b2-b3fe-066c3910e7e3@623a8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "314bb333-8f2d-48b2-b3fe-066c3910e7e3@3759b"
+      ],
+      "scenes": [
+        "314bb333-8f2d-48b2-b3fe-066c3910e7e3@2eaf2"
+      ]
+    }
+  }
+}

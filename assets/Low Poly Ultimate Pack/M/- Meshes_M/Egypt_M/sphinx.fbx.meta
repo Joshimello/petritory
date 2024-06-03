@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e6e7417b-5e76-45a6-b882-005a62278baa",
+  "files": [],
+  "subMetas": {
+    "c7a20": {
+      "importer": "gltf-mesh",
+      "uuid": "e6e7417b-5e76-45a6-b882-005a62278baa@c7a20",
+      "displayName": "",
+      "id": "c7a20",
+      "name": "sphinx.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 422
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b5e93": {
+      "importer": "gltf-material",
+      "uuid": "e6e7417b-5e76-45a6-b882-005a62278baa@b5e93",
+      "displayName": "",
+      "id": "b5e93",
+      "name": "13 BROWN-LIGHT.002.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "25ee4": {
+      "importer": "gltf-scene",
+      "uuid": "e6e7417b-5e76-45a6-b882-005a62278baa@25ee4",
+      "displayName": "",
+      "id": "25ee4",
+      "name": "sphinx.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e6e7417b-5e76-45a6-b882-005a62278baa@c7a20"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e6e7417b-5e76-45a6-b882-005a62278baa@b5e93"
+      ],
+      "scenes": [
+        "e6e7417b-5e76-45a6-b882-005a62278baa@25ee4"
+      ]
+    }
+  }
+}

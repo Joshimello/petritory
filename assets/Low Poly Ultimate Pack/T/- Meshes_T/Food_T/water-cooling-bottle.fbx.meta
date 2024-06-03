@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1b16c93d-2cfe-48d8-a28b-99dfd853ce5e",
+  "files": [],
+  "subMetas": {
+    "d38a3": {
+      "importer": "gltf-mesh",
+      "uuid": "1b16c93d-2cfe-48d8-a28b-99dfd853ce5e@d38a3",
+      "displayName": "",
+      "id": "d38a3",
+      "name": "water-cooling-bottle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 208
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "1b16c93d-2cfe-48d8-a28b-99dfd853ce5e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03d7c": {
+      "importer": "gltf-scene",
+      "uuid": "1b16c93d-2cfe-48d8-a28b-99dfd853ce5e@03d7c",
+      "displayName": "",
+      "id": "03d7c",
+      "name": "water-cooling-bottle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1b16c93d-2cfe-48d8-a28b-99dfd853ce5e@d38a3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1b16c93d-2cfe-48d8-a28b-99dfd853ce5e@ccd45"
+      ],
+      "scenes": [
+        "1b16c93d-2cfe-48d8-a28b-99dfd853ce5e@03d7c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8fcaaea5-0925-43ad-8f4e-6079e06b86f2",
+  "files": [],
+  "subMetas": {
+    "f6862": {
+      "importer": "gltf-mesh",
+      "uuid": "8fcaaea5-0925-43ad-8f4e-6079e06b86f2@f6862",
+      "displayName": "",
+      "id": "f6862",
+      "name": "tile-mainroad-road-intersection.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 868
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "8fcaaea5-0925-43ad-8f4e-6079e06b86f2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4da4f": {
+      "importer": "gltf-scene",
+      "uuid": "8fcaaea5-0925-43ad-8f4e-6079e06b86f2@4da4f",
+      "displayName": "",
+      "id": "4da4f",
+      "name": "tile-mainroad-road-intersection.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8fcaaea5-0925-43ad-8f4e-6079e06b86f2@f6862"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8fcaaea5-0925-43ad-8f4e-6079e06b86f2@ccd45"
+      ],
+      "scenes": [
+        "8fcaaea5-0925-43ad-8f4e-6079e06b86f2@4da4f"
+      ]
+    }
+  }
+}

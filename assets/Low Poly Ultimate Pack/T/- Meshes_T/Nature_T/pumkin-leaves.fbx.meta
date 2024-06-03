@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "435c1ace-5dbc-4cf6-b2f2-f8ae35eb6374",
+  "files": [],
+  "subMetas": {
+    "a64f9": {
+      "importer": "gltf-mesh",
+      "uuid": "435c1ace-5dbc-4cf6-b2f2-f8ae35eb6374@a64f9",
+      "displayName": "",
+      "id": "a64f9",
+      "name": "pumkin-leaves.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 694
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "435c1ace-5dbc-4cf6-b2f2-f8ae35eb6374@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "413a9": {
+      "importer": "gltf-scene",
+      "uuid": "435c1ace-5dbc-4cf6-b2f2-f8ae35eb6374@413a9",
+      "displayName": "",
+      "id": "413a9",
+      "name": "pumkin-leaves.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "435c1ace-5dbc-4cf6-b2f2-f8ae35eb6374@a64f9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "435c1ace-5dbc-4cf6-b2f2-f8ae35eb6374@ccd45"
+      ],
+      "scenes": [
+        "435c1ace-5dbc-4cf6-b2f2-f8ae35eb6374@413a9"
+      ]
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "674a84bd-7384-49ce-8b45-86c42046af1c",
+  "files": [],
+  "subMetas": {
+    "d1d30": {
+      "importer": "gltf-mesh",
+      "uuid": "674a84bd-7384-49ce-8b45-86c42046af1c@d1d30",
+      "displayName": "",
+      "id": "d1d30",
+      "name": "woman-swimming_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "674a84bd-7384-49ce-8b45-86c42046af1c@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "674a84bd-7384-49ce-8b45-86c42046af1c@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "674a84bd-7384-49ce-8b45-86c42046af1c@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "674a84bd-7384-49ce-8b45-86c42046af1c@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ee33": {
+      "importer": "gltf-scene",
+      "uuid": "674a84bd-7384-49ce-8b45-86c42046af1c@7ee33",
+      "displayName": "",
+      "id": "7ee33",
+      "name": "woman-swimming_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "674a84bd-7384-49ce-8b45-86c42046af1c@d1d30"
+      ],
+      "skeletons": [
+        "674a84bd-7384-49ce-8b45-86c42046af1c@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "674a84bd-7384-49ce-8b45-86c42046af1c@4276f",
+        "674a84bd-7384-49ce-8b45-86c42046af1c@d8a54",
+        "674a84bd-7384-49ce-8b45-86c42046af1c@9f402"
+      ],
+      "scenes": [
+        "674a84bd-7384-49ce-8b45-86c42046af1c@7ee33"
+      ]
+    }
+  }
+}

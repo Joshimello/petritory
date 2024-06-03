@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e19734ec-906a-4655-a837-f5ff55f45a52",
+  "files": [],
+  "subMetas": {
+    "2ba06": {
+      "importer": "gltf-mesh",
+      "uuid": "e19734ec-906a-4655-a837-f5ff55f45a52@2ba06",
+      "displayName": "",
+      "id": "2ba06",
+      "name": "Circle.003.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e19734ec-906a-4655-a837-f5ff55f45a52@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "684a7": {
+      "importer": "gltf-scene",
+      "uuid": "e19734ec-906a-4655-a837-f5ff55f45a52@684a7",
+      "displayName": "",
+      "id": "684a7",
+      "name": "ice-axe.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e19734ec-906a-4655-a837-f5ff55f45a52@2ba06"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e19734ec-906a-4655-a837-f5ff55f45a52@ccd45"
+      ],
+      "scenes": [
+        "e19734ec-906a-4655-a837-f5ff55f45a52@684a7"
+      ]
+    }
+  }
+}

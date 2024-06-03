@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a2374446-bcd5-4311-973b-3f7a0ae31cc7",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "a2374446-bcd5-4311-973b-3f7a0ae31cc7@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "82f33": {
+      "importer": "gltf-mesh",
+      "uuid": "a2374446-bcd5-4311-973b-3f7a0ae31cc7@82f33",
+      "displayName": "",
+      "id": "82f33",
+      "name": "scifi-windows-corridor-stripe.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "a2374446-bcd5-4311-973b-3f7a0ae31cc7@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "a2374446-bcd5-4311-973b-3f7a0ae31cc7@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "a2374446-bcd5-4311-973b-3f7a0ae31cc7@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c3c2": {
+      "importer": "gltf-scene",
+      "uuid": "a2374446-bcd5-4311-973b-3f7a0ae31cc7@4c3c2",
+      "displayName": "",
+      "id": "4c3c2",
+      "name": "scifi-windows-corridor-stripe.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a2374446-bcd5-4311-973b-3f7a0ae31cc7@82f33"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a2374446-bcd5-4311-973b-3f7a0ae31cc7@e3080",
+        "a2374446-bcd5-4311-973b-3f7a0ae31cc7@9f402",
+        "a2374446-bcd5-4311-973b-3f7a0ae31cc7@3759b",
+        "a2374446-bcd5-4311-973b-3f7a0ae31cc7@17976"
+      ],
+      "scenes": [
+        "a2374446-bcd5-4311-973b-3f7a0ae31cc7@4c3c2"
+      ]
+    }
+  }
+}

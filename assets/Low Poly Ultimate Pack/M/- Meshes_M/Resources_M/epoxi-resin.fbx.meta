@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "76df8340-3954-4698-b874-68626fd2392b",
+  "files": [],
+  "subMetas": {
+    "c8db3": {
+      "importer": "gltf-mesh",
+      "uuid": "76df8340-3954-4698-b874-68626fd2392b@c8db3",
+      "displayName": "",
+      "id": "c8db3",
+      "name": "epoxi-resin.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b49bc": {
+      "importer": "gltf-material",
+      "uuid": "76df8340-3954-4698-b874-68626fd2392b@b49bc",
+      "displayName": "",
+      "id": "b49bc",
+      "name": "48 TRANSPARENT-BLUE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7aa96": {
+      "importer": "gltf-scene",
+      "uuid": "76df8340-3954-4698-b874-68626fd2392b@7aa96",
+      "displayName": "",
+      "id": "7aa96",
+      "name": "epoxi-resin.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "76df8340-3954-4698-b874-68626fd2392b@c8db3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "76df8340-3954-4698-b874-68626fd2392b@b49bc"
+      ],
+      "scenes": [
+        "76df8340-3954-4698-b874-68626fd2392b@7aa96"
+      ]
+    }
+  }
+}

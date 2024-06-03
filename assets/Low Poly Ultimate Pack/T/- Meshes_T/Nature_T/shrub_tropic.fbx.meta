@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c3c35cf1-1679-4e54-abd5-76ad5712f185",
+  "files": [],
+  "subMetas": {
+    "6cbfe": {
+      "importer": "gltf-mesh",
+      "uuid": "c3c35cf1-1679-4e54-abd5-76ad5712f185@6cbfe",
+      "displayName": "",
+      "id": "6cbfe",
+      "name": "shrub_tropic.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c3c35cf1-1679-4e54-abd5-76ad5712f185@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc0d7": {
+      "importer": "gltf-scene",
+      "uuid": "c3c35cf1-1679-4e54-abd5-76ad5712f185@bc0d7",
+      "displayName": "",
+      "id": "bc0d7",
+      "name": "shrub_tropic.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c3c35cf1-1679-4e54-abd5-76ad5712f185@6cbfe"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c3c35cf1-1679-4e54-abd5-76ad5712f185@ccd45"
+      ],
+      "scenes": [
+        "c3c35cf1-1679-4e54-abd5-76ad5712f185@bc0d7"
+      ]
+    }
+  }
+}

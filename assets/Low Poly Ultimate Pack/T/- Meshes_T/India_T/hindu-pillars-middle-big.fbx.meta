@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d4aa209a-84ee-4c55-922b-00e44371bb36",
+  "files": [],
+  "subMetas": {
+    "9d23c": {
+      "importer": "gltf-mesh",
+      "uuid": "d4aa209a-84ee-4c55-922b-00e44371bb36@9d23c",
+      "displayName": "",
+      "id": "9d23c",
+      "name": "hindu-pillars-middle-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 586
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d4aa209a-84ee-4c55-922b-00e44371bb36@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b706": {
+      "importer": "gltf-scene",
+      "uuid": "d4aa209a-84ee-4c55-922b-00e44371bb36@5b706",
+      "displayName": "",
+      "id": "5b706",
+      "name": "hindu-pillars-middle-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d4aa209a-84ee-4c55-922b-00e44371bb36@9d23c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d4aa209a-84ee-4c55-922b-00e44371bb36@ccd45"
+      ],
+      "scenes": [
+        "d4aa209a-84ee-4c55-922b-00e44371bb36@5b706"
+      ]
+    }
+  }
+}

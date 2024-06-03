@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d4ce6d4e-58bb-43a6-82a7-15465b236bb8",
+  "files": [],
+  "subMetas": {
+    "70253": {
+      "importer": "gltf-scene",
+      "uuid": "d4ce6d4e-58bb-43a6-82a7-15465b236bb8@70253",
+      "displayName": "",
+      "id": "70253",
+      "name": "logs-snow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e88f3": {
+      "importer": "gltf-mesh",
+      "uuid": "d4ce6d4e-58bb-43a6-82a7-15465b236bb8@e88f3",
+      "displayName": "",
+      "id": "e88f3",
+      "name": "logs_winter.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d4ce6d4e-58bb-43a6-82a7-15465b236bb8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d4ce6d4e-58bb-43a6-82a7-15465b236bb8@e88f3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d4ce6d4e-58bb-43a6-82a7-15465b236bb8@ccd45"
+      ],
+      "scenes": [
+        "d4ce6d4e-58bb-43a6-82a7-15465b236bb8@70253"
+      ]
+    }
+  }
+}

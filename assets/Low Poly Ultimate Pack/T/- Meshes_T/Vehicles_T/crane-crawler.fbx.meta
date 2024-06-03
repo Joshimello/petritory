@@ -1,0 +1,301 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c3906482-b805-4b08-a816-8f9346755e65",
+  "files": [],
+  "subMetas": {
+    "48853": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@48853",
+      "displayName": "",
+      "id": "48853",
+      "name": "crane-crawler-belt-2.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 224
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1e37": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@f1e37",
+      "displayName": "",
+      "id": "f1e37",
+      "name": "crane-crawler-arm-0.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e523": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@7e523",
+      "displayName": "",
+      "id": "7e523",
+      "name": "crane-crawler-base-1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 386
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "80cb0": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@80cb0",
+      "displayName": "",
+      "id": "80cb0",
+      "name": "crane-crawler-chassis-3.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 202
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a7038": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@a7038",
+      "displayName": "",
+      "id": "a7038",
+      "name": "crane-crawler-hook-4.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 90
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0200": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@c0200",
+      "displayName": "",
+      "id": "c0200",
+      "name": "crane-crawler-wheel_F-5.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0d36e": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@0d36e",
+      "displayName": "",
+      "id": "0d36e",
+      "name": "crane-crawler-wheel_F-6.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b1d33": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@b1d33",
+      "displayName": "",
+      "id": "b1d33",
+      "name": "crane-crawler-wheel_TB-7.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "35d1c": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@35d1c",
+      "displayName": "",
+      "id": "35d1c",
+      "name": "crane-crawler-wheel_TC-8.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "00e3c": {
+      "importer": "gltf-mesh",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@00e3c",
+      "displayName": "",
+      "id": "00e3c",
+      "name": "crane-crawler-wheel_TF-9.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e27c6": {
+      "importer": "gltf-material",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@e27c6",
+      "displayName": "",
+      "id": "e27c6",
+      "name": "20 GREY.006.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "60fee": {
+      "importer": "gltf-material",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@60fee",
+      "displayName": "",
+      "id": "60fee",
+      "name": "17 GREY-DARKEST.007.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8084": {
+      "importer": "gltf-scene",
+      "uuid": "c3906482-b805-4b08-a816-8f9346755e65@f8084",
+      "displayName": "",
+      "id": "f8084",
+      "name": "crane-crawler.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c3906482-b805-4b08-a816-8f9346755e65@f1e37",
+        "c3906482-b805-4b08-a816-8f9346755e65@7e523",
+        "c3906482-b805-4b08-a816-8f9346755e65@48853",
+        "c3906482-b805-4b08-a816-8f9346755e65@80cb0",
+        "c3906482-b805-4b08-a816-8f9346755e65@a7038",
+        "c3906482-b805-4b08-a816-8f9346755e65@c0200",
+        "c3906482-b805-4b08-a816-8f9346755e65@0d36e",
+        "c3906482-b805-4b08-a816-8f9346755e65@b1d33",
+        "c3906482-b805-4b08-a816-8f9346755e65@35d1c",
+        "c3906482-b805-4b08-a816-8f9346755e65@00e3c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c3906482-b805-4b08-a816-8f9346755e65@ccd45",
+        "c3906482-b805-4b08-a816-8f9346755e65@e27c6",
+        "c3906482-b805-4b08-a816-8f9346755e65@60fee"
+      ],
+      "scenes": [
+        "c3906482-b805-4b08-a816-8f9346755e65@f8084"
+      ]
+    }
+  }
+}

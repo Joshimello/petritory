@@ -1,0 +1,183 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "682bd": {
+      "importer": "gltf-mesh",
+      "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a@682bd",
+      "displayName": "",
+      "id": "682bd",
+      "name": "woman-hazard_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 508
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bb8": {
+      "importer": "gltf-material",
+      "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a@c9bb8",
+      "displayName": "",
+      "id": "c9bb8",
+      "name": "43 BLUE-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d3e5b": {
+      "importer": "gltf-scene",
+      "uuid": "47a9cd67-f047-44af-ae3a-98c097deb48a@d3e5b",
+      "displayName": "",
+      "id": "d3e5b",
+      "name": "woman-hazard_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "47a9cd67-f047-44af-ae3a-98c097deb48a@682bd"
+      ],
+      "skeletons": [
+        "47a9cd67-f047-44af-ae3a-98c097deb48a@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "47a9cd67-f047-44af-ae3a-98c097deb48a@3759b",
+        "47a9cd67-f047-44af-ae3a-98c097deb48a@4276f",
+        "47a9cd67-f047-44af-ae3a-98c097deb48a@17976",
+        "47a9cd67-f047-44af-ae3a-98c097deb48a@c9bb8",
+        "47a9cd67-f047-44af-ae3a-98c097deb48a@e3080"
+      ],
+      "scenes": [
+        "47a9cd67-f047-44af-ae3a-98c097deb48a@d3e5b"
+      ]
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "100f69f0-03cd-45ae-8257-e069691e306a",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71195": {
+      "importer": "gltf-mesh",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@71195",
+      "displayName": "",
+      "id": "71195",
+      "name": "car-police-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 698
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4cb42": {
+      "importer": "gltf-mesh",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@4cb42",
+      "displayName": "",
+      "id": "4cb42",
+      "name": "car-police-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fbf47": {
+      "importer": "gltf-mesh",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@fbf47",
+      "displayName": "",
+      "id": "fbf47",
+      "name": "car-police-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8a9f1": {
+      "importer": "gltf-mesh",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@8a9f1",
+      "displayName": "",
+      "id": "8a9f1",
+      "name": "car-police-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "758d7": {
+      "importer": "gltf-mesh",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@758d7",
+      "displayName": "",
+      "id": "758d7",
+      "name": "car-police-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4222d": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@4222d",
+      "displayName": "",
+      "id": "4222d",
+      "name": "57 BLACK.001.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3a4a": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@b3a4a",
+      "displayName": "",
+      "id": "b3a4a",
+      "name": "60 EMISSION-RED.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df3b8": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@df3b8",
+      "displayName": "",
+      "id": "df3b8",
+      "name": "42 BLUE-DARK.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6c76d": {
+      "importer": "gltf-scene",
+      "uuid": "100f69f0-03cd-45ae-8257-e069691e306a@6c76d",
+      "displayName": "",
+      "id": "6c76d",
+      "name": "car-police.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "100f69f0-03cd-45ae-8257-e069691e306a@71195",
+        "100f69f0-03cd-45ae-8257-e069691e306a@4cb42",
+        "100f69f0-03cd-45ae-8257-e069691e306a@fbf47",
+        "100f69f0-03cd-45ae-8257-e069691e306a@8a9f1",
+        "100f69f0-03cd-45ae-8257-e069691e306a@758d7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "100f69f0-03cd-45ae-8257-e069691e306a@780be",
+        "100f69f0-03cd-45ae-8257-e069691e306a@17976",
+        "100f69f0-03cd-45ae-8257-e069691e306a@3759b",
+        "100f69f0-03cd-45ae-8257-e069691e306a@fc633",
+        "100f69f0-03cd-45ae-8257-e069691e306a@4222d",
+        "100f69f0-03cd-45ae-8257-e069691e306a@b3a4a",
+        "100f69f0-03cd-45ae-8257-e069691e306a@76e16",
+        "100f69f0-03cd-45ae-8257-e069691e306a@df3b8",
+        "100f69f0-03cd-45ae-8257-e069691e306a@e3080"
+      ],
+      "scenes": [
+        "100f69f0-03cd-45ae-8257-e069691e306a@6c76d"
+      ]
+    }
+  }
+}

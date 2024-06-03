@@ -1,0 +1,200 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a",
+  "files": [],
+  "subMetas": {
+    "bcecb": {
+      "importer": "gltf-mesh",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@bcecb",
+      "displayName": "",
+      "id": "bcecb",
+      "name": "man-lord-rival_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 514
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1e95b": {
+      "importer": "gltf-material",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@1e95b",
+      "displayName": "",
+      "id": "1e95b",
+      "name": "50 PINK-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "79ba8": {
+      "importer": "gltf-material",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@79ba8",
+      "displayName": "",
+      "id": "79ba8",
+      "name": "49 PINK-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8a6d": {
+      "importer": "gltf-scene",
+      "uuid": "41ac39bf-0da7-4480-8977-f04c15af9e5a@b8a6d",
+      "displayName": "",
+      "id": "b8a6d",
+      "name": "man-lord-rival_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@bcecb"
+      ],
+      "skeletons": [
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@4276f",
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@1e95b",
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@79ba8",
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@3759b",
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@d9c22",
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@7564b"
+      ],
+      "scenes": [
+        "41ac39bf-0da7-4480-8977-f04c15af9e5a@b8a6d"
+      ]
+    }
+  }
+}

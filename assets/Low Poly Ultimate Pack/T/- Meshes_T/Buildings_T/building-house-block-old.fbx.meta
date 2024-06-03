@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a07040ec-caac-4c6f-86f7-ac5c8d7493b2",
+  "files": [],
+  "subMetas": {
+    "c3e05": {
+      "importer": "gltf-mesh",
+      "uuid": "a07040ec-caac-4c6f-86f7-ac5c8d7493b2@c3e05",
+      "displayName": "",
+      "id": "c3e05",
+      "name": "building-house-block-old.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1287
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a07040ec-caac-4c6f-86f7-ac5c8d7493b2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8efcc": {
+      "importer": "gltf-scene",
+      "uuid": "a07040ec-caac-4c6f-86f7-ac5c8d7493b2@8efcc",
+      "displayName": "",
+      "id": "8efcc",
+      "name": "building-house-block-old.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a07040ec-caac-4c6f-86f7-ac5c8d7493b2@c3e05"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a07040ec-caac-4c6f-86f7-ac5c8d7493b2@ccd45"
+      ],
+      "scenes": [
+        "a07040ec-caac-4c6f-86f7-ac5c8d7493b2@8efcc"
+      ]
+    }
+  }
+}

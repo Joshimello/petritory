@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "106f7cee-270b-472e-ba08-3caed93bf10b",
+  "files": [],
+  "subMetas": {
+    "842cd": {
+      "importer": "gltf-mesh",
+      "uuid": "106f7cee-270b-472e-ba08-3caed93bf10b@842cd",
+      "displayName": "",
+      "id": "842cd",
+      "name": "building-lotus-india.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1548
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "106f7cee-270b-472e-ba08-3caed93bf10b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aec52": {
+      "importer": "gltf-scene",
+      "uuid": "106f7cee-270b-472e-ba08-3caed93bf10b@aec52",
+      "displayName": "",
+      "id": "aec52",
+      "name": "building-lotus-india.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "106f7cee-270b-472e-ba08-3caed93bf10b@842cd"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "106f7cee-270b-472e-ba08-3caed93bf10b@ccd45"
+      ],
+      "scenes": [
+        "106f7cee-270b-472e-ba08-3caed93bf10b@aec52"
+      ]
+    }
+  }
+}

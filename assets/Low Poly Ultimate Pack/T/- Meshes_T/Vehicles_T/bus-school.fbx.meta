@@ -1,0 +1,191 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c",
+  "files": [],
+  "subMetas": {
+    "57104": {
+      "importer": "gltf-mesh",
+      "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c@57104",
+      "displayName": "",
+      "id": "57104",
+      "name": "bus-school-equipment.000.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 562
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "86598": {
+      "importer": "gltf-mesh",
+      "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c@86598",
+      "displayName": "",
+      "id": "86598",
+      "name": "bus-school-wheel_FL.001.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d7a1f": {
+      "importer": "gltf-mesh",
+      "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c@d7a1f",
+      "displayName": "",
+      "id": "d7a1f",
+      "name": "bus-school-wheel_BR.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d7938": {
+      "importer": "gltf-mesh",
+      "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c@d7938",
+      "displayName": "",
+      "id": "d7938",
+      "name": "bus-school-wheel_FR.001.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b562": {
+      "importer": "gltf-mesh",
+      "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c@0b562",
+      "displayName": "",
+      "id": "0b562",
+      "name": "bus-school-wheel_BL.001.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4b19b": {
+      "importer": "gltf-mesh",
+      "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c@4b19b",
+      "displayName": "",
+      "id": "4b19b",
+      "name": "bus-school-base.002.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 744
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7aac7": {
+      "importer": "gltf-scene",
+      "uuid": "ca233cc2-7f5f-46ae-9733-11a718d2b39c@7aac7",
+      "displayName": "",
+      "id": "7aac7",
+      "name": "bus-school.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ca233cc2-7f5f-46ae-9733-11a718d2b39c@d7a1f",
+        "ca233cc2-7f5f-46ae-9733-11a718d2b39c@d7938",
+        "ca233cc2-7f5f-46ae-9733-11a718d2b39c@86598",
+        "ca233cc2-7f5f-46ae-9733-11a718d2b39c@57104",
+        "ca233cc2-7f5f-46ae-9733-11a718d2b39c@0b562",
+        "ca233cc2-7f5f-46ae-9733-11a718d2b39c@4b19b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ca233cc2-7f5f-46ae-9733-11a718d2b39c@ccd45"
+      ],
+      "scenes": [
+        "ca233cc2-7f5f-46ae-9733-11a718d2b39c@7aac7"
+      ]
+    }
+  }
+}

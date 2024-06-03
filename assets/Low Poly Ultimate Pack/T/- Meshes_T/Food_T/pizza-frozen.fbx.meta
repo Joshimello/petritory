@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dc968935-8882-49a5-9782-6b28349bd2ab",
+  "files": [],
+  "subMetas": {
+    "0c34c": {
+      "importer": "gltf-mesh",
+      "uuid": "dc968935-8882-49a5-9782-6b28349bd2ab@0c34c",
+      "displayName": "",
+      "id": "0c34c",
+      "name": "pizza-frozen.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "dc968935-8882-49a5-9782-6b28349bd2ab@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "32dc4": {
+      "importer": "gltf-scene",
+      "uuid": "dc968935-8882-49a5-9782-6b28349bd2ab@32dc4",
+      "displayName": "",
+      "id": "32dc4",
+      "name": "pizza-frozen.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dc968935-8882-49a5-9782-6b28349bd2ab@0c34c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dc968935-8882-49a5-9782-6b28349bd2ab@ccd45"
+      ],
+      "scenes": [
+        "dc968935-8882-49a5-9782-6b28349bd2ab@32dc4"
+      ]
+    }
+  }
+}

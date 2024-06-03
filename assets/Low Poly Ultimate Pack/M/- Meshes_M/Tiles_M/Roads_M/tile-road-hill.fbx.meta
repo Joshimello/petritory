@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7",
+  "files": [],
+  "subMetas": {
+    "795cf": {
+      "importer": "gltf-mesh",
+      "uuid": "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@795cf",
+      "displayName": "",
+      "id": "795cf",
+      "name": "tile-road-hill.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 58
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "add38": {
+      "importer": "gltf-scene",
+      "uuid": "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@add38",
+      "displayName": "",
+      "id": "add38",
+      "name": "tile-road-hill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@795cf"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@d8a54",
+        "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@c9bdb",
+        "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@b3d93",
+        "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@ee087"
+      ],
+      "scenes": [
+        "ec00e3a7-1ba6-410b-80fe-dfb8acfa91a7@add38"
+      ]
+    }
+  }
+}

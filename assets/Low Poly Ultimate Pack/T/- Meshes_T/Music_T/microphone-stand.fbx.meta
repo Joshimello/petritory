@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "de1d8723-3fa2-4606-947c-f1c97136ee0c",
+  "files": [],
+  "subMetas": {
+    "97185": {
+      "importer": "gltf-scene",
+      "uuid": "de1d8723-3fa2-4606-947c-f1c97136ee0c@97185",
+      "displayName": "",
+      "id": "97185",
+      "name": "microphone-stand.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "112e6": {
+      "importer": "gltf-mesh",
+      "uuid": "de1d8723-3fa2-4606-947c-f1c97136ee0c@112e6",
+      "displayName": "",
+      "id": "112e6",
+      "name": "microphone-stand.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "de1d8723-3fa2-4606-947c-f1c97136ee0c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "de1d8723-3fa2-4606-947c-f1c97136ee0c@112e6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "de1d8723-3fa2-4606-947c-f1c97136ee0c@ccd45"
+      ],
+      "scenes": [
+        "de1d8723-3fa2-4606-947c-f1c97136ee0c@97185"
+      ]
+    }
+  }
+}

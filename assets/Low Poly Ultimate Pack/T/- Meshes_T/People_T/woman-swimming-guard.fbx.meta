@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c2781c8c-a3bf-4559-bda5-cee5c554c9c5",
+  "files": [],
+  "subMetas": {
+    "2cfd9": {
+      "importer": "gltf-mesh",
+      "uuid": "c2781c8c-a3bf-4559-bda5-cee5c554c9c5@2cfd9",
+      "displayName": "",
+      "id": "2cfd9",
+      "name": "woman-swimming-guard.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 442
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "c2781c8c-a3bf-4559-bda5-cee5c554c9c5@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "21b03": {
+      "importer": "gltf-scene",
+      "uuid": "c2781c8c-a3bf-4559-bda5-cee5c554c9c5@21b03",
+      "displayName": "",
+      "id": "21b03",
+      "name": "woman-swimming-guard.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c2781c8c-a3bf-4559-bda5-cee5c554c9c5@2cfd9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c2781c8c-a3bf-4559-bda5-cee5c554c9c5@ccd45"
+      ],
+      "scenes": [
+        "c2781c8c-a3bf-4559-bda5-cee5c554c9c5@21b03"
+      ]
+    }
+  }
+}

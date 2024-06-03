@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a76d3722-c93d-4079-83c0-2cac93459843",
+  "files": [],
+  "subMetas": {
+    "15ee4": {
+      "importer": "gltf-mesh",
+      "uuid": "a76d3722-c93d-4079-83c0-2cac93459843@15ee4",
+      "displayName": "",
+      "id": "15ee4",
+      "name": "tile-runway-turn.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a76d3722-c93d-4079-83c0-2cac93459843@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "97dbe": {
+      "importer": "gltf-scene",
+      "uuid": "a76d3722-c93d-4079-83c0-2cac93459843@97dbe",
+      "displayName": "",
+      "id": "97dbe",
+      "name": "tile-runway-turn.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a76d3722-c93d-4079-83c0-2cac93459843@15ee4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a76d3722-c93d-4079-83c0-2cac93459843@ccd45"
+      ],
+      "scenes": [
+        "a76d3722-c93d-4079-83c0-2cac93459843@97dbe"
+      ]
+    }
+  }
+}

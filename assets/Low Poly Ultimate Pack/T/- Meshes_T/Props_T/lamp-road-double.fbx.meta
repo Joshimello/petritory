@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5cbd673d-863b-4464-bd99-d7d93a3b8219",
+  "files": [],
+  "subMetas": {
+    "ed6fa": {
+      "importer": "gltf-mesh",
+      "uuid": "5cbd673d-863b-4464-bd99-d7d93a3b8219@ed6fa",
+      "displayName": "",
+      "id": "ed6fa",
+      "name": "lamp-road-double.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 264
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "5cbd673d-863b-4464-bd99-d7d93a3b8219@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5ca45": {
+      "importer": "gltf-scene",
+      "uuid": "5cbd673d-863b-4464-bd99-d7d93a3b8219@5ca45",
+      "displayName": "",
+      "id": "5ca45",
+      "name": "lamp-road-double.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5cbd673d-863b-4464-bd99-d7d93a3b8219@ed6fa"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5cbd673d-863b-4464-bd99-d7d93a3b8219@ccd45"
+      ],
+      "scenes": [
+        "5cbd673d-863b-4464-bd99-d7d93a3b8219@5ca45"
+      ]
+    }
+  }
+}

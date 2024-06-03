@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "75e57503-0c85-49b2-8ca4-33b8715412dc",
+  "files": [],
+  "subMetas": {
+    "23545": {
+      "importer": "gltf-scene",
+      "uuid": "75e57503-0c85-49b2-8ca4-33b8715412dc@23545",
+      "displayName": "",
+      "id": "23545",
+      "name": "boy-sport.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ecfdf": {
+      "importer": "gltf-mesh",
+      "uuid": "75e57503-0c85-49b2-8ca4-33b8715412dc@ecfdf",
+      "displayName": "",
+      "id": "ecfdf",
+      "name": "boy-sport.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "75e57503-0c85-49b2-8ca4-33b8715412dc@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "75e57503-0c85-49b2-8ca4-33b8715412dc@ecfdf"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "75e57503-0c85-49b2-8ca4-33b8715412dc@ccd45"
+      ],
+      "scenes": [
+        "75e57503-0c85-49b2-8ca4-33b8715412dc@23545"
+      ]
+    }
+  }
+}

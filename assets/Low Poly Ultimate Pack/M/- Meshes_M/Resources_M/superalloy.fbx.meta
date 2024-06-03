@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "478597b9-35e1-4412-bde3-9fe6cc3ecb7e",
+  "files": [],
+  "subMetas": {
+    "60ab4": {
+      "importer": "gltf-mesh",
+      "uuid": "478597b9-35e1-4412-bde3-9fe6cc3ecb7e@60ab4",
+      "displayName": "",
+      "id": "60ab4",
+      "name": "superalloy.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "478597b9-35e1-4412-bde3-9fe6cc3ecb7e@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0561a": {
+      "importer": "gltf-scene",
+      "uuid": "478597b9-35e1-4412-bde3-9fe6cc3ecb7e@0561a",
+      "displayName": "",
+      "id": "0561a",
+      "name": "superalloy.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "478597b9-35e1-4412-bde3-9fe6cc3ecb7e@60ab4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "478597b9-35e1-4412-bde3-9fe6cc3ecb7e@e3080"
+      ],
+      "scenes": [
+        "478597b9-35e1-4412-bde3-9fe6cc3ecb7e@0561a"
+      ]
+    }
+  }
+}

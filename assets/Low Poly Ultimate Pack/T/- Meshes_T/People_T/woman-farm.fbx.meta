@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0eaf13da-f9c1-4051-b4f4-2b09e118d008",
+  "files": [],
+  "subMetas": {
+    "44d55": {
+      "importer": "gltf-mesh",
+      "uuid": "0eaf13da-f9c1-4051-b4f4-2b09e118d008@44d55",
+      "displayName": "",
+      "id": "44d55",
+      "name": "woman-farm.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 532
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0eaf13da-f9c1-4051-b4f4-2b09e118d008@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "deb46": {
+      "importer": "gltf-scene",
+      "uuid": "0eaf13da-f9c1-4051-b4f4-2b09e118d008@deb46",
+      "displayName": "",
+      "id": "deb46",
+      "name": "woman-farm.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0eaf13da-f9c1-4051-b4f4-2b09e118d008@44d55"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0eaf13da-f9c1-4051-b4f4-2b09e118d008@ccd45"
+      ],
+      "scenes": [
+        "0eaf13da-f9c1-4051-b4f4-2b09e118d008@deb46"
+      ]
+    }
+  }
+}

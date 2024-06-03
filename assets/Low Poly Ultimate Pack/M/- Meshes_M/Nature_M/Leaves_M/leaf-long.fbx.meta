@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ad29ed67-f2ca-45c9-bf79-6124a19a3f9a",
+  "files": [],
+  "subMetas": {
+    "ab6cb": {
+      "importer": "gltf-mesh",
+      "uuid": "ad29ed67-f2ca-45c9-bf79-6124a19a3f9a@ab6cb",
+      "displayName": "",
+      "id": "ab6cb",
+      "name": "leaf-long.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 16
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "ad29ed67-f2ca-45c9-bf79-6124a19a3f9a@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5493e": {
+      "importer": "gltf-scene",
+      "uuid": "ad29ed67-f2ca-45c9-bf79-6124a19a3f9a@5493e",
+      "displayName": "",
+      "id": "5493e",
+      "name": "leaf-long.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ad29ed67-f2ca-45c9-bf79-6124a19a3f9a@ab6cb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ad29ed67-f2ca-45c9-bf79-6124a19a3f9a@9f402"
+      ],
+      "scenes": [
+        "ad29ed67-f2ca-45c9-bf79-6124a19a3f9a@5493e"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "eaa96d69-d6e4-4b29-82a1-80184ed6b822",
+  "files": [],
+  "subMetas": {
+    "89de7": {
+      "importer": "gltf-mesh",
+      "uuid": "eaa96d69-d6e4-4b29-82a1-80184ed6b822@89de7",
+      "displayName": "",
+      "id": "89de7",
+      "name": "woman-suit.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 454
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "eaa96d69-d6e4-4b29-82a1-80184ed6b822@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e4b1c": {
+      "importer": "gltf-scene",
+      "uuid": "eaa96d69-d6e4-4b29-82a1-80184ed6b822@e4b1c",
+      "displayName": "",
+      "id": "e4b1c",
+      "name": "woman-suit.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "eaa96d69-d6e4-4b29-82a1-80184ed6b822@89de7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "eaa96d69-d6e4-4b29-82a1-80184ed6b822@ccd45"
+      ],
+      "scenes": [
+        "eaa96d69-d6e4-4b29-82a1-80184ed6b822@e4b1c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ec96f650-5391-4997-a2b2-732d71f59cea",
+  "files": [],
+  "subMetas": {
+    "89697": {
+      "importer": "gltf-mesh",
+      "uuid": "ec96f650-5391-4997-a2b2-732d71f59cea@89697",
+      "displayName": "",
+      "id": "89697",
+      "name": "carnations.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 366
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ec96f650-5391-4997-a2b2-732d71f59cea@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3970d": {
+      "importer": "gltf-scene",
+      "uuid": "ec96f650-5391-4997-a2b2-732d71f59cea@3970d",
+      "displayName": "",
+      "id": "3970d",
+      "name": "carnations.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ec96f650-5391-4997-a2b2-732d71f59cea@89697"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ec96f650-5391-4997-a2b2-732d71f59cea@ccd45"
+      ],
+      "scenes": [
+        "ec96f650-5391-4997-a2b2-732d71f59cea@3970d"
+      ]
+    }
+  }
+}

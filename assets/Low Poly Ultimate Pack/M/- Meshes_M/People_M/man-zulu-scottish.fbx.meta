@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f",
+  "files": [],
+  "subMetas": {
+    "30179": {
+      "importer": "gltf-material",
+      "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@30179",
+      "displayName": "",
+      "id": "30179",
+      "name": "33 GREEN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0678": {
+      "importer": "gltf-mesh",
+      "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@c0678",
+      "displayName": "",
+      "id": "c0678",
+      "name": "man-zulu-scottish.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 675
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77b11": {
+      "importer": "gltf-material",
+      "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@77b11",
+      "displayName": "",
+      "id": "77b11",
+      "name": "34 GREEN-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b0e5a": {
+      "importer": "gltf-scene",
+      "uuid": "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@b0e5a",
+      "displayName": "",
+      "id": "b0e5a",
+      "name": "man-zulu-scottish.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@c0678"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@77b11",
+        "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@7564b",
+        "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@4276f",
+        "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@30179",
+        "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@3759b",
+        "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@70f6b"
+      ],
+      "scenes": [
+        "be7bfaba-e6e3-4f5b-851a-ae63af116e8f@b0e5a"
+      ]
+    }
+  }
+}

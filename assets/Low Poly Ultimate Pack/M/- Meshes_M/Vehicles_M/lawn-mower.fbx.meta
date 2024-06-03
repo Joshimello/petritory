@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d0268999-90da-4f6b-9903-defcd86b1c14",
+  "files": [],
+  "subMetas": {
+    "9bce0": {
+      "importer": "gltf-mesh",
+      "uuid": "d0268999-90da-4f6b-9903-defcd86b1c14@9bce0",
+      "displayName": "",
+      "id": "9bce0",
+      "name": "lawn-mower.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 446
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "d0268999-90da-4f6b-9903-defcd86b1c14@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfeaa": {
+      "importer": "gltf-material",
+      "uuid": "d0268999-90da-4f6b-9903-defcd86b1c14@bfeaa",
+      "displayName": "",
+      "id": "bfeaa",
+      "name": "27 RED.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "d0268999-90da-4f6b-9903-defcd86b1c14@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "d0268999-90da-4f6b-9903-defcd86b1c14@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2612a": {
+      "importer": "gltf-scene",
+      "uuid": "d0268999-90da-4f6b-9903-defcd86b1c14@2612a",
+      "displayName": "",
+      "id": "2612a",
+      "name": "lawn-mower.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d0268999-90da-4f6b-9903-defcd86b1c14@9bce0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d0268999-90da-4f6b-9903-defcd86b1c14@3759b",
+        "d0268999-90da-4f6b-9903-defcd86b1c14@bfeaa",
+        "d0268999-90da-4f6b-9903-defcd86b1c14@e3080",
+        "d0268999-90da-4f6b-9903-defcd86b1c14@2cb9c"
+      ],
+      "scenes": [
+        "d0268999-90da-4f6b-9903-defcd86b1c14@2612a"
+      ]
+    }
+  }
+}

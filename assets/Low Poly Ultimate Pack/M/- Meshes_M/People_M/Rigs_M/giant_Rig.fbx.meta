@@ -1,0 +1,166 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb",
+  "files": [],
+  "subMetas": {
+    "9851d": {
+      "importer": "gltf-mesh",
+      "uuid": "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@9851d",
+      "displayName": "",
+      "id": "9851d",
+      "name": "giant_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 498
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c67ed": {
+      "importer": "gltf-scene",
+      "uuid": "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@c67ed",
+      "displayName": "",
+      "id": "c67ed",
+      "name": "giant_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@9851d"
+      ],
+      "skeletons": [
+        "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@4276f",
+        "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@70f6b",
+        "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@7564b",
+        "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@1a94b"
+      ],
+      "scenes": [
+        "f8c1c3a5-bc0b-4d77-8728-98ea57f1e9bb@c67ed"
+      ]
+    }
+  }
+}

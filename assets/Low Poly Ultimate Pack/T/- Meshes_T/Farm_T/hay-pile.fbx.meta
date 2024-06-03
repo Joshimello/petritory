@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d92e023e-f9da-407d-adde-d3c7a7dce81b",
+  "files": [],
+  "subMetas": {
+    "b2389": {
+      "importer": "gltf-mesh",
+      "uuid": "d92e023e-f9da-407d-adde-d3c7a7dce81b@b2389",
+      "displayName": "",
+      "id": "b2389",
+      "name": "hay-pile.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 56
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d92e023e-f9da-407d-adde-d3c7a7dce81b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b96c8": {
+      "importer": "gltf-scene",
+      "uuid": "d92e023e-f9da-407d-adde-d3c7a7dce81b@b96c8",
+      "displayName": "",
+      "id": "b96c8",
+      "name": "hay-pile.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d92e023e-f9da-407d-adde-d3c7a7dce81b@b2389"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d92e023e-f9da-407d-adde-d3c7a7dce81b@ccd45"
+      ],
+      "scenes": [
+        "d92e023e-f9da-407d-adde-d3c7a7dce81b@b96c8"
+      ]
+    }
+  }
+}

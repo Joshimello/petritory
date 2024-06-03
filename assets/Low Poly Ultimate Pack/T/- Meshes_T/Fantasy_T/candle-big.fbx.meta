@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "23ab028b-bb6e-4e16-b1ac-4a7ed0b5d9d9",
+  "files": [],
+  "subMetas": {
+    "07701": {
+      "importer": "gltf-mesh",
+      "uuid": "23ab028b-bb6e-4e16-b1ac-4a7ed0b5d9d9@07701",
+      "displayName": "",
+      "id": "07701",
+      "name": "candle-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 98
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "23ab028b-bb6e-4e16-b1ac-4a7ed0b5d9d9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b4b3d": {
+      "importer": "gltf-scene",
+      "uuid": "23ab028b-bb6e-4e16-b1ac-4a7ed0b5d9d9@b4b3d",
+      "displayName": "",
+      "id": "b4b3d",
+      "name": "candle-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "23ab028b-bb6e-4e16-b1ac-4a7ed0b5d9d9@07701"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "23ab028b-bb6e-4e16-b1ac-4a7ed0b5d9d9@ccd45"
+      ],
+      "scenes": [
+        "23ab028b-bb6e-4e16-b1ac-4a7ed0b5d9d9@b4b3d"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b98dff0b-3680-4c4d-9ca6-c08c4d56a6c8",
+  "files": [],
+  "subMetas": {
+    "84940": {
+      "importer": "gltf-scene",
+      "uuid": "b98dff0b-3680-4c4d-9ca6-c08c4d56a6c8@84940",
+      "displayName": "",
+      "id": "84940",
+      "name": "fence-stone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ac3b0": {
+      "importer": "gltf-mesh",
+      "uuid": "b98dff0b-3680-4c4d-9ca6-c08c4d56a6c8@ac3b0",
+      "displayName": "",
+      "id": "ac3b0",
+      "name": "fence-stone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0299a": {
+      "importer": "gltf-material",
+      "uuid": "b98dff0b-3680-4c4d-9ca6-c08c4d56a6c8@0299a",
+      "displayName": "",
+      "id": "0299a",
+      "name": "22 GREY-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b98dff0b-3680-4c4d-9ca6-c08c4d56a6c8@ac3b0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b98dff0b-3680-4c4d-9ca6-c08c4d56a6c8@0299a"
+      ],
+      "scenes": [
+        "b98dff0b-3680-4c4d-9ca6-c08c4d56a6c8@84940"
+      ]
+    }
+  }
+}

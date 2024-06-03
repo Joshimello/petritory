@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "80ba833c-ec4f-4c73-b3d4-7483e697001f",
+  "files": [],
+  "subMetas": {
+    "b3b1b": {
+      "importer": "gltf-mesh",
+      "uuid": "80ba833c-ec4f-4c73-b3d4-7483e697001f@b3b1b",
+      "displayName": "",
+      "id": "b3b1b",
+      "name": "bridge-pillars-curve.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "80ba833c-ec4f-4c73-b3d4-7483e697001f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3bd3b": {
+      "importer": "gltf-scene",
+      "uuid": "80ba833c-ec4f-4c73-b3d4-7483e697001f@3bd3b",
+      "displayName": "",
+      "id": "3bd3b",
+      "name": "bridge-pillars-curve.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "80ba833c-ec4f-4c73-b3d4-7483e697001f@b3b1b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "80ba833c-ec4f-4c73-b3d4-7483e697001f@ccd45"
+      ],
+      "scenes": [
+        "80ba833c-ec4f-4c73-b3d4-7483e697001f@3bd3b"
+      ]
+    }
+  }
+}

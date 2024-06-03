@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "24062ecc-ed78-409c-a73a-79273333e084",
+  "files": [],
+  "subMetas": {
+    "86951": {
+      "importer": "gltf-scene",
+      "uuid": "24062ecc-ed78-409c-a73a-79273333e084@86951",
+      "displayName": "",
+      "id": "86951",
+      "name": "carpet.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "230d9": {
+      "importer": "gltf-mesh",
+      "uuid": "24062ecc-ed78-409c-a73a-79273333e084@230d9",
+      "displayName": "",
+      "id": "230d9",
+      "name": "carpet.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "24062ecc-ed78-409c-a73a-79273333e084@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "24062ecc-ed78-409c-a73a-79273333e084@230d9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "24062ecc-ed78-409c-a73a-79273333e084@ccd45"
+      ],
+      "scenes": [
+        "24062ecc-ed78-409c-a73a-79273333e084@86951"
+      ]
+    }
+  }
+}

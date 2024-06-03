@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0849917c-e111-4f06-b37e-3dd8394b97e5",
+  "files": [],
+  "subMetas": {
+    "3903a": {
+      "importer": "gltf-mesh",
+      "uuid": "0849917c-e111-4f06-b37e-3dd8394b97e5@3903a",
+      "displayName": "",
+      "id": "3903a",
+      "name": "man-knight-soldier.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 589
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "0849917c-e111-4f06-b37e-3dd8394b97e5@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5efe3": {
+      "importer": "gltf-scene",
+      "uuid": "0849917c-e111-4f06-b37e-3dd8394b97e5@5efe3",
+      "displayName": "",
+      "id": "5efe3",
+      "name": "man-knight-soldier.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0849917c-e111-4f06-b37e-3dd8394b97e5@3903a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0849917c-e111-4f06-b37e-3dd8394b97e5@ccd45"
+      ],
+      "scenes": [
+        "0849917c-e111-4f06-b37e-3dd8394b97e5@5efe3"
+      ]
+    }
+  }
+}

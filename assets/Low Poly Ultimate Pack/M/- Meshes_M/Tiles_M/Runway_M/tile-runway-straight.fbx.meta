@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3",
+  "files": [],
+  "subMetas": {
+    "ed547": {
+      "importer": "gltf-mesh",
+      "uuid": "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@ed547",
+      "displayName": "",
+      "id": "ed547",
+      "name": "tile-runway-straight.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 42
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b9982": {
+      "importer": "gltf-scene",
+      "uuid": "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@b9982",
+      "displayName": "",
+      "id": "b9982",
+      "name": "tile-runway-straight.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@ed547"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@d8a54",
+        "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@c9bdb",
+        "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@b3d93",
+        "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@780be"
+      ],
+      "scenes": [
+        "c8fd759f-6ad2-444c-b27a-1975d1b8e0e3@b9982"
+      ]
+    }
+  }
+}

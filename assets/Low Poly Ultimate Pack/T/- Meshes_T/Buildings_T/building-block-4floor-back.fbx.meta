@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4150272d-743d-4922-a983-2f0d06c794de",
+  "files": [],
+  "subMetas": {
+    "d4562": {
+      "importer": "gltf-mesh",
+      "uuid": "4150272d-743d-4922-a983-2f0d06c794de@d4562",
+      "displayName": "",
+      "id": "d4562",
+      "name": "building-block-4floor-back.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 4308
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4150272d-743d-4922-a983-2f0d06c794de@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f115b": {
+      "importer": "gltf-scene",
+      "uuid": "4150272d-743d-4922-a983-2f0d06c794de@f115b",
+      "displayName": "",
+      "id": "f115b",
+      "name": "building-block-4floor-back.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4150272d-743d-4922-a983-2f0d06c794de@d4562"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4150272d-743d-4922-a983-2f0d06c794de@ccd45"
+      ],
+      "scenes": [
+        "4150272d-743d-4922-a983-2f0d06c794de@f115b"
+      ]
+    }
+  }
+}

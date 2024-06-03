@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "667f33a4-84e3-48a7-82c7-91b88836074c",
+  "files": [],
+  "subMetas": {
+    "bffe7": {
+      "importer": "gltf-mesh",
+      "uuid": "667f33a4-84e3-48a7-82c7-91b88836074c@bffe7",
+      "displayName": "",
+      "id": "bffe7",
+      "name": "man-mafia.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 656
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "667f33a4-84e3-48a7-82c7-91b88836074c@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "db777": {
+      "importer": "gltf-scene",
+      "uuid": "667f33a4-84e3-48a7-82c7-91b88836074c@db777",
+      "displayName": "",
+      "id": "db777",
+      "name": "man-mafia.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "667f33a4-84e3-48a7-82c7-91b88836074c@bffe7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "667f33a4-84e3-48a7-82c7-91b88836074c@ccd45"
+      ],
+      "scenes": [
+        "667f33a4-84e3-48a7-82c7-91b88836074c@db777"
+      ]
+    }
+  }
+}

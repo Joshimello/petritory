@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e0afc08b-ce30-4218-92f0-b05191065173",
+  "files": [],
+  "subMetas": {
+    "afb41": {
+      "importer": "gltf-mesh",
+      "uuid": "e0afc08b-ce30-4218-92f0-b05191065173@afb41",
+      "displayName": "",
+      "id": "afb41",
+      "name": "building-cabin-small.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 670
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e0afc08b-ce30-4218-92f0-b05191065173@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8f0a9": {
+      "importer": "gltf-scene",
+      "uuid": "e0afc08b-ce30-4218-92f0-b05191065173@8f0a9",
+      "displayName": "",
+      "id": "8f0a9",
+      "name": "building-cabin-small.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e0afc08b-ce30-4218-92f0-b05191065173@afb41"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e0afc08b-ce30-4218-92f0-b05191065173@ccd45"
+      ],
+      "scenes": [
+        "e0afc08b-ce30-4218-92f0-b05191065173@8f0a9"
+      ]
+    }
+  }
+}

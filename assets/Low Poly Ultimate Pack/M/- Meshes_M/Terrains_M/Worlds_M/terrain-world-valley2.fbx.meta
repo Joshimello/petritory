@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e7b5f3f0-de68-4498-a3f6-25e15ac28d74",
+  "files": [],
+  "subMetas": {
+    "26ab3": {
+      "importer": "gltf-mesh",
+      "uuid": "e7b5f3f0-de68-4498-a3f6-25e15ac28d74@26ab3",
+      "displayName": "",
+      "id": "26ab3",
+      "name": "terrain-world-valley2.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 130
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "e7b5f3f0-de68-4498-a3f6-25e15ac28d74@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "e7b5f3f0-de68-4498-a3f6-25e15ac28d74@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0a95a": {
+      "importer": "gltf-scene",
+      "uuid": "e7b5f3f0-de68-4498-a3f6-25e15ac28d74@0a95a",
+      "displayName": "",
+      "id": "0a95a",
+      "name": "terrain-world-valley2.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e7b5f3f0-de68-4498-a3f6-25e15ac28d74@26ab3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e7b5f3f0-de68-4498-a3f6-25e15ac28d74@c9bdb",
+        "e7b5f3f0-de68-4498-a3f6-25e15ac28d74@d8a54"
+      ],
+      "scenes": [
+        "e7b5f3f0-de68-4498-a3f6-25e15ac28d74@0a95a"
+      ]
+    }
+  }
+}

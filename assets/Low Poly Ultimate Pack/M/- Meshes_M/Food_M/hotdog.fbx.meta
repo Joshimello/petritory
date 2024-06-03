@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d4944b91-038c-4ff3-8e1d-623ab31e4b69",
+  "files": [],
+  "subMetas": {
+    "17e9d": {
+      "importer": "gltf-mesh",
+      "uuid": "d4944b91-038c-4ff3-8e1d-623ab31e4b69@17e9d",
+      "displayName": "",
+      "id": "17e9d",
+      "name": "hotdog.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 314
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "d4944b91-038c-4ff3-8e1d-623ab31e4b69@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "d4944b91-038c-4ff3-8e1d-623ab31e4b69@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "d4944b91-038c-4ff3-8e1d-623ab31e4b69@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "346e8": {
+      "importer": "gltf-material",
+      "uuid": "d4944b91-038c-4ff3-8e1d-623ab31e4b69@346e8",
+      "displayName": "",
+      "id": "346e8",
+      "name": "37 GREEN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f467d": {
+      "importer": "gltf-scene",
+      "uuid": "d4944b91-038c-4ff3-8e1d-623ab31e4b69@f467d",
+      "displayName": "",
+      "id": "f467d",
+      "name": "hotdog.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d4944b91-038c-4ff3-8e1d-623ab31e4b69@17e9d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d4944b91-038c-4ff3-8e1d-623ab31e4b69@7441f",
+        "d4944b91-038c-4ff3-8e1d-623ab31e4b69@e79de",
+        "d4944b91-038c-4ff3-8e1d-623ab31e4b69@780be",
+        "d4944b91-038c-4ff3-8e1d-623ab31e4b69@346e8"
+      ],
+      "scenes": [
+        "d4944b91-038c-4ff3-8e1d-623ab31e4b69@f467d"
+      ]
+    }
+  }
+}

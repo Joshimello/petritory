@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "84344468-4b54-44f5-8aeb-d0945d07c6c9",
+  "files": [],
+  "subMetas": {
+    "32f44": {
+      "importer": "gltf-mesh",
+      "uuid": "84344468-4b54-44f5-8aeb-d0945d07c6c9@32f44",
+      "displayName": "",
+      "id": "32f44",
+      "name": "bolts.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 292
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "84344468-4b54-44f5-8aeb-d0945d07c6c9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de35d": {
+      "importer": "gltf-scene",
+      "uuid": "84344468-4b54-44f5-8aeb-d0945d07c6c9@de35d",
+      "displayName": "",
+      "id": "de35d",
+      "name": "bolts.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "84344468-4b54-44f5-8aeb-d0945d07c6c9@32f44"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "84344468-4b54-44f5-8aeb-d0945d07c6c9@ccd45"
+      ],
+      "scenes": [
+        "84344468-4b54-44f5-8aeb-d0945d07c6c9@de35d"
+      ]
+    }
+  }
+}

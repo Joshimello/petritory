@@ -1,0 +1,183 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "235d1": {
+      "importer": "gltf-mesh",
+      "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da@235d1",
+      "displayName": "",
+      "id": "235d1",
+      "name": "floatplane-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 808
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b22d3": {
+      "importer": "gltf-mesh",
+      "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da@b22d3",
+      "displayName": "",
+      "id": "b22d3",
+      "name": "floatplane-propeller.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cb9c": {
+      "importer": "gltf-material",
+      "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da@2cb9c",
+      "displayName": "",
+      "id": "2cb9c",
+      "name": "23 GREY-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea210": {
+      "importer": "gltf-material",
+      "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da@ea210",
+      "displayName": "",
+      "id": "ea210",
+      "name": "29 ORANGE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eda88": {
+      "importer": "gltf-scene",
+      "uuid": "058444c5-e6c4-4c13-b1e7-a3e6efb234da@eda88",
+      "displayName": "",
+      "id": "eda88",
+      "name": "floatplane.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "058444c5-e6c4-4c13-b1e7-a3e6efb234da@235d1",
+        "058444c5-e6c4-4c13-b1e7-a3e6efb234da@b22d3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "058444c5-e6c4-4c13-b1e7-a3e6efb234da@2cb9c",
+        "058444c5-e6c4-4c13-b1e7-a3e6efb234da@17976",
+        "058444c5-e6c4-4c13-b1e7-a3e6efb234da@ea210",
+        "058444c5-e6c4-4c13-b1e7-a3e6efb234da@3759b",
+        "058444c5-e6c4-4c13-b1e7-a3e6efb234da@e3080"
+      ],
+      "scenes": [
+        "058444c5-e6c4-4c13-b1e7-a3e6efb234da@eda88"
+      ]
+    }
+  }
+}

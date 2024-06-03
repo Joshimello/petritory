@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "90ce9ae9-c6af-45d6-8f0e-a0d0329af735",
+  "files": [],
+  "subMetas": {
+    "a6c21": {
+      "importer": "gltf-mesh",
+      "uuid": "90ce9ae9-c6af-45d6-8f0e-a0d0329af735@a6c21",
+      "displayName": "",
+      "id": "a6c21",
+      "name": "building-restuarant-china.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3894
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "90ce9ae9-c6af-45d6-8f0e-a0d0329af735@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2bd90": {
+      "importer": "gltf-scene",
+      "uuid": "90ce9ae9-c6af-45d6-8f0e-a0d0329af735@2bd90",
+      "displayName": "",
+      "id": "2bd90",
+      "name": "building-restuarant-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "90ce9ae9-c6af-45d6-8f0e-a0d0329af735@a6c21"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "90ce9ae9-c6af-45d6-8f0e-a0d0329af735@ccd45"
+      ],
+      "scenes": [
+        "90ce9ae9-c6af-45d6-8f0e-a0d0329af735@2bd90"
+      ]
+    }
+  }
+}

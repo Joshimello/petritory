@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2ac6be6a-c8c9-4a29-a0d3-f819277e8ac1",
+  "files": [],
+  "subMetas": {
+    "0dba9": {
+      "importer": "gltf-mesh",
+      "uuid": "2ac6be6a-c8c9-4a29-a0d3-f819277e8ac1@0dba9",
+      "displayName": "",
+      "id": "0dba9",
+      "name": "tire.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 90
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2ac6be6a-c8c9-4a29-a0d3-f819277e8ac1@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "106c6": {
+      "importer": "gltf-scene",
+      "uuid": "2ac6be6a-c8c9-4a29-a0d3-f819277e8ac1@106c6",
+      "displayName": "",
+      "id": "106c6",
+      "name": "tire.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2ac6be6a-c8c9-4a29-a0d3-f819277e8ac1@0dba9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2ac6be6a-c8c9-4a29-a0d3-f819277e8ac1@ccd45"
+      ],
+      "scenes": [
+        "2ac6be6a-c8c9-4a29-a0d3-f819277e8ac1@106c6"
+      ]
+    }
+  }
+}

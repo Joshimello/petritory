@@ -1,0 +1,248 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce",
+  "files": [],
+  "subMetas": {
+    "21842": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@21842",
+      "displayName": "",
+      "id": "21842",
+      "name": "bulldozer-front.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 324
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "80183": {
+      "importer": "gltf-scene",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@80183",
+      "displayName": "",
+      "id": "80183",
+      "name": "bulldozer.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0d6f8": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@0d6f8",
+      "displayName": "",
+      "id": "0d6f8",
+      "name": "bulldozer-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 274
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "35acf": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@35acf",
+      "displayName": "",
+      "id": "35acf",
+      "name": "bulldozer-belt.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 224
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7fbca": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@7fbca",
+      "displayName": "",
+      "id": "7fbca",
+      "name": "bulldozer-chassis.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 188
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "04306": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@04306",
+      "displayName": "",
+      "id": "04306",
+      "name": "bulldozer-wheel_B.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6d3ea": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@6d3ea",
+      "displayName": "",
+      "id": "6d3ea",
+      "name": "bulldozer-wheel_F.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1e78b": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@1e78b",
+      "displayName": "",
+      "id": "1e78b",
+      "name": "bulldozer-wheel-top_TB.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "82eee": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@82eee",
+      "displayName": "",
+      "id": "82eee",
+      "name": "bulldozer-wheel_TC.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9fe0a": {
+      "importer": "gltf-mesh",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@9fe0a",
+      "displayName": "",
+      "id": "9fe0a",
+      "name": "bulldozer-wheel_TF.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@0d6f8",
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@35acf",
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@7fbca",
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@21842",
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@04306",
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@6d3ea",
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@1e78b",
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@82eee",
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@9fe0a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@ccd45"
+      ],
+      "scenes": [
+        "fe8a6e52-e1c4-4f0d-92ae-bb6835fa25ce@80183"
+      ]
+    }
+  }
+}

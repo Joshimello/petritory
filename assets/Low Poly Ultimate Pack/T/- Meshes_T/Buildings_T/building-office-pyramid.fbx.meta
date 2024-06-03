@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "25286c66-0513-4746-a227-5487cc4b8582",
+  "files": [],
+  "subMetas": {
+    "82926": {
+      "importer": "gltf-mesh",
+      "uuid": "25286c66-0513-4746-a227-5487cc4b8582@82926",
+      "displayName": "",
+      "id": "82926",
+      "name": "building-office-pyramid.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 4889
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "25286c66-0513-4746-a227-5487cc4b8582@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3ec6e": {
+      "importer": "gltf-scene",
+      "uuid": "25286c66-0513-4746-a227-5487cc4b8582@3ec6e",
+      "displayName": "",
+      "id": "3ec6e",
+      "name": "building-office-pyramid.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "25286c66-0513-4746-a227-5487cc4b8582@82926"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "25286c66-0513-4746-a227-5487cc4b8582@ccd45"
+      ],
+      "scenes": [
+        "25286c66-0513-4746-a227-5487cc4b8582@3ec6e"
+      ]
+    }
+  }
+}

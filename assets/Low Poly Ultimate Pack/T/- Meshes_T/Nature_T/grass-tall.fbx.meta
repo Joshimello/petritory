@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ea8a29dc-1763-4455-9a3e-017cce883bd7",
+  "files": [],
+  "subMetas": {
+    "a991c": {
+      "importer": "gltf-mesh",
+      "uuid": "ea8a29dc-1763-4455-9a3e-017cce883bd7@a991c",
+      "displayName": "",
+      "id": "a991c",
+      "name": "grass-tall.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 56
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ea8a29dc-1763-4455-9a3e-017cce883bd7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4447d": {
+      "importer": "gltf-scene",
+      "uuid": "ea8a29dc-1763-4455-9a3e-017cce883bd7@4447d",
+      "displayName": "",
+      "id": "4447d",
+      "name": "grass-tall.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ea8a29dc-1763-4455-9a3e-017cce883bd7@a991c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ea8a29dc-1763-4455-9a3e-017cce883bd7@ccd45"
+      ],
+      "scenes": [
+        "ea8a29dc-1763-4455-9a3e-017cce883bd7@4447d"
+      ]
+    }
+  }
+}

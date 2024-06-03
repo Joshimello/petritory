@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c669614b-05a4-40df-8bc0-82e332c55b0b",
+  "files": [],
+  "subMetas": {
+    "46f81": {
+      "importer": "gltf-mesh",
+      "uuid": "c669614b-05a4-40df-8bc0-82e332c55b0b@46f81",
+      "displayName": "",
+      "id": "46f81",
+      "name": "carpet-rolled.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "c669614b-05a4-40df-8bc0-82e332c55b0b@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e402d": {
+      "importer": "gltf-scene",
+      "uuid": "c669614b-05a4-40df-8bc0-82e332c55b0b@e402d",
+      "displayName": "",
+      "id": "e402d",
+      "name": "carpet-rolled.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c669614b-05a4-40df-8bc0-82e332c55b0b@46f81"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c669614b-05a4-40df-8bc0-82e332c55b0b@1a94b"
+      ],
+      "scenes": [
+        "c669614b-05a4-40df-8bc0-82e332c55b0b@e402d"
+      ]
+    }
+  }
+}

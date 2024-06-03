@@ -1,0 +1,113 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6af164a8-aeca-4415-8db3-a078edb7fe03",
+  "files": [],
+  "subMetas": {
+    "54384": {
+      "importer": "gltf-scene",
+      "uuid": "6af164a8-aeca-4415-8db3-a078edb7fe03@54384",
+      "displayName": "",
+      "id": "54384",
+      "name": "egypt-statue-cat.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63763": {
+      "importer": "gltf-mesh",
+      "uuid": "6af164a8-aeca-4415-8db3-a078edb7fe03@63763",
+      "displayName": "",
+      "id": "63763",
+      "name": "egypt-statue-cat.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 258
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "6af164a8-aeca-4415-8db3-a078edb7fe03@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "6af164a8-aeca-4415-8db3-a078edb7fe03@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6af164a8-aeca-4415-8db3-a078edb7fe03@63763"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6af164a8-aeca-4415-8db3-a078edb7fe03@780be",
+        "6af164a8-aeca-4415-8db3-a078edb7fe03@e79de"
+      ],
+      "scenes": [
+        "6af164a8-aeca-4415-8db3-a078edb7fe03@54384"
+      ]
+    }
+  }
+}

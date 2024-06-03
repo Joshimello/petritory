@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "00b7e863-bfe8-48f0-bd72-5a323e810452",
+  "files": [],
+  "subMetas": {
+    "95c36": {
+      "importer": "gltf-mesh",
+      "uuid": "00b7e863-bfe8-48f0-bd72-5a323e810452@95c36",
+      "displayName": "",
+      "id": "95c36",
+      "name": "cannonball.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "00b7e863-bfe8-48f0-bd72-5a323e810452@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d648f": {
+      "importer": "gltf-scene",
+      "uuid": "00b7e863-bfe8-48f0-bd72-5a323e810452@d648f",
+      "displayName": "",
+      "id": "d648f",
+      "name": "cannonball.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "00b7e863-bfe8-48f0-bd72-5a323e810452@95c36"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "00b7e863-bfe8-48f0-bd72-5a323e810452@3759b"
+      ],
+      "scenes": [
+        "00b7e863-bfe8-48f0-bd72-5a323e810452@d648f"
+      ]
+    }
+  }
+}

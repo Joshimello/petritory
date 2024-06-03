@@ -1,0 +1,210 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "451727fb-8de9-465c-adc7-51d300e3405d",
+  "files": [],
+  "subMetas": {
+    "21456": {
+      "importer": "gltf-mesh",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@21456",
+      "displayName": "",
+      "id": "21456",
+      "name": "freight-train-wheel_F1.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "28167": {
+      "importer": "gltf-scene",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@28167",
+      "displayName": "",
+      "id": "28167",
+      "name": "freight-train.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "978c9": {
+      "importer": "gltf-mesh",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@978c9",
+      "displayName": "",
+      "id": "978c9",
+      "name": "freight-train-1.base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1130
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a3787": {
+      "importer": "gltf-mesh",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@a3787",
+      "displayName": "",
+      "id": "a3787",
+      "name": "freight-train-wheel_B1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7f1dc": {
+      "importer": "gltf-mesh",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@7f1dc",
+      "displayName": "",
+      "id": "7f1dc",
+      "name": "freight-train-wheel_B2.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e3d7": {
+      "importer": "gltf-mesh",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@5e3d7",
+      "displayName": "",
+      "id": "5e3d7",
+      "name": "freight-train-wheel-frame_B.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3b1d": {
+      "importer": "gltf-mesh",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@b3b1d",
+      "displayName": "",
+      "id": "b3b1d",
+      "name": "freight-train-wheel_F2.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "738d1": {
+      "importer": "gltf-mesh",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@738d1",
+      "displayName": "",
+      "id": "738d1",
+      "name": "freight-train-wheel-frame_F.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "451727fb-8de9-465c-adc7-51d300e3405d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "451727fb-8de9-465c-adc7-51d300e3405d@978c9",
+        "451727fb-8de9-465c-adc7-51d300e3405d@a3787",
+        "451727fb-8de9-465c-adc7-51d300e3405d@7f1dc",
+        "451727fb-8de9-465c-adc7-51d300e3405d@5e3d7",
+        "451727fb-8de9-465c-adc7-51d300e3405d@b3b1d",
+        "451727fb-8de9-465c-adc7-51d300e3405d@21456",
+        "451727fb-8de9-465c-adc7-51d300e3405d@738d1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "451727fb-8de9-465c-adc7-51d300e3405d@ccd45"
+      ],
+      "scenes": [
+        "451727fb-8de9-465c-adc7-51d300e3405d@28167"
+      ]
+    }
+  }
+}

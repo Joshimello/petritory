@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e08910b5-4a67-4f99-9fc5-b3f0058fce08",
+  "files": [],
+  "subMetas": {
+    "63d66": {
+      "importer": "gltf-mesh",
+      "uuid": "e08910b5-4a67-4f99-9fc5-b3f0058fce08@63d66",
+      "displayName": "",
+      "id": "63d66",
+      "name": "scifi-resource-canister.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "e08910b5-4a67-4f99-9fc5-b3f0058fce08@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0631": {
+      "importer": "gltf-scene",
+      "uuid": "e08910b5-4a67-4f99-9fc5-b3f0058fce08@c0631",
+      "displayName": "",
+      "id": "c0631",
+      "name": "scifi-resource-canister.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e08910b5-4a67-4f99-9fc5-b3f0058fce08@63d66"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e08910b5-4a67-4f99-9fc5-b3f0058fce08@ccd45"
+      ],
+      "scenes": [
+        "e08910b5-4a67-4f99-9fc5-b3f0058fce08@c0631"
+      ]
+    }
+  }
+}

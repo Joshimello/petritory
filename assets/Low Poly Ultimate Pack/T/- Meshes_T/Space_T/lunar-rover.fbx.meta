@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "687ea80c-9888-4046-914e-f8af2e1de6c7",
+  "files": [],
+  "subMetas": {
+    "89271": {
+      "importer": "gltf-scene",
+      "uuid": "687ea80c-9888-4046-914e-f8af2e1de6c7@89271",
+      "displayName": "",
+      "id": "89271",
+      "name": "lunar-rover.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "97630": {
+      "importer": "gltf-mesh",
+      "uuid": "687ea80c-9888-4046-914e-f8af2e1de6c7@97630",
+      "displayName": "",
+      "id": "97630",
+      "name": "lunar-rover-base_BL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f2251": {
+      "importer": "gltf-mesh",
+      "uuid": "687ea80c-9888-4046-914e-f8af2e1de6c7@f2251",
+      "displayName": "",
+      "id": "f2251",
+      "name": "lunar-rover-wheel.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6b1b2": {
+      "importer": "gltf-mesh",
+      "uuid": "687ea80c-9888-4046-914e-f8af2e1de6c7@6b1b2",
+      "displayName": "",
+      "id": "6b1b2",
+      "name": "lunar-rover-base_FR.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9c4e6": {
+      "importer": "gltf-mesh",
+      "uuid": "687ea80c-9888-4046-914e-f8af2e1de6c7@9c4e6",
+      "displayName": "",
+      "id": "9c4e6",
+      "name": "lunar-rover-base_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1fb81": {
+      "importer": "gltf-mesh",
+      "uuid": "687ea80c-9888-4046-914e-f8af2e1de6c7@1fb81",
+      "displayName": "",
+      "id": "1fb81",
+      "name": "lunar-rover-base_BR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "687ea80c-9888-4046-914e-f8af2e1de6c7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "687ea80c-9888-4046-914e-f8af2e1de6c7@f2251",
+        "687ea80c-9888-4046-914e-f8af2e1de6c7@6b1b2",
+        "687ea80c-9888-4046-914e-f8af2e1de6c7@97630",
+        "687ea80c-9888-4046-914e-f8af2e1de6c7@9c4e6",
+        "687ea80c-9888-4046-914e-f8af2e1de6c7@1fb81"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "687ea80c-9888-4046-914e-f8af2e1de6c7@ccd45"
+      ],
+      "scenes": [
+        "687ea80c-9888-4046-914e-f8af2e1de6c7@89271"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ec782940-ba56-4dc2-b693-633ac8f264bc",
+  "files": [],
+  "subMetas": {
+    "1599b": {
+      "importer": "gltf-mesh",
+      "uuid": "ec782940-ba56-4dc2-b693-633ac8f264bc@1599b",
+      "displayName": "",
+      "id": "1599b",
+      "name": "steel-rod.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "ec782940-ba56-4dc2-b693-633ac8f264bc@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f44": {
+      "importer": "gltf-scene",
+      "uuid": "ec782940-ba56-4dc2-b693-633ac8f264bc@70f44",
+      "displayName": "",
+      "id": "70f44",
+      "name": "steel-rod.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ec782940-ba56-4dc2-b693-633ac8f264bc@1599b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ec782940-ba56-4dc2-b693-633ac8f264bc@e3080"
+      ],
+      "scenes": [
+        "ec782940-ba56-4dc2-b693-633ac8f264bc@70f44"
+      ]
+    }
+  }
+}

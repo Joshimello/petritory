@@ -1,0 +1,206 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762",
+  "files": [],
+  "subMetas": {
+    "28208": {
+      "importer": "gltf-mesh",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@28208",
+      "displayName": "",
+      "id": "28208",
+      "name": "scifi-robotic-arm-third.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "53623": {
+      "importer": "gltf-mesh",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@53623",
+      "displayName": "",
+      "id": "53623",
+      "name": "scifi-robotic-arm-second.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8a432": {
+      "importer": "gltf-mesh",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@8a432",
+      "displayName": "",
+      "id": "8a432",
+      "name": "scifi-robotic-arm-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 132
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d420f": {
+      "importer": "gltf-mesh",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@d420f",
+      "displayName": "",
+      "id": "d420f",
+      "name": "scifi-robotic-arm-first.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 94
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd617": {
+      "importer": "gltf-mesh",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@dd617",
+      "displayName": "",
+      "id": "dd617",
+      "name": "scifi-robotic-arm-hand.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d5715": {
+      "importer": "gltf-scene",
+      "uuid": "e7cf0507-2959-4661-b67a-c32e7e64a762@d5715",
+      "displayName": "",
+      "id": "d5715",
+      "name": "scifi-robotic-arm.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@8a432",
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@d420f",
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@53623",
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@28208",
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@dd617"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@e3080",
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@3759b",
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@9f402"
+      ],
+      "scenes": [
+        "e7cf0507-2959-4661-b67a-c32e7e64a762@d5715"
+      ]
+    }
+  }
+}

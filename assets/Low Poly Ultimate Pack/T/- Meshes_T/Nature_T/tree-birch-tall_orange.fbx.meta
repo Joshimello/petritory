@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4c9cd500-8887-4100-8483-de233c149d2b",
+  "files": [],
+  "subMetas": {
+    "ce2af": {
+      "importer": "gltf-mesh",
+      "uuid": "4c9cd500-8887-4100-8483-de233c149d2b@ce2af",
+      "displayName": "",
+      "id": "ce2af",
+      "name": "tree-birch-tall_orange.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 476
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4c9cd500-8887-4100-8483-de233c149d2b@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9479b": {
+      "importer": "gltf-scene",
+      "uuid": "4c9cd500-8887-4100-8483-de233c149d2b@9479b",
+      "displayName": "",
+      "id": "9479b",
+      "name": "tree-birch-tall_orange.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4c9cd500-8887-4100-8483-de233c149d2b@ce2af"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4c9cd500-8887-4100-8483-de233c149d2b@ccd45"
+      ],
+      "scenes": [
+        "4c9cd500-8887-4100-8483-de233c149d2b@9479b"
+      ]
+    }
+  }
+}

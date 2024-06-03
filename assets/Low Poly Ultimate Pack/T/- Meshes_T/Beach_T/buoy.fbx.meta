@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "32b73ee7-ef2f-4179-a876-e1c4b22072e3",
+  "files": [],
+  "subMetas": {
+    "9a1d3": {
+      "importer": "gltf-mesh",
+      "uuid": "32b73ee7-ef2f-4179-a876-e1c4b22072e3@9a1d3",
+      "displayName": "",
+      "id": "9a1d3",
+      "name": "buoy.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 64
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "32b73ee7-ef2f-4179-a876-e1c4b22072e3@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1837": {
+      "importer": "gltf-scene",
+      "uuid": "32b73ee7-ef2f-4179-a876-e1c4b22072e3@f1837",
+      "displayName": "",
+      "id": "f1837",
+      "name": "buoy.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "32b73ee7-ef2f-4179-a876-e1c4b22072e3@9a1d3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "32b73ee7-ef2f-4179-a876-e1c4b22072e3@ccd45"
+      ],
+      "scenes": [
+        "32b73ee7-ef2f-4179-a876-e1c4b22072e3@f1837"
+      ]
+    }
+  }
+}

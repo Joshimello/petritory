@@ -1,0 +1,153 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7b7cc431-39ce-408f-b792-b3826715b035",
+  "files": [],
+  "subMetas": {
+    "a5568": {
+      "importer": "gltf-mesh",
+      "uuid": "7b7cc431-39ce-408f-b792-b3826715b035@a5568",
+      "displayName": "",
+      "id": "a5568",
+      "name": "catapult-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 462
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8bf51": {
+      "importer": "gltf-mesh",
+      "uuid": "7b7cc431-39ce-408f-b792-b3826715b035@8bf51",
+      "displayName": "",
+      "id": "8bf51",
+      "name": "catapult-wheels_front.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 248
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfb25": {
+      "importer": "gltf-mesh",
+      "uuid": "7b7cc431-39ce-408f-b792-b3826715b035@bfb25",
+      "displayName": "",
+      "id": "bfb25",
+      "name": "catapult-projectile.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 158
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "20b76": {
+      "importer": "gltf-mesh",
+      "uuid": "7b7cc431-39ce-408f-b792-b3826715b035@20b76",
+      "displayName": "",
+      "id": "20b76",
+      "name": "catapult-wheels_back.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 248
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "7b7cc431-39ce-408f-b792-b3826715b035@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "62c8c": {
+      "importer": "gltf-scene",
+      "uuid": "7b7cc431-39ce-408f-b792-b3826715b035@62c8c",
+      "displayName": "",
+      "id": "62c8c",
+      "name": "catapult.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7b7cc431-39ce-408f-b792-b3826715b035@a5568",
+        "7b7cc431-39ce-408f-b792-b3826715b035@8bf51",
+        "7b7cc431-39ce-408f-b792-b3826715b035@bfb25",
+        "7b7cc431-39ce-408f-b792-b3826715b035@20b76"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7b7cc431-39ce-408f-b792-b3826715b035@ccd45"
+      ],
+      "scenes": [
+        "7b7cc431-39ce-408f-b792-b3826715b035@62c8c"
+      ]
+    }
+  }
+}

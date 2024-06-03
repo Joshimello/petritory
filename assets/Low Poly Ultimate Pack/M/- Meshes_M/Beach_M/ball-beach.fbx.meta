@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f09dd9bd-9228-474b-bbc8-2215db803a21",
+  "files": [],
+  "subMetas": {
+    "d044c": {
+      "importer": "gltf-mesh",
+      "uuid": "f09dd9bd-9228-474b-bbc8-2215db803a21@d044c",
+      "displayName": "",
+      "id": "d044c",
+      "name": "ball-beach.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 60
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f2df6": {
+      "importer": "gltf-material",
+      "uuid": "f09dd9bd-9228-474b-bbc8-2215db803a21@f2df6",
+      "displayName": "",
+      "id": "f2df6",
+      "name": "44 BLUE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "f09dd9bd-9228-474b-bbc8-2215db803a21@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "f09dd9bd-9228-474b-bbc8-2215db803a21@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "f09dd9bd-9228-474b-bbc8-2215db803a21@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5cda8": {
+      "importer": "gltf-scene",
+      "uuid": "f09dd9bd-9228-474b-bbc8-2215db803a21@5cda8",
+      "displayName": "",
+      "id": "5cda8",
+      "name": "ball-beach.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f09dd9bd-9228-474b-bbc8-2215db803a21@d044c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f09dd9bd-9228-474b-bbc8-2215db803a21@f2df6",
+        "f09dd9bd-9228-474b-bbc8-2215db803a21@780be",
+        "f09dd9bd-9228-474b-bbc8-2215db803a21@9f402",
+        "f09dd9bd-9228-474b-bbc8-2215db803a21@f542f"
+      ],
+      "scenes": [
+        "f09dd9bd-9228-474b-bbc8-2215db803a21@5cda8"
+      ]
+    }
+  }
+}

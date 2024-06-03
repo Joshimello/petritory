@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f5b5ad5c-961f-42b2-a8c9-98a7881056bd",
+  "files": [],
+  "subMetas": {
+    "3f88c": {
+      "importer": "gltf-mesh",
+      "uuid": "f5b5ad5c-961f-42b2-a8c9-98a7881056bd@3f88c",
+      "displayName": "",
+      "id": "3f88c",
+      "name": "bear_polar.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 720
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f5b5ad5c-961f-42b2-a8c9-98a7881056bd@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49cb0": {
+      "importer": "gltf-scene",
+      "uuid": "f5b5ad5c-961f-42b2-a8c9-98a7881056bd@49cb0",
+      "displayName": "",
+      "id": "49cb0",
+      "name": "bear_polar.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f5b5ad5c-961f-42b2-a8c9-98a7881056bd@3f88c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f5b5ad5c-961f-42b2-a8c9-98a7881056bd@ccd45"
+      ],
+      "scenes": [
+        "f5b5ad5c-961f-42b2-a8c9-98a7881056bd@49cb0"
+      ]
+    }
+  }
+}

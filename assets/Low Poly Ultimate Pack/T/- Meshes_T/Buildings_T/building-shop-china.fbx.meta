@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ab033857-8d68-4915-8369-56c895ffce86",
+  "files": [],
+  "subMetas": {
+    "ca164": {
+      "importer": "gltf-mesh",
+      "uuid": "ab033857-8d68-4915-8369-56c895ffce86@ca164",
+      "displayName": "",
+      "id": "ca164",
+      "name": "building-shop-china.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2526
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ab033857-8d68-4915-8369-56c895ffce86@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "87ef0": {
+      "importer": "gltf-scene",
+      "uuid": "ab033857-8d68-4915-8369-56c895ffce86@87ef0",
+      "displayName": "",
+      "id": "87ef0",
+      "name": "building-shop-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ab033857-8d68-4915-8369-56c895ffce86@ca164"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ab033857-8d68-4915-8369-56c895ffce86@ccd45"
+      ],
+      "scenes": [
+        "ab033857-8d68-4915-8369-56c895ffce86@87ef0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "31efd29b-5fb1-4396-947b-4a4a6a5306d3",
+  "files": [],
+  "subMetas": {
+    "ccee9": {
+      "importer": "gltf-mesh",
+      "uuid": "31efd29b-5fb1-4396-947b-4a4a6a5306d3@ccee9",
+      "displayName": "",
+      "id": "ccee9",
+      "name": "building-apartment-china.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 4359
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "31efd29b-5fb1-4396-947b-4a4a6a5306d3@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03cc4": {
+      "importer": "gltf-scene",
+      "uuid": "31efd29b-5fb1-4396-947b-4a4a6a5306d3@03cc4",
+      "displayName": "",
+      "id": "03cc4",
+      "name": "building-apartment-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "31efd29b-5fb1-4396-947b-4a4a6a5306d3@ccee9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "31efd29b-5fb1-4396-947b-4a4a6a5306d3@ccd45"
+      ],
+      "scenes": [
+        "31efd29b-5fb1-4396-947b-4a4a6a5306d3@03cc4"
+      ]
+    }
+  }
+}

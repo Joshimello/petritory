@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2fc34918-f178-408e-9ee6-62418c31f74d",
+  "files": [],
+  "subMetas": {
+    "ff0f7": {
+      "importer": "gltf-mesh",
+      "uuid": "2fc34918-f178-408e-9ee6-62418c31f74d@ff0f7",
+      "displayName": "",
+      "id": "ff0f7",
+      "name": "bass-guitar.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 383
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2fc34918-f178-408e-9ee6-62418c31f74d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2c9e0": {
+      "importer": "gltf-scene",
+      "uuid": "2fc34918-f178-408e-9ee6-62418c31f74d@2c9e0",
+      "displayName": "",
+      "id": "2c9e0",
+      "name": "bass-guitar.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2fc34918-f178-408e-9ee6-62418c31f74d@ff0f7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2fc34918-f178-408e-9ee6-62418c31f74d@ccd45"
+      ],
+      "scenes": [
+        "2fc34918-f178-408e-9ee6-62418c31f74d@2c9e0"
+      ]
+    }
+  }
+}

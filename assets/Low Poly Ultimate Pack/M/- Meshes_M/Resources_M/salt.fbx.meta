@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "389db95e-e32b-4ebe-acc0-8d1ad58e789c",
+  "files": [],
+  "subMetas": {
+    "41ac8": {
+      "importer": "gltf-mesh",
+      "uuid": "389db95e-e32b-4ebe-acc0-8d1ad58e789c@41ac8",
+      "displayName": "",
+      "id": "41ac8",
+      "name": "Cube.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 362
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5344a": {
+      "importer": "gltf-material",
+      "uuid": "389db95e-e32b-4ebe-acc0-8d1ad58e789c@5344a",
+      "displayName": "",
+      "id": "5344a",
+      "name": "47 BLUE-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b007a": {
+      "importer": "gltf-scene",
+      "uuid": "389db95e-e32b-4ebe-acc0-8d1ad58e789c@b007a",
+      "displayName": "",
+      "id": "b007a",
+      "name": "salt.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "389db95e-e32b-4ebe-acc0-8d1ad58e789c@41ac8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "389db95e-e32b-4ebe-acc0-8d1ad58e789c@5344a"
+      ],
+      "scenes": [
+        "389db95e-e32b-4ebe-acc0-8d1ad58e789c@b007a"
+      ]
+    }
+  }
+}

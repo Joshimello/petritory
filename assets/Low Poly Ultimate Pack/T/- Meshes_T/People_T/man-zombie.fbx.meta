@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "173ea39e-02b0-47d4-97d9-0ad5d1bc87ef",
+  "files": [],
+  "subMetas": {
+    "019c7": {
+      "importer": "gltf-mesh",
+      "uuid": "173ea39e-02b0-47d4-97d9-0ad5d1bc87ef@019c7",
+      "displayName": "",
+      "id": "019c7",
+      "name": "man-zombie.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 586
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "173ea39e-02b0-47d4-97d9-0ad5d1bc87ef@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f923": {
+      "importer": "gltf-scene",
+      "uuid": "173ea39e-02b0-47d4-97d9-0ad5d1bc87ef@9f923",
+      "displayName": "",
+      "id": "9f923",
+      "name": "man-zombie.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "173ea39e-02b0-47d4-97d9-0ad5d1bc87ef@019c7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "173ea39e-02b0-47d4-97d9-0ad5d1bc87ef@ccd45"
+      ],
+      "scenes": [
+        "173ea39e-02b0-47d4-97d9-0ad5d1bc87ef@9f923"
+      ]
+    }
+  }
+}

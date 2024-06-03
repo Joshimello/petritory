@@ -1,0 +1,229 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9",
+  "files": [],
+  "subMetas": {
+    "29b00": {
+      "importer": "gltf-mesh",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@29b00",
+      "displayName": "",
+      "id": "29b00",
+      "name": "car-truck-cement-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1328
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "12a03": {
+      "importer": "gltf-mesh",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@12a03",
+      "displayName": "",
+      "id": "12a03",
+      "name": "car-truck-cement-mixer.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 268
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "36f38": {
+      "importer": "gltf-mesh",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@36f38",
+      "displayName": "",
+      "id": "36f38",
+      "name": "car-truck-cement-wheel_BL1.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ea9f": {
+      "importer": "gltf-mesh",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@9ea9f",
+      "displayName": "",
+      "id": "9ea9f",
+      "name": "car-truck-cement-wheel_BL2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a92bf": {
+      "importer": "gltf-mesh",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@a92bf",
+      "displayName": "",
+      "id": "a92bf",
+      "name": "car-truck-cement-wheel_BR1.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bd494": {
+      "importer": "gltf-mesh",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@bd494",
+      "displayName": "",
+      "id": "bd494",
+      "name": "car-truck-cement-wheel_BR2.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 160
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c012b": {
+      "importer": "gltf-mesh",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@c012b",
+      "displayName": "",
+      "id": "c012b",
+      "name": "car-truck-cement-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "04885": {
+      "importer": "gltf-mesh",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@04885",
+      "displayName": "",
+      "id": "04885",
+      "name": "car-truck-cement-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 106
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cbf1a": {
+      "importer": "gltf-scene",
+      "uuid": "bf26d735-d381-4d4f-94a3-ac69d3d665e9@cbf1a",
+      "displayName": "",
+      "id": "cbf1a",
+      "name": "car-truck-cement.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@29b00",
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@12a03",
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@36f38",
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@9ea9f",
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@a92bf",
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@bd494",
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@c012b",
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@04885"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@ccd45"
+      ],
+      "scenes": [
+        "bf26d735-d381-4d4f-94a3-ac69d3d665e9@cbf1a"
+      ]
+    }
+  }
+}

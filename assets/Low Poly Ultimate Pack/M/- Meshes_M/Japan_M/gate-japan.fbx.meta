@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b6beec16-f408-4c80-9436-0209c834fa80",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "b6beec16-f408-4c80-9436-0209c834fa80@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "28533": {
+      "importer": "gltf-scene",
+      "uuid": "b6beec16-f408-4c80-9436-0209c834fa80@28533",
+      "displayName": "",
+      "id": "28533",
+      "name": "gate-japan.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1049": {
+      "importer": "gltf-mesh",
+      "uuid": "b6beec16-f408-4c80-9436-0209c834fa80@f1049",
+      "displayName": "",
+      "id": "f1049",
+      "name": "gate-japan.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 992
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "b6beec16-f408-4c80-9436-0209c834fa80@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "b6beec16-f408-4c80-9436-0209c834fa80@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2f69": {
+      "importer": "gltf-material",
+      "uuid": "b6beec16-f408-4c80-9436-0209c834fa80@e2f69",
+      "displayName": "",
+      "id": "e2f69",
+      "name": "41 BLUE-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "b6beec16-f408-4c80-9436-0209c834fa80@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "b6beec16-f408-4c80-9436-0209c834fa80@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b6beec16-f408-4c80-9436-0209c834fa80@f1049"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b6beec16-f408-4c80-9436-0209c834fa80@17976",
+        "b6beec16-f408-4c80-9436-0209c834fa80@76e16",
+        "b6beec16-f408-4c80-9436-0209c834fa80@70f6b",
+        "b6beec16-f408-4c80-9436-0209c834fa80@e2f69",
+        "b6beec16-f408-4c80-9436-0209c834fa80@ee087",
+        "b6beec16-f408-4c80-9436-0209c834fa80@e3080"
+      ],
+      "scenes": [
+        "b6beec16-f408-4c80-9436-0209c834fa80@28533"
+      ]
+    }
+  }
+}

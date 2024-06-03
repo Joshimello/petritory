@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "869c21d0-edc5-4f53-b196-865f6529d6e0",
+  "files": [],
+  "subMetas": {
+    "23235": {
+      "importer": "gltf-mesh",
+      "uuid": "869c21d0-edc5-4f53-b196-865f6529d6e0@23235",
+      "displayName": "",
+      "id": "23235",
+      "name": "bridge-japan.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "869c21d0-edc5-4f53-b196-865f6529d6e0@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aeec2": {
+      "importer": "gltf-scene",
+      "uuid": "869c21d0-edc5-4f53-b196-865f6529d6e0@aeec2",
+      "displayName": "",
+      "id": "aeec2",
+      "name": "bridge-japan.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "869c21d0-edc5-4f53-b196-865f6529d6e0@23235"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "869c21d0-edc5-4f53-b196-865f6529d6e0@ccd45"
+      ],
+      "scenes": [
+        "869c21d0-edc5-4f53-b196-865f6529d6e0@aeec2"
+      ]
+    }
+  }
+}

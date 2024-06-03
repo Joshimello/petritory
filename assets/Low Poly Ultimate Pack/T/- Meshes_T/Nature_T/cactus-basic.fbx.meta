@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "de897afa-7169-46b7-8e3b-07b2908ca17f",
+  "files": [],
+  "subMetas": {
+    "eff0c": {
+      "importer": "gltf-mesh",
+      "uuid": "de897afa-7169-46b7-8e3b-07b2908ca17f@eff0c",
+      "displayName": "",
+      "id": "eff0c",
+      "name": "cactus-basic.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "de897afa-7169-46b7-8e3b-07b2908ca17f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6176": {
+      "importer": "gltf-scene",
+      "uuid": "de897afa-7169-46b7-8e3b-07b2908ca17f@e6176",
+      "displayName": "",
+      "id": "e6176",
+      "name": "cactus-basic.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "de897afa-7169-46b7-8e3b-07b2908ca17f@eff0c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "de897afa-7169-46b7-8e3b-07b2908ca17f@ccd45"
+      ],
+      "scenes": [
+        "de897afa-7169-46b7-8e3b-07b2908ca17f@e6176"
+      ]
+    }
+  }
+}

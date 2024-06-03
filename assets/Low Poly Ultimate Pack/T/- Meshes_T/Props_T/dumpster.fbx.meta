@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a0e5e179-741b-4296-adca-1f11dd7cafa6",
+  "files": [],
+  "subMetas": {
+    "e2c7c": {
+      "importer": "gltf-mesh",
+      "uuid": "a0e5e179-741b-4296-adca-1f11dd7cafa6@e2c7c",
+      "displayName": "",
+      "id": "e2c7c",
+      "name": "dumpster.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 328
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a0e5e179-741b-4296-adca-1f11dd7cafa6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d39c0": {
+      "importer": "gltf-scene",
+      "uuid": "a0e5e179-741b-4296-adca-1f11dd7cafa6@d39c0",
+      "displayName": "",
+      "id": "d39c0",
+      "name": "dumpster.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a0e5e179-741b-4296-adca-1f11dd7cafa6@e2c7c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a0e5e179-741b-4296-adca-1f11dd7cafa6@ccd45"
+      ],
+      "scenes": [
+        "a0e5e179-741b-4296-adca-1f11dd7cafa6@d39c0"
+      ]
+    }
+  }
+}

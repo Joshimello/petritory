@@ -1,0 +1,291 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27280": {
+      "importer": "gltf-mesh",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@27280",
+      "displayName": "",
+      "id": "27280",
+      "name": "car-tow-truck_BR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "62423": {
+      "importer": "gltf-mesh",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@62423",
+      "displayName": "",
+      "id": "62423",
+      "name": "car-tow-truck-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "86491": {
+      "importer": "gltf-material",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@86491",
+      "displayName": "",
+      "id": "86491",
+      "name": "61 EMISSION-ORANGE.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b1723": {
+      "importer": "gltf-mesh",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@b1723",
+      "displayName": "",
+      "id": "b1723",
+      "name": "car-tow-truck-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1180
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5db50": {
+      "importer": "gltf-mesh",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@5db50",
+      "displayName": "",
+      "id": "5db50",
+      "name": "car-tow-truck-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5ad4c": {
+      "importer": "gltf-mesh",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@5ad4c",
+      "displayName": "",
+      "id": "5ad4c",
+      "name": "car-tow-truck-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 122
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df3b8": {
+      "importer": "gltf-material",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@df3b8",
+      "displayName": "",
+      "id": "df3b8",
+      "name": "42 BLUE-DARK.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "32adc": {
+      "importer": "gltf-scene",
+      "uuid": "15e28022-5962-43e0-bc66-c566bbfa22f4@32adc",
+      "displayName": "",
+      "id": "32adc",
+      "name": "car-tow-truck.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@b1723",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@62423",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@27280",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@5db50",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@5ad4c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@17976",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@1a94b",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@fc633",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@e3080",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@76e16",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@3759b",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@86491",
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@df3b8"
+      ],
+      "scenes": [
+        "15e28022-5962-43e0-bc66-c566bbfa22f4@32adc"
+      ]
+    }
+  }
+}

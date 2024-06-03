@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "31ff10e0-6fd1-4f41-905c-ed338d54024e",
+  "files": [],
+  "subMetas": {
+    "2214e": {
+      "importer": "gltf-mesh",
+      "uuid": "31ff10e0-6fd1-4f41-905c-ed338d54024e@2214e",
+      "displayName": "",
+      "id": "2214e",
+      "name": "woman-geisha.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 418
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "31ff10e0-6fd1-4f41-905c-ed338d54024e@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "31ff10e0-6fd1-4f41-905c-ed338d54024e@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "093bf": {
+      "importer": "gltf-material",
+      "uuid": "31ff10e0-6fd1-4f41-905c-ed338d54024e@093bf",
+      "displayName": "",
+      "id": "093bf",
+      "name": "31 YELLOW-LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "31ff10e0-6fd1-4f41-905c-ed338d54024e@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "31ff10e0-6fd1-4f41-905c-ed338d54024e@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5bc4": {
+      "importer": "gltf-scene",
+      "uuid": "31ff10e0-6fd1-4f41-905c-ed338d54024e@a5bc4",
+      "displayName": "",
+      "id": "a5bc4",
+      "name": "woman-geisha.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "31ff10e0-6fd1-4f41-905c-ed338d54024e@2214e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "31ff10e0-6fd1-4f41-905c-ed338d54024e@4276f",
+        "31ff10e0-6fd1-4f41-905c-ed338d54024e@1a94b",
+        "31ff10e0-6fd1-4f41-905c-ed338d54024e@093bf",
+        "31ff10e0-6fd1-4f41-905c-ed338d54024e@76e16",
+        "31ff10e0-6fd1-4f41-905c-ed338d54024e@3759b"
+      ],
+      "scenes": [
+        "31ff10e0-6fd1-4f41-905c-ed338d54024e@a5bc4"
+      ]
+    }
+  }
+}

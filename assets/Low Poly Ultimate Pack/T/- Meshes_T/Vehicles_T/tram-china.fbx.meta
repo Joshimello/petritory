@@ -1,0 +1,134 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "171808b8-b743-4d3f-8eee-94a22cf9842f",
+  "files": [],
+  "subMetas": {
+    "8be7c": {
+      "importer": "gltf-mesh",
+      "uuid": "171808b8-b743-4d3f-8eee-94a22cf9842f@8be7c",
+      "displayName": "",
+      "id": "8be7c",
+      "name": "tram-china-wheel_F.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8360f": {
+      "importer": "gltf-mesh",
+      "uuid": "171808b8-b743-4d3f-8eee-94a22cf9842f@8360f",
+      "displayName": "",
+      "id": "8360f",
+      "name": "tram-china-wheel_B.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3b1d3": {
+      "importer": "gltf-mesh",
+      "uuid": "171808b8-b743-4d3f-8eee-94a22cf9842f@3b1d3",
+      "displayName": "",
+      "id": "3b1d3",
+      "name": "tram-china-base.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 1472
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "171808b8-b743-4d3f-8eee-94a22cf9842f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "39f8f": {
+      "importer": "gltf-scene",
+      "uuid": "171808b8-b743-4d3f-8eee-94a22cf9842f@39f8f",
+      "displayName": "",
+      "id": "39f8f",
+      "name": "tram-china.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "171808b8-b743-4d3f-8eee-94a22cf9842f@8be7c",
+        "171808b8-b743-4d3f-8eee-94a22cf9842f@8360f",
+        "171808b8-b743-4d3f-8eee-94a22cf9842f@3b1d3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "171808b8-b743-4d3f-8eee-94a22cf9842f@ccd45"
+      ],
+      "scenes": [
+        "171808b8-b743-4d3f-8eee-94a22cf9842f@39f8f"
+      ]
+    }
+  }
+}

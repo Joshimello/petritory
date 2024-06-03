@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "26c956d5-9c0b-4a7e-94bd-1e8d695f8318",
+  "files": [],
+  "subMetas": {
+    "98204": {
+      "importer": "gltf-mesh",
+      "uuid": "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@98204",
+      "displayName": "",
+      "id": "98204",
+      "name": "bumper-cars-booth.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1052
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df3b8": {
+      "importer": "gltf-material",
+      "uuid": "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@df3b8",
+      "displayName": "",
+      "id": "df3b8",
+      "name": "42 BLUE-DARK.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1368b": {
+      "importer": "gltf-scene",
+      "uuid": "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@1368b",
+      "displayName": "",
+      "id": "1368b",
+      "name": "bumper-cars-booth.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@98204"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@1a94b",
+        "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@76e16",
+        "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@7441f",
+        "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@3759b",
+        "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@df3b8"
+      ],
+      "scenes": [
+        "26c956d5-9c0b-4a7e-94bd-1e8d695f8318@1368b"
+      ]
+    }
+  }
+}

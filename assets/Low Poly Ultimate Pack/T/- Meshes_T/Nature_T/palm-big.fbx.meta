@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4647b733-9a6d-410d-b6eb-2d11ac696b3e",
+  "files": [],
+  "subMetas": {
+    "a69bd": {
+      "importer": "gltf-mesh",
+      "uuid": "4647b733-9a6d-410d-b6eb-2d11ac696b3e@a69bd",
+      "displayName": "",
+      "id": "a69bd",
+      "name": "palm-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 335
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "4647b733-9a6d-410d-b6eb-2d11ac696b3e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e1bb": {
+      "importer": "gltf-scene",
+      "uuid": "4647b733-9a6d-410d-b6eb-2d11ac696b3e@5e1bb",
+      "displayName": "",
+      "id": "5e1bb",
+      "name": "palm-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4647b733-9a6d-410d-b6eb-2d11ac696b3e@a69bd"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4647b733-9a6d-410d-b6eb-2d11ac696b3e@ccd45"
+      ],
+      "scenes": [
+        "4647b733-9a6d-410d-b6eb-2d11ac696b3e@5e1bb"
+      ]
+    }
+  }
+}

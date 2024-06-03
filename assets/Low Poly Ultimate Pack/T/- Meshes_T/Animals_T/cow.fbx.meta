@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "eb7ee1f2-2c4a-4c97-a25d-8872fa06e992",
+  "files": [],
+  "subMetas": {
+    "62d57": {
+      "importer": "gltf-mesh",
+      "uuid": "eb7ee1f2-2c4a-4c97-a25d-8872fa06e992@62d57",
+      "displayName": "",
+      "id": "62d57",
+      "name": "cow.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1236
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "eb7ee1f2-2c4a-4c97-a25d-8872fa06e992@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "712d1": {
+      "importer": "gltf-scene",
+      "uuid": "eb7ee1f2-2c4a-4c97-a25d-8872fa06e992@712d1",
+      "displayName": "",
+      "id": "712d1",
+      "name": "cow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "eb7ee1f2-2c4a-4c97-a25d-8872fa06e992@62d57"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "eb7ee1f2-2c4a-4c97-a25d-8872fa06e992@ccd45"
+      ],
+      "scenes": [
+        "eb7ee1f2-2c4a-4c97-a25d-8872fa06e992@712d1"
+      ]
+    }
+  }
+}

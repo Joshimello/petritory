@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dea05f28-4c6c-438c-bcf4-954dd21abe95",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "dea05f28-4c6c-438c-bcf4-954dd21abe95@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "37bba": {
+      "importer": "gltf-mesh",
+      "uuid": "dea05f28-4c6c-438c-bcf4-954dd21abe95@37bba",
+      "displayName": "",
+      "id": "37bba",
+      "name": "farm-house.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1076
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "dea05f28-4c6c-438c-bcf4-954dd21abe95@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "dea05f28-4c6c-438c-bcf4-954dd21abe95@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "dea05f28-4c6c-438c-bcf4-954dd21abe95@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "dea05f28-4c6c-438c-bcf4-954dd21abe95@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "52b63": {
+      "importer": "gltf-scene",
+      "uuid": "dea05f28-4c6c-438c-bcf4-954dd21abe95@52b63",
+      "displayName": "",
+      "id": "52b63",
+      "name": "farm-house.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dea05f28-4c6c-438c-bcf4-954dd21abe95@37bba"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "dea05f28-4c6c-438c-bcf4-954dd21abe95@1a94b",
+        "dea05f28-4c6c-438c-bcf4-954dd21abe95@3759b",
+        "dea05f28-4c6c-438c-bcf4-954dd21abe95@7564b",
+        "dea05f28-4c6c-438c-bcf4-954dd21abe95@d8a54",
+        "dea05f28-4c6c-438c-bcf4-954dd21abe95@17976"
+      ],
+      "scenes": [
+        "dea05f28-4c6c-438c-bcf4-954dd21abe95@52b63"
+      ]
+    }
+  }
+}

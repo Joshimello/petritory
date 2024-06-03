@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "00428e47-4079-4890-970b-9336f9038096",
+  "files": [],
+  "subMetas": {
+    "bda23": {
+      "importer": "gltf-mesh",
+      "uuid": "00428e47-4079-4890-970b-9336f9038096@bda23",
+      "displayName": "",
+      "id": "bda23",
+      "name": "tree-oak_winter.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 711
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "00428e47-4079-4890-970b-9336f9038096@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c2699": {
+      "importer": "gltf-scene",
+      "uuid": "00428e47-4079-4890-970b-9336f9038096@c2699",
+      "displayName": "",
+      "id": "c2699",
+      "name": "tree-oak_white.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "00428e47-4079-4890-970b-9336f9038096@bda23"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "00428e47-4079-4890-970b-9336f9038096@ccd45"
+      ],
+      "scenes": [
+        "00428e47-4079-4890-970b-9336f9038096@c2699"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "5f0250c1-fe35-4af4-a185-6c48615dd6f4",
+  "files": [],
+  "subMetas": {
+    "6b129": {
+      "importer": "gltf-mesh",
+      "uuid": "5f0250c1-fe35-4af4-a185-6c48615dd6f4@6b129",
+      "displayName": "",
+      "id": "6b129",
+      "name": "man-cowboy.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 610
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "5f0250c1-fe35-4af4-a185-6c48615dd6f4@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "012e5": {
+      "importer": "gltf-scene",
+      "uuid": "5f0250c1-fe35-4af4-a185-6c48615dd6f4@012e5",
+      "displayName": "",
+      "id": "012e5",
+      "name": "man-cowboy.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "5f0250c1-fe35-4af4-a185-6c48615dd6f4@6b129"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "5f0250c1-fe35-4af4-a185-6c48615dd6f4@ccd45"
+      ],
+      "scenes": [
+        "5f0250c1-fe35-4af4-a185-6c48615dd6f4@012e5"
+      ]
+    }
+  }
+}

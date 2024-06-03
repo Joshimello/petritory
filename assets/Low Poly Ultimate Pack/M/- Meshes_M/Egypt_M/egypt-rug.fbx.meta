@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3d6bfc4f-faf7-4af8-a7f2-199a70e41e50",
+  "files": [],
+  "subMetas": {
+    "b74bf": {
+      "importer": "gltf-mesh",
+      "uuid": "3d6bfc4f-faf7-4af8-a7f2-199a70e41e50@b74bf",
+      "displayName": "",
+      "id": "b74bf",
+      "name": "egypt-rug.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 204
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "3d6bfc4f-faf7-4af8-a7f2-199a70e41e50@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71aed": {
+      "importer": "gltf-scene",
+      "uuid": "3d6bfc4f-faf7-4af8-a7f2-199a70e41e50@71aed",
+      "displayName": "",
+      "id": "71aed",
+      "name": "egypt-rug.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3d6bfc4f-faf7-4af8-a7f2-199a70e41e50@b74bf"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3d6bfc4f-faf7-4af8-a7f2-199a70e41e50@1a94b"
+      ],
+      "scenes": [
+        "3d6bfc4f-faf7-4af8-a7f2-199a70e41e50@71aed"
+      ]
+    }
+  }
+}

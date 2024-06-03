@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b4918421-fc1d-4870-83f2-c0f816dfa03a",
+  "files": [],
+  "subMetas": {
+    "554bb": {
+      "importer": "gltf-mesh",
+      "uuid": "b4918421-fc1d-4870-83f2-c0f816dfa03a@554bb",
+      "displayName": "",
+      "id": "554bb",
+      "name": "man-golf.002.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 508
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b4918421-fc1d-4870-83f2-c0f816dfa03a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "805a6": {
+      "importer": "gltf-scene",
+      "uuid": "b4918421-fc1d-4870-83f2-c0f816dfa03a@805a6",
+      "displayName": "",
+      "id": "805a6",
+      "name": "man-golf.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b4918421-fc1d-4870-83f2-c0f816dfa03a@554bb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b4918421-fc1d-4870-83f2-c0f816dfa03a@ccd45"
+      ],
+      "scenes": [
+        "b4918421-fc1d-4870-83f2-c0f816dfa03a@805a6"
+      ]
+    }
+  }
+}

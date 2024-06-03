@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7db0673e-4e88-4e29-b9e8-5013169374b1",
+  "files": [],
+  "subMetas": {
+    "ed670": {
+      "importer": "gltf-mesh",
+      "uuid": "7db0673e-4e88-4e29-b9e8-5013169374b1@ed670",
+      "displayName": "",
+      "id": "ed670",
+      "name": "well.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 492
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "7db0673e-4e88-4e29-b9e8-5013169374b1@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "efa39": {
+      "importer": "gltf-scene",
+      "uuid": "7db0673e-4e88-4e29-b9e8-5013169374b1@efa39",
+      "displayName": "",
+      "id": "efa39",
+      "name": "well.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7db0673e-4e88-4e29-b9e8-5013169374b1@ed670"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7db0673e-4e88-4e29-b9e8-5013169374b1@ccd45"
+      ],
+      "scenes": [
+        "7db0673e-4e88-4e29-b9e8-5013169374b1@efa39"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c42cbe1b-90b2-415b-a20f-2f9562fea824",
+  "files": [],
+  "subMetas": {
+    "e584d": {
+      "importer": "gltf-mesh",
+      "uuid": "c42cbe1b-90b2-415b-a20f-2f9562fea824@e584d",
+      "displayName": "",
+      "id": "e584d",
+      "name": "carbon-fiber.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "c42cbe1b-90b2-415b-a20f-2f9562fea824@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e1c53": {
+      "importer": "gltf-scene",
+      "uuid": "c42cbe1b-90b2-415b-a20f-2f9562fea824@e1c53",
+      "displayName": "",
+      "id": "e1c53",
+      "name": "carbon-fiber.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c42cbe1b-90b2-415b-a20f-2f9562fea824@e584d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c42cbe1b-90b2-415b-a20f-2f9562fea824@e3080"
+      ],
+      "scenes": [
+        "c42cbe1b-90b2-415b-a20f-2f9562fea824@e1c53"
+      ]
+    }
+  }
+}

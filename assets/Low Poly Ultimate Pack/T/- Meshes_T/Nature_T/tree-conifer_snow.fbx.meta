@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d7aa8c2c-97b9-4292-b479-52e2568030f6",
+  "files": [],
+  "subMetas": {
+    "df9bb": {
+      "importer": "gltf-mesh",
+      "uuid": "d7aa8c2c-97b9-4292-b479-52e2568030f6@df9bb",
+      "displayName": "",
+      "id": "df9bb",
+      "name": "tree-conifer_winter.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d7aa8c2c-97b9-4292-b479-52e2568030f6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "99eb3": {
+      "importer": "gltf-scene",
+      "uuid": "d7aa8c2c-97b9-4292-b479-52e2568030f6@99eb3",
+      "displayName": "",
+      "id": "99eb3",
+      "name": "tree-conifer_snow.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d7aa8c2c-97b9-4292-b479-52e2568030f6@df9bb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d7aa8c2c-97b9-4292-b479-52e2568030f6@ccd45"
+      ],
+      "scenes": [
+        "d7aa8c2c-97b9-4292-b479-52e2568030f6@99eb3"
+      ]
+    }
+  }
+}

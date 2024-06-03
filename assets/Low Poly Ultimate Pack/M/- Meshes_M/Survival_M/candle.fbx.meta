@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1cace4ab-34ef-42b3-b23f-395deeda0343",
+  "files": [],
+  "subMetas": {
+    "c91e2": {
+      "importer": "gltf-mesh",
+      "uuid": "1cace4ab-34ef-42b3-b23f-395deeda0343@c91e2",
+      "displayName": "",
+      "id": "c91e2",
+      "name": "candle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 47
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "1cace4ab-34ef-42b3-b23f-395deeda0343@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2c581": {
+      "importer": "gltf-scene",
+      "uuid": "1cace4ab-34ef-42b3-b23f-395deeda0343@2c581",
+      "displayName": "",
+      "id": "2c581",
+      "name": "candle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1cace4ab-34ef-42b3-b23f-395deeda0343@c91e2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1cace4ab-34ef-42b3-b23f-395deeda0343@f542f"
+      ],
+      "scenes": [
+        "1cace4ab-34ef-42b3-b23f-395deeda0343@2c581"
+      ]
+    }
+  }
+}

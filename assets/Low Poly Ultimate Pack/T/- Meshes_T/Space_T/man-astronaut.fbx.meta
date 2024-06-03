@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "babe7774-af95-4116-8eba-14b0f2baae02",
+  "files": [],
+  "subMetas": {
+    "7eae1": {
+      "importer": "gltf-mesh",
+      "uuid": "babe7774-af95-4116-8eba-14b0f2baae02@7eae1",
+      "displayName": "",
+      "id": "7eae1",
+      "name": "man-astronaut.002.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 542
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "babe7774-af95-4116-8eba-14b0f2baae02@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b6d5f": {
+      "importer": "gltf-scene",
+      "uuid": "babe7774-af95-4116-8eba-14b0f2baae02@b6d5f",
+      "displayName": "",
+      "id": "b6d5f",
+      "name": "man-astronaut.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "babe7774-af95-4116-8eba-14b0f2baae02@7eae1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "babe7774-af95-4116-8eba-14b0f2baae02@ccd45"
+      ],
+      "scenes": [
+        "babe7774-af95-4116-8eba-14b0f2baae02@b6d5f"
+      ]
+    }
+  }
+}

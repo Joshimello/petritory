@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "388f1e82-cc56-4432-85c1-6b6c34059f41",
+  "files": [],
+  "subMetas": {
+    "7ab8c": {
+      "importer": "gltf-mesh",
+      "uuid": "388f1e82-cc56-4432-85c1-6b6c34059f41@7ab8c",
+      "displayName": "",
+      "id": "7ab8c",
+      "name": "terrain-plane-valley4.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 50
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "388f1e82-cc56-4432-85c1-6b6c34059f41@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "680de": {
+      "importer": "gltf-scene",
+      "uuid": "388f1e82-cc56-4432-85c1-6b6c34059f41@680de",
+      "displayName": "",
+      "id": "680de",
+      "name": "terrain-plane-valley4.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "388f1e82-cc56-4432-85c1-6b6c34059f41@7ab8c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "388f1e82-cc56-4432-85c1-6b6c34059f41@c9bdb"
+      ],
+      "scenes": [
+        "388f1e82-cc56-4432-85c1-6b6c34059f41@680de"
+      ]
+    }
+  }
+}

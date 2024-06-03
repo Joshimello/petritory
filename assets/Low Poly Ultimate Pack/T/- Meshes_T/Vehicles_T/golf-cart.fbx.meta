@@ -1,0 +1,172 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3d14ac12-2ec9-4699-a8c5-8f89eedd3480",
+  "files": [],
+  "subMetas": {
+    "14913": {
+      "importer": "gltf-mesh",
+      "uuid": "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@14913",
+      "displayName": "",
+      "id": "14913",
+      "name": "golf-cart-base.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 752
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8bbe": {
+      "importer": "gltf-mesh",
+      "uuid": "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@c8bbe",
+      "displayName": "",
+      "id": "c8bbe",
+      "name": "golf-cart-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4a4b3": {
+      "importer": "gltf-mesh",
+      "uuid": "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@4a4b3",
+      "displayName": "",
+      "id": "4a4b3",
+      "name": "golf-cart-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b668": {
+      "importer": "gltf-mesh",
+      "uuid": "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@0b668",
+      "displayName": "",
+      "id": "0b668",
+      "name": "golf-cart-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8b01": {
+      "importer": "gltf-mesh",
+      "uuid": "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@b8b01",
+      "displayName": "",
+      "id": "b8b01",
+      "name": "golf-cart-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 62
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5668e": {
+      "importer": "gltf-scene",
+      "uuid": "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@5668e",
+      "displayName": "",
+      "id": "5668e",
+      "name": "golf-cart.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@c8bbe",
+        "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@4a4b3",
+        "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@0b668",
+        "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@b8b01",
+        "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@14913"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@ccd45"
+      ],
+      "scenes": [
+        "3d14ac12-2ec9-4699-a8c5-8f89eedd3480@5668e"
+      ]
+    }
+  }
+}

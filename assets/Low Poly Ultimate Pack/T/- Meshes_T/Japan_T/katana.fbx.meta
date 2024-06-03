@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f82522e7-dfe7-4b71-9509-f272de1fa5df",
+  "files": [],
+  "subMetas": {
+    "18ae5": {
+      "importer": "gltf-mesh",
+      "uuid": "f82522e7-dfe7-4b71-9509-f272de1fa5df@18ae5",
+      "displayName": "",
+      "id": "18ae5",
+      "name": "katana.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 132
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "f82522e7-dfe7-4b71-9509-f272de1fa5df@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0697": {
+      "importer": "gltf-scene",
+      "uuid": "f82522e7-dfe7-4b71-9509-f272de1fa5df@c0697",
+      "displayName": "",
+      "id": "c0697",
+      "name": "katana.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f82522e7-dfe7-4b71-9509-f272de1fa5df@18ae5"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f82522e7-dfe7-4b71-9509-f272de1fa5df@ccd45"
+      ],
+      "scenes": [
+        "f82522e7-dfe7-4b71-9509-f272de1fa5df@c0697"
+      ]
+    }
+  }
+}

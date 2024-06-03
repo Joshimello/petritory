@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "638d8cb4-fc75-4c72-8801-65223d817304",
+  "files": [],
+  "subMetas": {
+    "21909": {
+      "importer": "gltf-mesh",
+      "uuid": "638d8cb4-fc75-4c72-8801-65223d817304@21909",
+      "displayName": "",
+      "id": "21909",
+      "name": "rubble-stone.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "88120": {
+      "importer": "gltf-scene",
+      "uuid": "638d8cb4-fc75-4c72-8801-65223d817304@88120",
+      "displayName": "",
+      "id": "88120",
+      "name": "rubble-stone.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "638d8cb4-fc75-4c72-8801-65223d817304@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "638d8cb4-fc75-4c72-8801-65223d817304@21909"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "638d8cb4-fc75-4c72-8801-65223d817304@e3080"
+      ],
+      "scenes": [
+        "638d8cb4-fc75-4c72-8801-65223d817304@88120"
+      ]
+    }
+  }
+}

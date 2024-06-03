@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "265cbe49-2b32-45b4-aa81-fd27dc2b16dd",
+  "files": [],
+  "subMetas": {
+    "fcc8a": {
+      "importer": "gltf-mesh",
+      "uuid": "265cbe49-2b32-45b4-aa81-fd27dc2b16dd@fcc8a",
+      "displayName": "",
+      "id": "fcc8a",
+      "name": "skull-human.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 162
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "265cbe49-2b32-45b4-aa81-fd27dc2b16dd@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "459ef": {
+      "importer": "gltf-scene",
+      "uuid": "265cbe49-2b32-45b4-aa81-fd27dc2b16dd@459ef",
+      "displayName": "",
+      "id": "459ef",
+      "name": "skull-human.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "265cbe49-2b32-45b4-aa81-fd27dc2b16dd@fcc8a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "265cbe49-2b32-45b4-aa81-fd27dc2b16dd@ccd45"
+      ],
+      "scenes": [
+        "265cbe49-2b32-45b4-aa81-fd27dc2b16dd@459ef"
+      ]
+    }
+  }
+}

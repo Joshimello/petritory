@@ -1,0 +1,97 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "46b16270-1207-4a0f-bd37-b7a639e55e24",
+  "files": [],
+  "subMetas": {
+    "a991c": {
+      "importer": "gltf-mesh",
+      "uuid": "46b16270-1207-4a0f-bd37-b7a639e55e24@a991c",
+      "displayName": "",
+      "id": "a991c",
+      "name": "grass-tall.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 56
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "46b16270-1207-4a0f-bd37-b7a639e55e24@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4447d": {
+      "importer": "gltf-scene",
+      "uuid": "46b16270-1207-4a0f-bd37-b7a639e55e24@4447d",
+      "displayName": "",
+      "id": "4447d",
+      "name": "grass-tall.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "46b16270-1207-4a0f-bd37-b7a639e55e24@a991c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "46b16270-1207-4a0f-bd37-b7a639e55e24@c9bdb"
+      ],
+      "scenes": [
+        "46b16270-1207-4a0f-bd37-b7a639e55e24@4447d"
+      ]
+    },
+    "addVertexColor": false
+  }
+}

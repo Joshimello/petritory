@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "95445f04-6fd3-43e1-b6a2-039d89b46f25",
+  "files": [],
+  "subMetas": {
+    "baef8": {
+      "importer": "gltf-mesh",
+      "uuid": "95445f04-6fd3-43e1-b6a2-039d89b46f25@baef8",
+      "displayName": "",
+      "id": "baef8",
+      "name": "book-closed.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "95445f04-6fd3-43e1-b6a2-039d89b46f25@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "33c1d": {
+      "importer": "gltf-scene",
+      "uuid": "95445f04-6fd3-43e1-b6a2-039d89b46f25@33c1d",
+      "displayName": "",
+      "id": "33c1d",
+      "name": "book-closed.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "95445f04-6fd3-43e1-b6a2-039d89b46f25@baef8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "95445f04-6fd3-43e1-b6a2-039d89b46f25@ccd45"
+      ],
+      "scenes": [
+        "95445f04-6fd3-43e1-b6a2-039d89b46f25@33c1d"
+      ]
+    }
+  }
+}

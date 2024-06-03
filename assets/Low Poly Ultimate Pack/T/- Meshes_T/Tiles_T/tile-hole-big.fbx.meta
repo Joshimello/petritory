@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "9f6e7ece-c541-4be9-9c25-9d05dee73f43",
+  "files": [],
+  "subMetas": {
+    "bd2fe": {
+      "importer": "gltf-mesh",
+      "uuid": "9f6e7ece-c541-4be9-9c25-9d05dee73f43@bd2fe",
+      "displayName": "",
+      "id": "bd2fe",
+      "name": "tile-hole-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 114
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "9f6e7ece-c541-4be9-9c25-9d05dee73f43@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a9461": {
+      "importer": "gltf-scene",
+      "uuid": "9f6e7ece-c541-4be9-9c25-9d05dee73f43@a9461",
+      "displayName": "",
+      "id": "a9461",
+      "name": "tile-hole-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "9f6e7ece-c541-4be9-9c25-9d05dee73f43@bd2fe"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "9f6e7ece-c541-4be9-9c25-9d05dee73f43@ccd45"
+      ],
+      "scenes": [
+        "9f6e7ece-c541-4be9-9c25-9d05dee73f43@a9461"
+      ]
+    }
+  }
+}

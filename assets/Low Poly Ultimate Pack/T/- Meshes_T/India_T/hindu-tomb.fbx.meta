@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "665e751e-3a30-4c80-9c07-85b49131bc4f",
+  "files": [],
+  "subMetas": {
+    "c68f7": {
+      "importer": "gltf-mesh",
+      "uuid": "665e751e-3a30-4c80-9c07-85b49131bc4f@c68f7",
+      "displayName": "",
+      "id": "c68f7",
+      "name": "hindu-tomb.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 10724
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "665e751e-3a30-4c80-9c07-85b49131bc4f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2bd25": {
+      "importer": "gltf-scene",
+      "uuid": "665e751e-3a30-4c80-9c07-85b49131bc4f@2bd25",
+      "displayName": "",
+      "id": "2bd25",
+      "name": "hindu-tomb.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "665e751e-3a30-4c80-9c07-85b49131bc4f@c68f7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "665e751e-3a30-4c80-9c07-85b49131bc4f@ccd45"
+      ],
+      "scenes": [
+        "665e751e-3a30-4c80-9c07-85b49131bc4f@2bd25"
+      ]
+    }
+  }
+}

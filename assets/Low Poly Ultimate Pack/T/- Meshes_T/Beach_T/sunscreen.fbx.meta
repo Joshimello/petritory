@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bec92436-6331-4c57-a4d2-2ffd6b879aea",
+  "files": [],
+  "subMetas": {
+    "34084": {
+      "importer": "gltf-mesh",
+      "uuid": "bec92436-6331-4c57-a4d2-2ffd6b879aea@34084",
+      "displayName": "",
+      "id": "34084",
+      "name": "sunscreen.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 94
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bec92436-6331-4c57-a4d2-2ffd6b879aea@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a3313": {
+      "importer": "gltf-scene",
+      "uuid": "bec92436-6331-4c57-a4d2-2ffd6b879aea@a3313",
+      "displayName": "",
+      "id": "a3313",
+      "name": "sunscreen.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bec92436-6331-4c57-a4d2-2ffd6b879aea@34084"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bec92436-6331-4c57-a4d2-2ffd6b879aea@ccd45"
+      ],
+      "scenes": [
+        "bec92436-6331-4c57-a4d2-2ffd6b879aea@a3313"
+      ]
+    }
+  }
+}

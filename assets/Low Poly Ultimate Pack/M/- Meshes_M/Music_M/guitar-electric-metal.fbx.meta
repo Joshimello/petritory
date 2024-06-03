@@ -1,0 +1,181 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11",
+  "files": [],
+  "subMetas": {
+    "cf212": {
+      "importer": "gltf-mesh",
+      "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11@cf212",
+      "displayName": "",
+      "id": "cf212",
+      "name": "guitar-electric-metal.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eafeb": {
+      "importer": "gltf-material",
+      "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11@eafeb",
+      "displayName": "",
+      "id": "eafeb",
+      "name": "57 BLACK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea210": {
+      "importer": "gltf-material",
+      "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11@ea210",
+      "displayName": "",
+      "id": "ea210",
+      "name": "29 ORANGE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cf3af": {
+      "importer": "gltf-scene",
+      "uuid": "0f03932c-1221-46ab-9e3b-c7a53c975f11@cf3af",
+      "displayName": "",
+      "id": "cf3af",
+      "name": "guitar-electric-metal.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0f03932c-1221-46ab-9e3b-c7a53c975f11@cf212"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0f03932c-1221-46ab-9e3b-c7a53c975f11@d8a54",
+        "0f03932c-1221-46ab-9e3b-c7a53c975f11@f542f",
+        "0f03932c-1221-46ab-9e3b-c7a53c975f11@e3080",
+        "0f03932c-1221-46ab-9e3b-c7a53c975f11@eafeb",
+        "0f03932c-1221-46ab-9e3b-c7a53c975f11@3759b",
+        "0f03932c-1221-46ab-9e3b-c7a53c975f11@ea210"
+      ],
+      "scenes": [
+        "0f03932c-1221-46ab-9e3b-c7a53c975f11@cf3af"
+      ]
+    }
+  }
+}

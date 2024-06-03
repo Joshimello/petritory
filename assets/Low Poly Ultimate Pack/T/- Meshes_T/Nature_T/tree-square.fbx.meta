@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "95bec053-a352-43e0-819e-c9339b542c8d",
+  "files": [],
+  "subMetas": {
+    "dc467": {
+      "importer": "gltf-mesh",
+      "uuid": "95bec053-a352-43e0-819e-c9339b542c8d@dc467",
+      "displayName": "",
+      "id": "dc467",
+      "name": "tree-square.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 25
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "95bec053-a352-43e0-819e-c9339b542c8d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3fc7": {
+      "importer": "gltf-scene",
+      "uuid": "95bec053-a352-43e0-819e-c9339b542c8d@b3fc7",
+      "displayName": "",
+      "id": "b3fc7",
+      "name": "tree-square.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "95bec053-a352-43e0-819e-c9339b542c8d@dc467"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "95bec053-a352-43e0-819e-c9339b542c8d@ccd45"
+      ],
+      "scenes": [
+        "95bec053-a352-43e0-819e-c9339b542c8d@b3fc7"
+      ]
+    }
+  }
+}

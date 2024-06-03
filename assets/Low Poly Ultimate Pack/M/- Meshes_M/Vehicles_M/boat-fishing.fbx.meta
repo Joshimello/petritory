@@ -1,0 +1,198 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "86491": {
+      "importer": "gltf-material",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@86491",
+      "displayName": "",
+      "id": "86491",
+      "name": "61 EMISSION-ORANGE.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2f69a": {
+      "importer": "gltf-mesh",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@2f69a",
+      "displayName": "",
+      "id": "2f69a",
+      "name": "boat-fishing.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1062
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ef9da": {
+      "importer": "gltf-scene",
+      "uuid": "37e601b0-c3c3-4451-b0b4-302815b61562@ef9da",
+      "displayName": "",
+      "id": "ef9da",
+      "name": "boat-fishing.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "37e601b0-c3c3-4451-b0b4-302815b61562@2f69a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "37e601b0-c3c3-4451-b0b4-302815b61562@76e16",
+        "37e601b0-c3c3-4451-b0b4-302815b61562@1a94b",
+        "37e601b0-c3c3-4451-b0b4-302815b61562@3759b",
+        "37e601b0-c3c3-4451-b0b4-302815b61562@17976",
+        "37e601b0-c3c3-4451-b0b4-302815b61562@e3080",
+        "37e601b0-c3c3-4451-b0b4-302815b61562@86491",
+        "37e601b0-c3c3-4451-b0b4-302815b61562@e79de"
+      ],
+      "scenes": [
+        "37e601b0-c3c3-4451-b0b4-302815b61562@ef9da"
+      ]
+    }
+  }
+}

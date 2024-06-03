@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8181f636-1605-48a8-8d3d-7e4765855561",
+  "files": [],
+  "subMetas": {
+    "4bb4d": {
+      "importer": "gltf-mesh",
+      "uuid": "8181f636-1605-48a8-8d3d-7e4765855561@4bb4d",
+      "displayName": "",
+      "id": "4bb4d",
+      "name": "girl-beach.000.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 412
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "8181f636-1605-48a8-8d3d-7e4765855561@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0eeb": {
+      "importer": "gltf-scene",
+      "uuid": "8181f636-1605-48a8-8d3d-7e4765855561@c0eeb",
+      "displayName": "",
+      "id": "c0eeb",
+      "name": "girl-beach.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8181f636-1605-48a8-8d3d-7e4765855561@4bb4d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8181f636-1605-48a8-8d3d-7e4765855561@ccd45"
+      ],
+      "scenes": [
+        "8181f636-1605-48a8-8d3d-7e4765855561@c0eeb"
+      ]
+    }
+  }
+}

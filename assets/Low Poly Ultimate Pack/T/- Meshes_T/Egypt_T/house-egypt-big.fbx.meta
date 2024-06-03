@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "41248975-f8ff-4c4b-8f5d-46165cb6744a",
+  "files": [],
+  "subMetas": {
+    "99017": {
+      "importer": "gltf-mesh",
+      "uuid": "41248975-f8ff-4c4b-8f5d-46165cb6744a@99017",
+      "displayName": "",
+      "id": "99017",
+      "name": "house-egypt-big.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 884
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "41248975-f8ff-4c4b-8f5d-46165cb6744a@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bdccb": {
+      "importer": "gltf-scene",
+      "uuid": "41248975-f8ff-4c4b-8f5d-46165cb6744a@bdccb",
+      "displayName": "",
+      "id": "bdccb",
+      "name": "house-egypt-big.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "41248975-f8ff-4c4b-8f5d-46165cb6744a@99017"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "41248975-f8ff-4c4b-8f5d-46165cb6744a@ccd45"
+      ],
+      "scenes": [
+        "41248975-f8ff-4c4b-8f5d-46165cb6744a@bdccb"
+      ]
+    }
+  }
+}

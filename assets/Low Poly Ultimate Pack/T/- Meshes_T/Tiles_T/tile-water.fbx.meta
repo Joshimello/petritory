@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "74c2b6e7-108f-461b-b3ea-7da6e5efd70d",
+  "files": [],
+  "subMetas": {
+    "56301": {
+      "importer": "gltf-scene",
+      "uuid": "74c2b6e7-108f-461b-b3ea-7da6e5efd70d@56301",
+      "displayName": "",
+      "id": "56301",
+      "name": "tile-water.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "82b78": {
+      "importer": "gltf-mesh",
+      "uuid": "74c2b6e7-108f-461b-b3ea-7da6e5efd70d@82b78",
+      "displayName": "",
+      "id": "82b78",
+      "name": "tile-water.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "74c2b6e7-108f-461b-b3ea-7da6e5efd70d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "74c2b6e7-108f-461b-b3ea-7da6e5efd70d@82b78"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "74c2b6e7-108f-461b-b3ea-7da6e5efd70d@ccd45"
+      ],
+      "scenes": [
+        "74c2b6e7-108f-461b-b3ea-7da6e5efd70d@56301"
+      ]
+    }
+  }
+}

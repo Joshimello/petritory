@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "65e2472f-0bf2-4807-8989-c2e5d7ddfd2e",
+  "files": [],
+  "subMetas": {
+    "2039e": {
+      "importer": "gltf-mesh",
+      "uuid": "65e2472f-0bf2-4807-8989-c2e5d7ddfd2e@2039e",
+      "displayName": "",
+      "id": "2039e",
+      "name": "shrub_winter.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "65e2472f-0bf2-4807-8989-c2e5d7ddfd2e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7cc1f": {
+      "importer": "gltf-scene",
+      "uuid": "65e2472f-0bf2-4807-8989-c2e5d7ddfd2e@7cc1f",
+      "displayName": "",
+      "id": "7cc1f",
+      "name": "shrub_white.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "65e2472f-0bf2-4807-8989-c2e5d7ddfd2e@2039e"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "65e2472f-0bf2-4807-8989-c2e5d7ddfd2e@ccd45"
+      ],
+      "scenes": [
+        "65e2472f-0bf2-4807-8989-c2e5d7ddfd2e@7cc1f"
+      ]
+    }
+  }
+}

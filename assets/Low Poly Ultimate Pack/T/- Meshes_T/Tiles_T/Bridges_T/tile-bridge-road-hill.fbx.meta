@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "bf479c60-f859-4228-bf27-51dabe477507",
+  "files": [],
+  "subMetas": {
+    "61390": {
+      "importer": "gltf-mesh",
+      "uuid": "bf479c60-f859-4228-bf27-51dabe477507@61390",
+      "displayName": "",
+      "id": "61390",
+      "name": "tile-bridge-road-hill.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "bf479c60-f859-4228-bf27-51dabe477507@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49aaf": {
+      "importer": "gltf-scene",
+      "uuid": "bf479c60-f859-4228-bf27-51dabe477507@49aaf",
+      "displayName": "",
+      "id": "49aaf",
+      "name": "tile-bridge-road-hill.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bf479c60-f859-4228-bf27-51dabe477507@61390"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "bf479c60-f859-4228-bf27-51dabe477507@ccd45"
+      ],
+      "scenes": [
+        "bf479c60-f859-4228-bf27-51dabe477507@49aaf"
+      ]
+    }
+  }
+}

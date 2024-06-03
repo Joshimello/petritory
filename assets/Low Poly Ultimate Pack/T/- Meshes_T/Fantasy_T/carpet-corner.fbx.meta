@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ddb65505-34fd-47a2-9124-88de8c748ae8",
+  "files": [],
+  "subMetas": {
+    "a29f4": {
+      "importer": "gltf-mesh",
+      "uuid": "ddb65505-34fd-47a2-9124-88de8c748ae8@a29f4",
+      "displayName": "",
+      "id": "a29f4",
+      "name": "carpet-corner.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ddb65505-34fd-47a2-9124-88de8c748ae8@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "06eca": {
+      "importer": "gltf-scene",
+      "uuid": "ddb65505-34fd-47a2-9124-88de8c748ae8@06eca",
+      "displayName": "",
+      "id": "06eca",
+      "name": "carpet-corner.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ddb65505-34fd-47a2-9124-88de8c748ae8@a29f4"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ddb65505-34fd-47a2-9124-88de8c748ae8@ccd45"
+      ],
+      "scenes": [
+        "ddb65505-34fd-47a2-9124-88de8c748ae8@06eca"
+      ]
+    }
+  }
+}

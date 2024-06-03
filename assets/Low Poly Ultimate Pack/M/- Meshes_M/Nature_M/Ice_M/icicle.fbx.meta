@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "11658440-e7f4-4641-882a-1d1ce481f96c",
+  "files": [],
+  "subMetas": {
+    "ff187": {
+      "importer": "gltf-mesh",
+      "uuid": "11658440-e7f4-4641-882a-1d1ce481f96c@ff187",
+      "displayName": "",
+      "id": "ff187",
+      "name": "icicle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 196
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9df90": {
+      "importer": "gltf-material",
+      "uuid": "11658440-e7f4-4641-882a-1d1ce481f96c@9df90",
+      "displayName": "",
+      "id": "9df90",
+      "name": "45 BLUE-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "505de": {
+      "importer": "gltf-scene",
+      "uuid": "11658440-e7f4-4641-882a-1d1ce481f96c@505de",
+      "displayName": "",
+      "id": "505de",
+      "name": "icicle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "11658440-e7f4-4641-882a-1d1ce481f96c@ff187"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "11658440-e7f4-4641-882a-1d1ce481f96c@9df90"
+      ],
+      "scenes": [
+        "11658440-e7f4-4641-882a-1d1ce481f96c@505de"
+      ]
+    }
+  }
+}

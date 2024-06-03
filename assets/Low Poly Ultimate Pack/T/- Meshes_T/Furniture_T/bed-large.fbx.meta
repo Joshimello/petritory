@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "12b76489-e265-4872-8c3e-5a017618a00d",
+  "files": [],
+  "subMetas": {
+    "10f7b": {
+      "importer": "gltf-mesh",
+      "uuid": "12b76489-e265-4872-8c3e-5a017618a00d@10f7b",
+      "displayName": "",
+      "id": "10f7b",
+      "name": "bed-large.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 238
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "12b76489-e265-4872-8c3e-5a017618a00d@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d6527": {
+      "importer": "gltf-scene",
+      "uuid": "12b76489-e265-4872-8c3e-5a017618a00d@d6527",
+      "displayName": "",
+      "id": "d6527",
+      "name": "bed-large.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "12b76489-e265-4872-8c3e-5a017618a00d@10f7b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "12b76489-e265-4872-8c3e-5a017618a00d@ccd45"
+      ],
+      "scenes": [
+        "12b76489-e265-4872-8c3e-5a017618a00d@d6527"
+      ]
+    }
+  }
+}

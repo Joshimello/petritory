@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "81e48802-7410-4cc2-82be-25528b285e0e",
+  "files": [],
+  "subMetas": {
+    "ff187": {
+      "importer": "gltf-mesh",
+      "uuid": "81e48802-7410-4cc2-82be-25528b285e0e@ff187",
+      "displayName": "",
+      "id": "ff187",
+      "name": "icicle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 196
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "81e48802-7410-4cc2-82be-25528b285e0e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "505de": {
+      "importer": "gltf-scene",
+      "uuid": "81e48802-7410-4cc2-82be-25528b285e0e@505de",
+      "displayName": "",
+      "id": "505de",
+      "name": "icicle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "81e48802-7410-4cc2-82be-25528b285e0e@ff187"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "81e48802-7410-4cc2-82be-25528b285e0e@ccd45"
+      ],
+      "scenes": [
+        "81e48802-7410-4cc2-82be-25528b285e0e@505de"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ea25c20c-e384-43a4-aff7-167d1a545fb2",
+  "files": [],
+  "subMetas": {
+    "748bc": {
+      "importer": "gltf-mesh",
+      "uuid": "ea25c20c-e384-43a4-aff7-167d1a545fb2@748bc",
+      "displayName": "",
+      "id": "748bc",
+      "name": "egypt-oven.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 302
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "ea25c20c-e384-43a4-aff7-167d1a545fb2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dedb0": {
+      "importer": "gltf-scene",
+      "uuid": "ea25c20c-e384-43a4-aff7-167d1a545fb2@dedb0",
+      "displayName": "",
+      "id": "dedb0",
+      "name": "egypt-oven.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ea25c20c-e384-43a4-aff7-167d1a545fb2@748bc"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "ea25c20c-e384-43a4-aff7-167d1a545fb2@ccd45"
+      ],
+      "scenes": [
+        "ea25c20c-e384-43a4-aff7-167d1a545fb2@dedb0"
+      ]
+    }
+  }
+}

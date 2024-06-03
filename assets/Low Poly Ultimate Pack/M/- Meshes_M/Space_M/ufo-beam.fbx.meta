@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0355de29-7840-4e3e-b944-dd060cd25b4a",
+  "files": [],
+  "subMetas": {
+    "b0bea": {
+      "importer": "gltf-mesh",
+      "uuid": "0355de29-7840-4e3e-b944-dd060cd25b4a@b0bea",
+      "displayName": "",
+      "id": "b0bea",
+      "name": "ufo-beam.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e9c77": {
+      "importer": "gltf-material",
+      "uuid": "0355de29-7840-4e3e-b944-dd060cd25b4a@e9c77",
+      "displayName": "",
+      "id": "e9c77",
+      "name": "63 EMISSION-GREEN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "47e93": {
+      "importer": "gltf-scene",
+      "uuid": "0355de29-7840-4e3e-b944-dd060cd25b4a@47e93",
+      "displayName": "",
+      "id": "47e93",
+      "name": "ufo-beam.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0355de29-7840-4e3e-b944-dd060cd25b4a@b0bea"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "0355de29-7840-4e3e-b944-dd060cd25b4a@e9c77"
+      ],
+      "scenes": [
+        "0355de29-7840-4e3e-b944-dd060cd25b4a@47e93"
+      ]
+    }
+  }
+}

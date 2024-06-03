@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "7242fb9b-e1b1-4e08-bc88-e5dc7bd61572",
+  "files": [],
+  "subMetas": {
+    "7de41": {
+      "importer": "gltf-mesh",
+      "uuid": "7242fb9b-e1b1-4e08-bc88-e5dc7bd61572@7de41",
+      "displayName": "",
+      "id": "7de41",
+      "name": "asteroid.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 146
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "7242fb9b-e1b1-4e08-bc88-e5dc7bd61572@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9f75": {
+      "importer": "gltf-scene",
+      "uuid": "7242fb9b-e1b1-4e08-bc88-e5dc7bd61572@f9f75",
+      "displayName": "",
+      "id": "f9f75",
+      "name": "asteroid.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7242fb9b-e1b1-4e08-bc88-e5dc7bd61572@7de41"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "7242fb9b-e1b1-4e08-bc88-e5dc7bd61572@ccd45"
+      ],
+      "scenes": [
+        "7242fb9b-e1b1-4e08-bc88-e5dc7bd61572@f9f75"
+      ]
+    }
+  }
+}

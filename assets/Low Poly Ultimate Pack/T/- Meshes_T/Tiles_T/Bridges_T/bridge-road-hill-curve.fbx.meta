@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "97865144-a250-42f9-8b6c-8e277ca2c6e6",
+  "files": [],
+  "subMetas": {
+    "54305": {
+      "importer": "gltf-scene",
+      "uuid": "97865144-a250-42f9-8b6c-8e277ca2c6e6@54305",
+      "displayName": "",
+      "id": "54305",
+      "name": "bridge-road-hill-curve.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "470e0": {
+      "importer": "gltf-mesh",
+      "uuid": "97865144-a250-42f9-8b6c-8e277ca2c6e6@470e0",
+      "displayName": "",
+      "id": "470e0",
+      "name": "bridge-road-hill-curve.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 304
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "97865144-a250-42f9-8b6c-8e277ca2c6e6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "97865144-a250-42f9-8b6c-8e277ca2c6e6@470e0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "97865144-a250-42f9-8b6c-8e277ca2c6e6@ccd45"
+      ],
+      "scenes": [
+        "97865144-a250-42f9-8b6c-8e277ca2c6e6@54305"
+      ]
+    }
+  }
+}

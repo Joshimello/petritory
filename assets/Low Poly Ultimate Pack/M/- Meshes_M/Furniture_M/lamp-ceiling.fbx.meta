@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "eefc134f-4e89-4bf9-a3d2-1448787ae2aa",
+  "files": [],
+  "subMetas": {
+    "c011c": {
+      "importer": "gltf-mesh",
+      "uuid": "eefc134f-4e89-4bf9-a3d2-1448787ae2aa@c011c",
+      "displayName": "",
+      "id": "c011c",
+      "name": "lamp-ceiling.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "eefc134f-4e89-4bf9-a3d2-1448787ae2aa@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1c006": {
+      "importer": "gltf-scene",
+      "uuid": "eefc134f-4e89-4bf9-a3d2-1448787ae2aa@1c006",
+      "displayName": "",
+      "id": "1c006",
+      "name": "lamp-ceiling.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "eefc134f-4e89-4bf9-a3d2-1448787ae2aa@c011c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "eefc134f-4e89-4bf9-a3d2-1448787ae2aa@3759b"
+      ],
+      "scenes": [
+        "eefc134f-4e89-4bf9-a3d2-1448787ae2aa@1c006"
+      ]
+    }
+  }
+}

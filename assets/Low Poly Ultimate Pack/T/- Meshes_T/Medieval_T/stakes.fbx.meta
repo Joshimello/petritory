@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "daef25c4-00b3-4c63-842d-c3f66bf03e94",
+  "files": [],
+  "subMetas": {
+    "5725f": {
+      "importer": "gltf-mesh",
+      "uuid": "daef25c4-00b3-4c63-842d-c3f66bf03e94@5725f",
+      "displayName": "",
+      "id": "5725f",
+      "name": "stakes_01.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 170
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "daef25c4-00b3-4c63-842d-c3f66bf03e94@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eb4d6": {
+      "importer": "gltf-scene",
+      "uuid": "daef25c4-00b3-4c63-842d-c3f66bf03e94@eb4d6",
+      "displayName": "",
+      "id": "eb4d6",
+      "name": "stakes.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "daef25c4-00b3-4c63-842d-c3f66bf03e94@5725f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "daef25c4-00b3-4c63-842d-c3f66bf03e94@ccd45"
+      ],
+      "scenes": [
+        "daef25c4-00b3-4c63-842d-c3f66bf03e94@eb4d6"
+      ]
+    }
+  }
+}

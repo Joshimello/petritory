@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "20afc0f3-f982-4093-91f1-e0a6a0790cd7",
+  "files": [],
+  "subMetas": {
+    "24f58": {
+      "importer": "gltf-mesh",
+      "uuid": "20afc0f3-f982-4093-91f1-e0a6a0790cd7@24f58",
+      "displayName": "",
+      "id": "24f58",
+      "name": "duct-tape.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "20afc0f3-f982-4093-91f1-e0a6a0790cd7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8275": {
+      "importer": "gltf-scene",
+      "uuid": "20afc0f3-f982-4093-91f1-e0a6a0790cd7@f8275",
+      "displayName": "",
+      "id": "f8275",
+      "name": "duct-tape.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "20afc0f3-f982-4093-91f1-e0a6a0790cd7@24f58"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "20afc0f3-f982-4093-91f1-e0a6a0790cd7@ccd45"
+      ],
+      "scenes": [
+        "20afc0f3-f982-4093-91f1-e0a6a0790cd7@f8275"
+      ]
+    }
+  }
+}

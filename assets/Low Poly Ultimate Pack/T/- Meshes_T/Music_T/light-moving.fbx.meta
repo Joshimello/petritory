@@ -1,0 +1,134 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "834762e4-cb02-497e-bc1d-174133d361a7",
+  "files": [],
+  "subMetas": {
+    "c8fb0": {
+      "importer": "gltf-mesh",
+      "uuid": "834762e4-cb02-497e-bc1d-174133d361a7@c8fb0",
+      "displayName": "",
+      "id": "c8fb0",
+      "name": "light-moving-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a69b5": {
+      "importer": "gltf-mesh",
+      "uuid": "834762e4-cb02-497e-bc1d-174133d361a7@a69b5",
+      "displayName": "",
+      "id": "a69b5",
+      "name": "light-moving-head.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 126
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3bfd0": {
+      "importer": "gltf-mesh",
+      "uuid": "834762e4-cb02-497e-bc1d-174133d361a7@3bfd0",
+      "displayName": "",
+      "id": "3bfd0",
+      "name": "light-moving-holder.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "834762e4-cb02-497e-bc1d-174133d361a7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "72d07": {
+      "importer": "gltf-scene",
+      "uuid": "834762e4-cb02-497e-bc1d-174133d361a7@72d07",
+      "displayName": "",
+      "id": "72d07",
+      "name": "light-moving.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "834762e4-cb02-497e-bc1d-174133d361a7@c8fb0",
+        "834762e4-cb02-497e-bc1d-174133d361a7@a69b5",
+        "834762e4-cb02-497e-bc1d-174133d361a7@3bfd0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "834762e4-cb02-497e-bc1d-174133d361a7@ccd45"
+      ],
+      "scenes": [
+        "834762e4-cb02-497e-bc1d-174133d361a7@72d07"
+      ]
+    }
+  }
+}

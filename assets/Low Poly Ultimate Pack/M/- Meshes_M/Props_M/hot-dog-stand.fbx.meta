@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1",
+  "files": [],
+  "subMetas": {
+    "e7e1d": {
+      "importer": "gltf-mesh",
+      "uuid": "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@e7e1d",
+      "displayName": "",
+      "id": "e7e1d",
+      "name": "hot-dog-stand.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 742
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0299a": {
+      "importer": "gltf-material",
+      "uuid": "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@0299a",
+      "displayName": "",
+      "id": "0299a",
+      "name": "22 GREY-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a94b": {
+      "importer": "gltf-material",
+      "uuid": "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@1a94b",
+      "displayName": "",
+      "id": "1a94b",
+      "name": "26 RED-DARK.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e5bb": {
+      "importer": "gltf-scene",
+      "uuid": "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@3e5bb",
+      "displayName": "",
+      "id": "3e5bb",
+      "name": "hot-dog-stand.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@e7e1d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@e3080",
+        "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@0299a",
+        "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@3759b",
+        "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@1a94b",
+        "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@780be"
+      ],
+      "scenes": [
+        "4ccf1001-35f6-4d55-9c32-5f13c5bde4f1@3e5bb"
+      ]
+    }
+  }
+}

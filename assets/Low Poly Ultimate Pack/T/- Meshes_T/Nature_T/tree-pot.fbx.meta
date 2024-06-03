@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "61efab9f-09e8-44f5-9013-6921bbe3482f",
+  "files": [],
+  "subMetas": {
+    "4c644": {
+      "importer": "gltf-mesh",
+      "uuid": "61efab9f-09e8-44f5-9013-6921bbe3482f@4c644",
+      "displayName": "",
+      "id": "4c644",
+      "name": "tree-pot.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 74
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "61efab9f-09e8-44f5-9013-6921bbe3482f@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4fdbe": {
+      "importer": "gltf-scene",
+      "uuid": "61efab9f-09e8-44f5-9013-6921bbe3482f@4fdbe",
+      "displayName": "",
+      "id": "4fdbe",
+      "name": "tree-pot.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "61efab9f-09e8-44f5-9013-6921bbe3482f@4c644"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "61efab9f-09e8-44f5-9013-6921bbe3482f@ccd45"
+      ],
+      "scenes": [
+        "61efab9f-09e8-44f5-9013-6921bbe3482f@4fdbe"
+      ]
+    }
+  }
+}

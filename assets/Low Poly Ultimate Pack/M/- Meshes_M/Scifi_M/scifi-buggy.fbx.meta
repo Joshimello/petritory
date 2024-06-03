@@ -1,0 +1,257 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4",
+  "files": [],
+  "subMetas": {
+    "17976": {
+      "importer": "gltf-material",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@17976",
+      "displayName": "",
+      "id": "17976",
+      "name": "64 GLASS.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6c427": {
+      "importer": "gltf-mesh",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@6c427",
+      "displayName": "",
+      "id": "6c427",
+      "name": "scifi-buggy-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 471
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6aa37": {
+      "importer": "gltf-mesh",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@6aa37",
+      "displayName": "",
+      "id": "6aa37",
+      "name": "scifi-buggy-wheel_FL.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 165
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0f3fc": {
+      "importer": "gltf-mesh",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@0f3fc",
+      "displayName": "",
+      "id": "0f3fc",
+      "name": "scifi-buggy-wheel_FR.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 165
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17ae1": {
+      "importer": "gltf-mesh",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@17ae1",
+      "displayName": "",
+      "id": "17ae1",
+      "name": "scifi-buggy-wheel_BL.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 165
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "570ad": {
+      "importer": "gltf-mesh",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@570ad",
+      "displayName": "",
+      "id": "570ad",
+      "name": "scifi-buggy-wheel_BR.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 165
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f402": {
+      "importer": "gltf-material",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@9f402",
+      "displayName": "",
+      "id": "9f402",
+      "name": "28 ORANGE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc633": {
+      "importer": "gltf-material",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@fc633",
+      "displayName": "",
+      "id": "fc633",
+      "name": "59 EMISSION-WHITE.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "81e50": {
+      "importer": "gltf-scene",
+      "uuid": "2aeb21ec-6d27-4453-953e-d42d173a22d4@81e50",
+      "displayName": "",
+      "id": "81e50",
+      "name": "scifi-buggy.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@6c427",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@6aa37",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@0f3fc",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@17ae1",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@570ad"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@3759b",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@e3080",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@ee087",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@17976",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@9f402",
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@fc633"
+      ],
+      "scenes": [
+        "2aeb21ec-6d27-4453-953e-d42d173a22d4@81e50"
+      ]
+    }
+  }
+}

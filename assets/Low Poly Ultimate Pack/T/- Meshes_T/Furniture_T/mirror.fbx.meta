@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "40c54b1d-2021-455d-adcd-7f45ec411f34",
+  "files": [],
+  "subMetas": {
+    "f6e78": {
+      "importer": "gltf-mesh",
+      "uuid": "40c54b1d-2021-455d-adcd-7f45ec411f34@f6e78",
+      "displayName": "",
+      "id": "f6e78",
+      "name": "mirror.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "40c54b1d-2021-455d-adcd-7f45ec411f34@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3f034": {
+      "importer": "gltf-scene",
+      "uuid": "40c54b1d-2021-455d-adcd-7f45ec411f34@3f034",
+      "displayName": "",
+      "id": "3f034",
+      "name": "mirror.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "40c54b1d-2021-455d-adcd-7f45ec411f34@f6e78"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "40c54b1d-2021-455d-adcd-7f45ec411f34@ccd45"
+      ],
+      "scenes": [
+        "40c54b1d-2021-455d-adcd-7f45ec411f34@3f034"
+      ]
+    }
+  }
+}

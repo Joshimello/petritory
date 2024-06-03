@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "56856ed2-368d-414b-8e59-6b051dadc67d",
+  "files": [],
+  "subMetas": {
+    "e44f7": {
+      "importer": "gltf-mesh",
+      "uuid": "56856ed2-368d-414b-8e59-6b051dadc67d@e44f7",
+      "displayName": "",
+      "id": "e44f7",
+      "name": "salt.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 362
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5344a": {
+      "importer": "gltf-material",
+      "uuid": "56856ed2-368d-414b-8e59-6b051dadc67d@5344a",
+      "displayName": "",
+      "id": "5344a",
+      "name": "47 BLUE-WHITE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b007a": {
+      "importer": "gltf-scene",
+      "uuid": "56856ed2-368d-414b-8e59-6b051dadc67d@b007a",
+      "displayName": "",
+      "id": "b007a",
+      "name": "salt.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "56856ed2-368d-414b-8e59-6b051dadc67d@e44f7"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "56856ed2-368d-414b-8e59-6b051dadc67d@5344a"
+      ],
+      "scenes": [
+        "56856ed2-368d-414b-8e59-6b051dadc67d@b007a"
+      ]
+    }
+  }
+}

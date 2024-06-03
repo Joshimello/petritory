@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "2c204410-70c7-4a44-b486-e4731e8bc5eb",
+  "files": [],
+  "subMetas": {
+    "1f9ef": {
+      "importer": "gltf-mesh",
+      "uuid": "2c204410-70c7-4a44-b486-e4731e8bc5eb@1f9ef",
+      "displayName": "",
+      "id": "1f9ef",
+      "name": "leaf-simple.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "2c204410-70c7-4a44-b486-e4731e8bc5eb@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d20a": {
+      "importer": "gltf-scene",
+      "uuid": "2c204410-70c7-4a44-b486-e4731e8bc5eb@2d20a",
+      "displayName": "",
+      "id": "2d20a",
+      "name": "leaf-simple.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "2c204410-70c7-4a44-b486-e4731e8bc5eb@1f9ef"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "2c204410-70c7-4a44-b486-e4731e8bc5eb@ccd45"
+      ],
+      "scenes": [
+        "2c204410-70c7-4a44-b486-e4731e8bc5eb@2d20a"
+      ]
+    }
+  }
+}

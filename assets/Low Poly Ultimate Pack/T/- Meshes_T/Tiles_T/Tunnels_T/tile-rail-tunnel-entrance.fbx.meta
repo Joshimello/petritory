@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "203a7fc7-a252-44c2-9565-d6d9168accd6",
+  "files": [],
+  "subMetas": {
+    "809b0": {
+      "importer": "gltf-mesh",
+      "uuid": "203a7fc7-a252-44c2-9565-d6d9168accd6@809b0",
+      "displayName": "",
+      "id": "809b0",
+      "name": "tile-rail-tunnel-entrance.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 330
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "203a7fc7-a252-44c2-9565-d6d9168accd6@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9db68": {
+      "importer": "gltf-scene",
+      "uuid": "203a7fc7-a252-44c2-9565-d6d9168accd6@9db68",
+      "displayName": "",
+      "id": "9db68",
+      "name": "tile-rail-tunnel-entrance.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "203a7fc7-a252-44c2-9565-d6d9168accd6@809b0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "203a7fc7-a252-44c2-9565-d6d9168accd6@ccd45"
+      ],
+      "scenes": [
+        "203a7fc7-a252-44c2-9565-d6d9168accd6@9db68"
+      ]
+    }
+  }
+}

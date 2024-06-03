@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "38ec06eb-9a70-4bbd-a03f-35c15b6d2b94",
+  "files": [],
+  "subMetas": {
+    "52463": {
+      "importer": "gltf-scene",
+      "uuid": "38ec06eb-9a70-4bbd-a03f-35c15b6d2b94@52463",
+      "displayName": "",
+      "id": "52463",
+      "name": "carrot.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c5deb": {
+      "importer": "gltf-mesh",
+      "uuid": "38ec06eb-9a70-4bbd-a03f-35c15b6d2b94@c5deb",
+      "displayName": "",
+      "id": "c5deb",
+      "name": "carrot.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 86
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "38ec06eb-9a70-4bbd-a03f-35c15b6d2b94@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "38ec06eb-9a70-4bbd-a03f-35c15b6d2b94@c5deb"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "38ec06eb-9a70-4bbd-a03f-35c15b6d2b94@ccd45"
+      ],
+      "scenes": [
+        "38ec06eb-9a70-4bbd-a03f-35c15b6d2b94@52463"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "eddcf270-f8cf-4a35-82aa-271d414d9315",
+  "files": [],
+  "subMetas": {
+    "7dc32": {
+      "importer": "gltf-mesh",
+      "uuid": "eddcf270-f8cf-4a35-82aa-271d414d9315@7dc32",
+      "displayName": "",
+      "id": "7dc32",
+      "name": "tree-pyramid.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 22
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "675ff": {
+      "importer": "gltf-material",
+      "uuid": "eddcf270-f8cf-4a35-82aa-271d414d9315@675ff",
+      "displayName": "",
+      "id": "675ff",
+      "name": "35 GREEN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2414": {
+      "importer": "gltf-scene",
+      "uuid": "eddcf270-f8cf-4a35-82aa-271d414d9315@e2414",
+      "displayName": "",
+      "id": "e2414",
+      "name": "tree-pyramid.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "eddcf270-f8cf-4a35-82aa-271d414d9315@7dc32"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "eddcf270-f8cf-4a35-82aa-271d414d9315@675ff"
+      ],
+      "scenes": [
+        "eddcf270-f8cf-4a35-82aa-271d414d9315@e2414"
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "67848be6-5864-463d-a958-69ac7400f5f5",
+  "files": [],
+  "subMetas": {
+    "e14c8": {
+      "importer": "gltf-mesh",
+      "uuid": "67848be6-5864-463d-a958-69ac7400f5f5@e14c8",
+      "displayName": "",
+      "id": "e14c8",
+      "name": "woman-lady-rival_Rig.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 446
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "67848be6-5864-463d-a958-69ac7400f5f5@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 22
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4276f": {
+      "importer": "gltf-material",
+      "uuid": "67848be6-5864-463d-a958-69ac7400f5f5@4276f",
+      "displayName": "",
+      "id": "4276f",
+      "name": "6 SKIN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a8b8d": {
+      "importer": "gltf-material",
+      "uuid": "67848be6-5864-463d-a958-69ac7400f5f5@a8b8d",
+      "displayName": "",
+      "id": "a8b8d",
+      "name": "51 PINK-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "67848be6-5864-463d-a958-69ac7400f5f5@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "67848be6-5864-463d-a958-69ac7400f5f5@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f542f": {
+      "importer": "gltf-material",
+      "uuid": "67848be6-5864-463d-a958-69ac7400f5f5@f542f",
+      "displayName": "",
+      "id": "f542f",
+      "name": "15 BROWN-WHITE.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2019": {
+      "importer": "gltf-scene",
+      "uuid": "67848be6-5864-463d-a958-69ac7400f5f5@e2019",
+      "displayName": "",
+      "id": "e2019",
+      "name": "woman-lady-rival_Rig.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "67848be6-5864-463d-a958-69ac7400f5f5@e14c8"
+      ],
+      "skeletons": [
+        "67848be6-5864-463d-a958-69ac7400f5f5@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "67848be6-5864-463d-a958-69ac7400f5f5@4276f",
+        "67848be6-5864-463d-a958-69ac7400f5f5@a8b8d",
+        "67848be6-5864-463d-a958-69ac7400f5f5@e79de",
+        "67848be6-5864-463d-a958-69ac7400f5f5@d8a54",
+        "67848be6-5864-463d-a958-69ac7400f5f5@f542f"
+      ],
+      "scenes": [
+        "67848be6-5864-463d-a958-69ac7400f5f5@e2019"
+      ]
+    }
+  }
+}

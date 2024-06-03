@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d031174a-f546-4428-af0f-4b0c8d9022d9",
+  "files": [],
+  "subMetas": {
+    "9bce0": {
+      "importer": "gltf-mesh",
+      "uuid": "d031174a-f546-4428-af0f-4b0c8d9022d9@9bce0",
+      "displayName": "",
+      "id": "9bce0",
+      "name": "lawn-mower.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 446
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "d031174a-f546-4428-af0f-4b0c8d9022d9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2612a": {
+      "importer": "gltf-scene",
+      "uuid": "d031174a-f546-4428-af0f-4b0c8d9022d9@2612a",
+      "displayName": "",
+      "id": "2612a",
+      "name": "lawn-mower.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d031174a-f546-4428-af0f-4b0c8d9022d9@9bce0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d031174a-f546-4428-af0f-4b0c8d9022d9@ccd45"
+      ],
+      "scenes": [
+        "d031174a-f546-4428-af0f-4b0c8d9022d9@2612a"
+      ]
+    }
+  }
+}

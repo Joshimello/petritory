@@ -1,0 +1,164 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "04f3d4db-5863-4566-8096-0e5c24118941",
+  "files": [],
+  "subMetas": {
+    "720c2": {
+      "importer": "gltf-mesh",
+      "uuid": "04f3d4db-5863-4566-8096-0e5c24118941@720c2",
+      "displayName": "",
+      "id": "720c2",
+      "name": "tile-rail-y.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 668
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "04f3d4db-5863-4566-8096-0e5c24118941@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "04f3d4db-5863-4566-8096-0e5c24118941@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "04f3d4db-5863-4566-8096-0e5c24118941@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "04f3d4db-5863-4566-8096-0e5c24118941@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "04f3d4db-5863-4566-8096-0e5c24118941@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a85c5": {
+      "importer": "gltf-scene",
+      "uuid": "04f3d4db-5863-4566-8096-0e5c24118941@a85c5",
+      "displayName": "",
+      "id": "a85c5",
+      "name": "tile-rail-y.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "04f3d4db-5863-4566-8096-0e5c24118941@720c2"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "04f3d4db-5863-4566-8096-0e5c24118941@7441f",
+        "04f3d4db-5863-4566-8096-0e5c24118941@c9bdb",
+        "04f3d4db-5863-4566-8096-0e5c24118941@e3080",
+        "04f3d4db-5863-4566-8096-0e5c24118941@ee087",
+        "04f3d4db-5863-4566-8096-0e5c24118941@d8a54"
+      ],
+      "scenes": [
+        "04f3d4db-5863-4566-8096-0e5c24118941@a85c5"
+      ]
+    }
+  }
+}

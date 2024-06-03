@@ -1,0 +1,215 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f",
+  "files": [],
+  "subMetas": {
+    "5bf3d": {
+      "importer": "gltf-mesh",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@5bf3d",
+      "displayName": "",
+      "id": "5bf3d",
+      "name": "water-ride.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2297
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "780be": {
+      "importer": "gltf-material",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@780be",
+      "displayName": "",
+      "id": "780be",
+      "name": "30 YELLOW.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b49bc": {
+      "importer": "gltf-material",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@b49bc",
+      "displayName": "",
+      "id": "b49bc",
+      "name": "48 TRANSPARENT-BLUE.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "346e8": {
+      "importer": "gltf-material",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@346e8",
+      "displayName": "",
+      "id": "346e8",
+      "name": "37 GREEN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e16": {
+      "importer": "gltf-material",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@76e16",
+      "displayName": "",
+      "id": "76e16",
+      "name": "58 WHITE.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fa64": {
+      "importer": "gltf-scene",
+      "uuid": "3b852bea-c1ed-4a05-b27e-941e98ae889f@2fa64",
+      "displayName": "",
+      "id": "2fa64",
+      "name": "water-ride.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@5bf3d"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@7441f",
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@780be",
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@b49bc",
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@346e8",
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@3759b",
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@e3080",
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@d8a54",
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@76e16"
+      ],
+      "scenes": [
+        "3b852bea-c1ed-4a05-b27e-941e98ae889f@2fa64"
+      ]
+    }
+  }
+}

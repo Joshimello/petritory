@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "6b3ae763-c031-4a66-bd46-e961959b7a58",
+  "files": [],
+  "subMetas": {
+    "86491": {
+      "importer": "gltf-material",
+      "uuid": "6b3ae763-c031-4a66-bd46-e961959b7a58@86491",
+      "displayName": "",
+      "id": "86491",
+      "name": "61 EMISSION-ORANGE.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b1170": {
+      "importer": "gltf-mesh",
+      "uuid": "6b3ae763-c031-4a66-bd46-e961959b7a58@b1170",
+      "displayName": "",
+      "id": "b1170",
+      "name": "water-circle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 5162
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b49bc": {
+      "importer": "gltf-material",
+      "uuid": "6b3ae763-c031-4a66-bd46-e961959b7a58@b49bc",
+      "displayName": "",
+      "id": "b49bc",
+      "name": "48 TRANSPARENT-BLUE.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3c1c3": {
+      "importer": "gltf-material",
+      "uuid": "6b3ae763-c031-4a66-bd46-e961959b7a58@3c1c3",
+      "displayName": "",
+      "id": "3c1c3",
+      "name": "7 SKIN-WHITE.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "70f6b": {
+      "importer": "gltf-material",
+      "uuid": "6b3ae763-c031-4a66-bd46-e961959b7a58@70f6b",
+      "displayName": "",
+      "id": "70f6b",
+      "name": "10 BROWN-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfc65": {
+      "importer": "gltf-scene",
+      "uuid": "6b3ae763-c031-4a66-bd46-e961959b7a58@bfc65",
+      "displayName": "",
+      "id": "bfc65",
+      "name": "water-circle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6b3ae763-c031-4a66-bd46-e961959b7a58@b1170"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6b3ae763-c031-4a66-bd46-e961959b7a58@b49bc",
+        "6b3ae763-c031-4a66-bd46-e961959b7a58@3c1c3",
+        "6b3ae763-c031-4a66-bd46-e961959b7a58@70f6b",
+        "6b3ae763-c031-4a66-bd46-e961959b7a58@86491"
+      ],
+      "scenes": [
+        "6b3ae763-c031-4a66-bd46-e961959b7a58@bfc65"
+      ]
+    }
+  }
+}

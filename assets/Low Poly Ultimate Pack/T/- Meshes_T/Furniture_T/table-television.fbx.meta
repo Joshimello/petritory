@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "40f6bd29-2479-4213-982e-debf0faf1747",
+  "files": [],
+  "subMetas": {
+    "35782": {
+      "importer": "gltf-mesh",
+      "uuid": "40f6bd29-2479-4213-982e-debf0faf1747@35782",
+      "displayName": "",
+      "id": "35782",
+      "name": "table-television.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 88
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "40f6bd29-2479-4213-982e-debf0faf1747@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "439ef": {
+      "importer": "gltf-scene",
+      "uuid": "40f6bd29-2479-4213-982e-debf0faf1747@439ef",
+      "displayName": "",
+      "id": "439ef",
+      "name": "table-television.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "40f6bd29-2479-4213-982e-debf0faf1747@35782"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "40f6bd29-2479-4213-982e-debf0faf1747@ccd45"
+      ],
+      "scenes": [
+        "40f6bd29-2479-4213-982e-debf0faf1747@439ef"
+      ]
+    }
+  }
+}

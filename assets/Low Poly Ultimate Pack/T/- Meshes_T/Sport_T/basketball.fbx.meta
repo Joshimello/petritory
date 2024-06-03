@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "be3d7872-fcc4-46ce-93b0-710f68190c74",
+  "files": [],
+  "subMetas": {
+    "1d4ca": {
+      "importer": "gltf-mesh",
+      "uuid": "be3d7872-fcc4-46ce-93b0-710f68190c74@1d4ca",
+      "displayName": "",
+      "id": "1d4ca",
+      "name": "basketball.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 204
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "be3d7872-fcc4-46ce-93b0-710f68190c74@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "012ae": {
+      "importer": "gltf-scene",
+      "uuid": "be3d7872-fcc4-46ce-93b0-710f68190c74@012ae",
+      "displayName": "",
+      "id": "012ae",
+      "name": "basketball.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "be3d7872-fcc4-46ce-93b0-710f68190c74@1d4ca"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "be3d7872-fcc4-46ce-93b0-710f68190c74@ccd45"
+      ],
+      "scenes": [
+        "be3d7872-fcc4-46ce-93b0-710f68190c74@012ae"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a38947ef-c5ec-444c-8186-438dbebe0eb7",
+  "files": [],
+  "subMetas": {
+    "77395": {
+      "importer": "gltf-scene",
+      "uuid": "a38947ef-c5ec-444c-8186-438dbebe0eb7@77395",
+      "displayName": "",
+      "id": "77395",
+      "name": "stick-grenade.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7421f": {
+      "importer": "gltf-mesh",
+      "uuid": "a38947ef-c5ec-444c-8186-438dbebe0eb7@7421f",
+      "displayName": "",
+      "id": "7421f",
+      "name": "stick-grenade.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "a38947ef-c5ec-444c-8186-438dbebe0eb7@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a38947ef-c5ec-444c-8186-438dbebe0eb7@7421f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a38947ef-c5ec-444c-8186-438dbebe0eb7@ccd45"
+      ],
+      "scenes": [
+        "a38947ef-c5ec-444c-8186-438dbebe0eb7@77395"
+      ]
+    }
+  }
+}

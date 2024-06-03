@@ -1,0 +1,244 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6",
+  "files": [],
+  "subMetas": {
+    "23667": {
+      "importer": "gltf-mesh",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@23667",
+      "displayName": "",
+      "id": "23667",
+      "name": "train-wagon-hopper-wheel-frame_F.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd36e": {
+      "importer": "gltf-mesh",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@dd36e",
+      "displayName": "",
+      "id": "dd36e",
+      "name": "train-wagon-hopper-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 518
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b71a4": {
+      "importer": "gltf-mesh",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@b71a4",
+      "displayName": "",
+      "id": "b71a4",
+      "name": "train-wagon-hopper-wheel_F2.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45bb6": {
+      "importer": "gltf-mesh",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@45bb6",
+      "displayName": "",
+      "id": "45bb6",
+      "name": "train-wagon-hopper-wheel_F1.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "086f5": {
+      "importer": "gltf-mesh",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@086f5",
+      "displayName": "",
+      "id": "086f5",
+      "name": "train-wagon-hopper-wheel-frame_B.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 92
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a964a": {
+      "importer": "gltf-mesh",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@a964a",
+      "displayName": "",
+      "id": "a964a",
+      "name": "train-wagon-hopper-wheel_B1.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1deab": {
+      "importer": "gltf-mesh",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@1deab",
+      "displayName": "",
+      "id": "1deab",
+      "name": "train-wagon-hopper-wheel_B2.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3759b": {
+      "importer": "gltf-material",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@3759b",
+      "displayName": "",
+      "id": "3759b",
+      "name": "17 GREY-DARKEST.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6ff8c": {
+      "importer": "gltf-scene",
+      "uuid": "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@6ff8c",
+      "displayName": "",
+      "id": "6ff8c",
+      "name": "train-wagon-hopper.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@dd36e",
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@23667",
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@b71a4",
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@45bb6",
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@086f5",
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@a964a",
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@1deab"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@e3080",
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@3759b",
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@d8a54"
+      ],
+      "scenes": [
+        "c8d9cf1a-03d0-4509-80f5-f189ae23a1a6@6ff8c"
+      ]
+    }
+  }
+}

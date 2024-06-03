@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "092758ad-01f3-41a3-9ead-a1541dacf90b",
+  "files": [],
+  "subMetas": {
+    "04f02": {
+      "importer": "gltf-mesh",
+      "uuid": "092758ad-01f3-41a3-9ead-a1541dacf90b@04f02",
+      "displayName": "",
+      "id": "04f02",
+      "name": "hay-cube.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "092758ad-01f3-41a3-9ead-a1541dacf90b@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "872f6": {
+      "importer": "gltf-scene",
+      "uuid": "092758ad-01f3-41a3-9ead-a1541dacf90b@872f6",
+      "displayName": "",
+      "id": "872f6",
+      "name": "hay-cube.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "092758ad-01f3-41a3-9ead-a1541dacf90b@04f02"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "092758ad-01f3-41a3-9ead-a1541dacf90b@d9c22"
+      ],
+      "scenes": [
+        "092758ad-01f3-41a3-9ead-a1541dacf90b@872f6"
+      ]
+    }
+  }
+}

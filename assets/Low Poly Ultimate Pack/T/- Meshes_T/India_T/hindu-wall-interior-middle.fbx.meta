@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "41729127-3334-443f-906e-8a924d7af217",
+  "files": [],
+  "subMetas": {
+    "ae478": {
+      "importer": "gltf-mesh",
+      "uuid": "41729127-3334-443f-906e-8a924d7af217@ae478",
+      "displayName": "",
+      "id": "ae478",
+      "name": "hindu-wall-interior-middle.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "41729127-3334-443f-906e-8a924d7af217@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b376": {
+      "importer": "gltf-scene",
+      "uuid": "41729127-3334-443f-906e-8a924d7af217@0b376",
+      "displayName": "",
+      "id": "0b376",
+      "name": "hindu-wall-interior-middle.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "41729127-3334-443f-906e-8a924d7af217@ae478"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "41729127-3334-443f-906e-8a924d7af217@ccd45"
+      ],
+      "scenes": [
+        "41729127-3334-443f-906e-8a924d7af217@0b376"
+      ]
+    }
+  }
+}

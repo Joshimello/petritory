@@ -1,0 +1,210 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e",
+  "files": [],
+  "subMetas": {
+    "90e25": {
+      "importer": "gltf-mesh",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@90e25",
+      "displayName": "",
+      "id": "90e25",
+      "name": "train-freight-short-base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1235
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "04d84": {
+      "importer": "gltf-mesh",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@04d84",
+      "displayName": "",
+      "id": "04d84",
+      "name": "train-freight-short-wheel_F2.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "831ec": {
+      "importer": "gltf-mesh",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@831ec",
+      "displayName": "",
+      "id": "831ec",
+      "name": "train-freight-short-wheel_F1.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9f7c": {
+      "importer": "gltf-mesh",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@d9f7c",
+      "displayName": "",
+      "id": "d9f7c",
+      "name": "train-freight-short-wheel-frame_F.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9dfd": {
+      "importer": "gltf-mesh",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@d9dfd",
+      "displayName": "",
+      "id": "d9dfd",
+      "name": "train-freight-short-wheel_B1.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2bc8f": {
+      "importer": "gltf-mesh",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@2bc8f",
+      "displayName": "",
+      "id": "2bc8f",
+      "name": "train-freight-short-wheel_B2.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 124
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "35dd9": {
+      "importer": "gltf-mesh",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@35dd9",
+      "displayName": "",
+      "id": "35dd9",
+      "name": "train-freight-short-wheel-frame_B.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 128
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "68b2e": {
+      "importer": "gltf-scene",
+      "uuid": "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@68b2e",
+      "displayName": "",
+      "id": "68b2e",
+      "name": "train-freight-short.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@90e25",
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@04d84",
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@831ec",
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@d9f7c",
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@d9dfd",
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@2bc8f",
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@35dd9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@ccd45"
+      ],
+      "scenes": [
+        "909df22f-6c9e-4ae3-ae37-7fef125e2b2e@68b2e"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "69a35f00-72a3-4614-b810-e4f24735ed64",
+  "files": [],
+  "subMetas": {
+    "22ae3": {
+      "importer": "gltf-mesh",
+      "uuid": "69a35f00-72a3-4614-b810-e4f24735ed64@22ae3",
+      "displayName": "",
+      "id": "22ae3",
+      "name": "wall-hindu-edge.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 64
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e79de": {
+      "importer": "gltf-material",
+      "uuid": "69a35f00-72a3-4614-b810-e4f24735ed64@e79de",
+      "displayName": "",
+      "id": "e79de",
+      "name": "13 BROWN-LIGHT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4df7a": {
+      "importer": "gltf-scene",
+      "uuid": "69a35f00-72a3-4614-b810-e4f24735ed64@4df7a",
+      "displayName": "",
+      "id": "4df7a",
+      "name": "wall-hindu-edge.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "69a35f00-72a3-4614-b810-e4f24735ed64@22ae3"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "69a35f00-72a3-4614-b810-e4f24735ed64@e79de"
+      ],
+      "scenes": [
+        "69a35f00-72a3-4614-b810-e4f24735ed64@4df7a"
+      ]
+    }
+  }
+}

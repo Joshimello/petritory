@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "17fcb9b0-19e0-4b0a-b4e4-ccddfc3f27f2",
+  "files": [],
+  "subMetas": {
+    "84398": {
+      "importer": "gltf-scene",
+      "uuid": "17fcb9b0-19e0-4b0a-b4e4-ccddfc3f27f2@84398",
+      "displayName": "",
+      "id": "84398",
+      "name": "wrench.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d4e3b": {
+      "importer": "gltf-mesh",
+      "uuid": "17fcb9b0-19e0-4b0a-b4e4-ccddfc3f27f2@d4e3b",
+      "displayName": "",
+      "id": "d4e3b",
+      "name": "wrench.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 166
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3080": {
+      "importer": "gltf-material",
+      "uuid": "17fcb9b0-19e0-4b0a-b4e4-ccddfc3f27f2@e3080",
+      "displayName": "",
+      "id": "e3080",
+      "name": "20 GREY.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "17fcb9b0-19e0-4b0a-b4e4-ccddfc3f27f2@d4e3b"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "17fcb9b0-19e0-4b0a-b4e4-ccddfc3f27f2@e3080"
+      ],
+      "scenes": [
+        "17fcb9b0-19e0-4b0a-b4e4-ccddfc3f27f2@84398"
+      ]
+    }
+  }
+}

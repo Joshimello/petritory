@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fc870ae0-a214-4305-91a1-c3ccda914094",
+  "files": [],
+  "subMetas": {
+    "bce28": {
+      "importer": "gltf-mesh",
+      "uuid": "fc870ae0-a214-4305-91a1-c3ccda914094@bce28",
+      "displayName": "",
+      "id": "bce28",
+      "name": "tile-mainroad-straight-crosswalk.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 324
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "fc870ae0-a214-4305-91a1-c3ccda914094@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8e471": {
+      "importer": "gltf-scene",
+      "uuid": "fc870ae0-a214-4305-91a1-c3ccda914094@8e471",
+      "displayName": "",
+      "id": "8e471",
+      "name": "tile-mainroad-straight-crosswalk.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fc870ae0-a214-4305-91a1-c3ccda914094@bce28"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "fc870ae0-a214-4305-91a1-c3ccda914094@ccd45"
+      ],
+      "scenes": [
+        "fc870ae0-a214-4305-91a1-c3ccda914094@8e471"
+      ]
+    }
+  }
+}

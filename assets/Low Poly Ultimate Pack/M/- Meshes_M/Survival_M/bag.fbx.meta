@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8d963c78-5ffe-46ac-b35a-0f85a59c11ad",
+  "files": [],
+  "subMetas": {
+    "cfc7c": {
+      "importer": "gltf-mesh",
+      "uuid": "8d963c78-5ffe-46ac-b35a-0f85a59c11ad@cfc7c",
+      "displayName": "",
+      "id": "cfc7c",
+      "name": "bag.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 236
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c22": {
+      "importer": "gltf-material",
+      "uuid": "8d963c78-5ffe-46ac-b35a-0f85a59c11ad@d9c22",
+      "displayName": "",
+      "id": "d9c22",
+      "name": "12 BROWN.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f26b4": {
+      "importer": "gltf-scene",
+      "uuid": "8d963c78-5ffe-46ac-b35a-0f85a59c11ad@f26b4",
+      "displayName": "",
+      "id": "f26b4",
+      "name": "bag.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8d963c78-5ffe-46ac-b35a-0f85a59c11ad@cfc7c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8d963c78-5ffe-46ac-b35a-0f85a59c11ad@d9c22"
+      ],
+      "scenes": [
+        "8d963c78-5ffe-46ac-b35a-0f85a59c11ad@f26b4"
+      ]
+    }
+  }
+}

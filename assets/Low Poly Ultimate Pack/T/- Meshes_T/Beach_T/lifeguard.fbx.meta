@@ -1,0 +1,115 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "79ff90f7-2a49-495d-858b-f8bc565b5a97",
+  "files": [],
+  "subMetas": {
+    "fe297": {
+      "importer": "gltf-mesh",
+      "uuid": "79ff90f7-2a49-495d-858b-f8bc565b5a97@fe297",
+      "displayName": "",
+      "id": "fe297",
+      "name": "lifeguard--base.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 454
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2027a": {
+      "importer": "gltf-mesh",
+      "uuid": "79ff90f7-2a49-495d-858b-f8bc565b5a97@2027a",
+      "displayName": "",
+      "id": "2027a",
+      "name": "lifeguard-bridge.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 132
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "79ff90f7-2a49-495d-858b-f8bc565b5a97@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "147e1": {
+      "importer": "gltf-scene",
+      "uuid": "79ff90f7-2a49-495d-858b-f8bc565b5a97@147e1",
+      "displayName": "",
+      "id": "147e1",
+      "name": "lifeguard.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "79ff90f7-2a49-495d-858b-f8bc565b5a97@fe297",
+        "79ff90f7-2a49-495d-858b-f8bc565b5a97@2027a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "79ff90f7-2a49-495d-858b-f8bc565b5a97@ccd45"
+      ],
+      "scenes": [
+        "79ff90f7-2a49-495d-858b-f8bc565b5a97@147e1"
+      ]
+    }
+  }
+}

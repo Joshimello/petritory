@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8f20b2e9-87f3-49b2-b9be-2f158dfb3279",
+  "files": [],
+  "subMetas": {
+    "0849c": {
+      "importer": "gltf-mesh",
+      "uuid": "8f20b2e9-87f3-49b2-b9be-2f158dfb3279@0849c",
+      "displayName": "",
+      "id": "0849c",
+      "name": "stone-round.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7564b": {
+      "importer": "gltf-material",
+      "uuid": "8f20b2e9-87f3-49b2-b9be-2f158dfb3279@7564b",
+      "displayName": "",
+      "id": "7564b",
+      "name": "14 BROWN-LIGHTEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea152": {
+      "importer": "gltf-scene",
+      "uuid": "8f20b2e9-87f3-49b2-b9be-2f158dfb3279@ea152",
+      "displayName": "",
+      "id": "ea152",
+      "name": "stone-round.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8f20b2e9-87f3-49b2-b9be-2f158dfb3279@0849c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8f20b2e9-87f3-49b2-b9be-2f158dfb3279@7564b"
+      ],
+      "scenes": [
+        "8f20b2e9-87f3-49b2-b9be-2f158dfb3279@ea152"
+      ]
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "f907d757-856a-4a1a-90d4-7e4e713140ba",
+  "files": [],
+  "subMetas": {
+    "34fd8": {
+      "importer": "gltf-mesh",
+      "uuid": "f907d757-856a-4a1a-90d4-7e4e713140ba@34fd8",
+      "displayName": "",
+      "id": "34fd8",
+      "name": "tile-road-tunnel-entrance.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 70
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8a54": {
+      "importer": "gltf-material",
+      "uuid": "f907d757-856a-4a1a-90d4-7e4e713140ba@d8a54",
+      "displayName": "",
+      "id": "d8a54",
+      "name": "9 BROWN-DARKEST.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bdb": {
+      "importer": "gltf-material",
+      "uuid": "f907d757-856a-4a1a-90d4-7e4e713140ba@c9bdb",
+      "displayName": "",
+      "id": "c9bdb",
+      "name": "36 GREEN.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3d93": {
+      "importer": "gltf-material",
+      "uuid": "f907d757-856a-4a1a-90d4-7e4e713140ba@b3d93",
+      "displayName": "",
+      "id": "b3d93",
+      "name": "18 GREY-DARK.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee087": {
+      "importer": "gltf-material",
+      "uuid": "f907d757-856a-4a1a-90d4-7e4e713140ba@ee087",
+      "displayName": "",
+      "id": "ee087",
+      "name": "21 GREY LIGHT.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "87c41": {
+      "importer": "gltf-scene",
+      "uuid": "f907d757-856a-4a1a-90d4-7e4e713140ba@87c41",
+      "displayName": "",
+      "id": "87c41",
+      "name": "tile-road-tunnel-entrance.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f907d757-856a-4a1a-90d4-7e4e713140ba@34fd8"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f907d757-856a-4a1a-90d4-7e4e713140ba@d8a54",
+        "f907d757-856a-4a1a-90d4-7e4e713140ba@c9bdb",
+        "f907d757-856a-4a1a-90d4-7e4e713140ba@b3d93",
+        "f907d757-856a-4a1a-90d4-7e4e713140ba@ee087"
+      ],
+      "scenes": [
+        "f907d757-856a-4a1a-90d4-7e4e713140ba@87c41"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b3cfb1ef-872d-4309-9130-7a34b563f2d9",
+  "files": [],
+  "subMetas": {
+    "e1728": {
+      "importer": "gltf-mesh",
+      "uuid": "b3cfb1ef-872d-4309-9130-7a34b563f2d9@e1728",
+      "displayName": "",
+      "id": "e1728",
+      "name": "snow-jump.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "b3cfb1ef-872d-4309-9130-7a34b563f2d9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d4f05": {
+      "importer": "gltf-scene",
+      "uuid": "b3cfb1ef-872d-4309-9130-7a34b563f2d9@d4f05",
+      "displayName": "",
+      "id": "d4f05",
+      "name": "snow-jump.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b3cfb1ef-872d-4309-9130-7a34b563f2d9@e1728"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b3cfb1ef-872d-4309-9130-7a34b563f2d9@ccd45"
+      ],
+      "scenes": [
+        "b3cfb1ef-872d-4309-9130-7a34b563f2d9@d4f05"
+      ]
+    }
+  }
+}

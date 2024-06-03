@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a2fabf71-fb30-4393-b210-6401a5125831",
+  "files": [],
+  "subMetas": {
+    "f82fe": {
+      "importer": "gltf-mesh",
+      "uuid": "a2fabf71-fb30-4393-b210-6401a5125831@f82fe",
+      "displayName": "",
+      "id": "f82fe",
+      "name": "terrain_sea_01.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 882
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aa113": {
+      "importer": "gltf-material",
+      "uuid": "a2fabf71-fb30-4393-b210-6401a5125831@aa113",
+      "displayName": "",
+      "id": "aa113",
+      "name": "WATTER_SEA.001.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "788bf": {
+      "importer": "gltf-scene",
+      "uuid": "a2fabf71-fb30-4393-b210-6401a5125831@788bf",
+      "displayName": "",
+      "id": "788bf",
+      "name": "terrain_sea.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a2fabf71-fb30-4393-b210-6401a5125831@f82fe"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a2fabf71-fb30-4393-b210-6401a5125831@aa113"
+      ],
+      "scenes": [
+        "a2fabf71-fb30-4393-b210-6401a5125831@788bf"
+      ]
+    }
+  }
+}

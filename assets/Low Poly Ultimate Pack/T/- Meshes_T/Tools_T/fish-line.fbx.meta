@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3adf422f-e0f3-4dfe-9e9a-235f112acda9",
+  "files": [],
+  "subMetas": {
+    "993ce": {
+      "importer": "gltf-mesh",
+      "uuid": "3adf422f-e0f3-4dfe-9e9a-235f112acda9@993ce",
+      "displayName": "",
+      "id": "993ce",
+      "name": "fish-line.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 142
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "3adf422f-e0f3-4dfe-9e9a-235f112acda9@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3773a": {
+      "importer": "gltf-scene",
+      "uuid": "3adf422f-e0f3-4dfe-9e9a-235f112acda9@3773a",
+      "displayName": "",
+      "id": "3773a",
+      "name": "fish-line.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3adf422f-e0f3-4dfe-9e9a-235f112acda9@993ce"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3adf422f-e0f3-4dfe-9e9a-235f112acda9@ccd45"
+      ],
+      "scenes": [
+        "3adf422f-e0f3-4dfe-9e9a-235f112acda9@3773a"
+      ]
+    }
+  }
+}

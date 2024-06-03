@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "e2c14d24-ea43-43c1-8dec-2fb8bb19ca51",
+  "files": [],
+  "subMetas": {
+    "13687": {
+      "importer": "gltf-mesh",
+      "uuid": "e2c14d24-ea43-43c1-8dec-2fb8bb19ca51@13687",
+      "displayName": "",
+      "id": "13687",
+      "name": "barricade-tank.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 27
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7441f": {
+      "importer": "gltf-material",
+      "uuid": "e2c14d24-ea43-43c1-8dec-2fb8bb19ca51@7441f",
+      "displayName": "",
+      "id": "7441f",
+      "name": "11 BROWN-MEDIUM.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "13f5b": {
+      "importer": "gltf-scene",
+      "uuid": "e2c14d24-ea43-43c1-8dec-2fb8bb19ca51@13f5b",
+      "displayName": "",
+      "id": "13f5b",
+      "name": "barricade-tank.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "e2c14d24-ea43-43c1-8dec-2fb8bb19ca51@13687"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "e2c14d24-ea43-43c1-8dec-2fb8bb19ca51@7441f"
+      ],
+      "scenes": [
+        "e2c14d24-ea43-43c1-8dec-2fb8bb19ca51@13f5b"
+      ]
+    }
+  }
+}

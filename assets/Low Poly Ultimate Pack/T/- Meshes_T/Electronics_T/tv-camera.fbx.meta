@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "82200a40-cf50-4748-bd63-40433623a3c2",
+  "files": [],
+  "subMetas": {
+    "131a5": {
+      "importer": "gltf-mesh",
+      "uuid": "82200a40-cf50-4748-bd63-40433623a3c2@131a5",
+      "displayName": "",
+      "id": "131a5",
+      "name": "tv-camera.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 338
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccd45": {
+      "importer": "gltf-material",
+      "uuid": "82200a40-cf50-4748-bd63-40433623a3c2@ccd45",
+      "displayName": "",
+      "id": "ccd45",
+      "name": "LOWPOLY-COLORS.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d0627": {
+      "importer": "gltf-scene",
+      "uuid": "82200a40-cf50-4748-bd63-40433623a3c2@d0627",
+      "displayName": "",
+      "id": "d0627",
+      "name": "tv-camera.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "82200a40-cf50-4748-bd63-40433623a3c2@131a5"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "82200a40-cf50-4748-bd63-40433623a3c2@ccd45"
+      ],
+      "scenes": [
+        "82200a40-cf50-4748-bd63-40433623a3c2@d0627"
+      ]
+    }
+  }
+}
