@@ -69,6 +69,7 @@ export class StateMachine extends Component {
 
         // listen to key down event
         input.on(Input.EventType.KEY_DOWN, this.onKeyDown, this);
+        input.on(Input.EventType.KEY_DOWN, this.chooseAction, this);
 
         // listen to game state change
         this.gameRef.on("value", (snapshot: any) => {
@@ -299,22 +300,42 @@ export class StateMachine extends Component {
         console.log((this.gameState.winner == this.cat ? "Cat wins " : "Dog wins "));
     }
 
-    async chooseAction() {
+    async chooseAction(e : EventKeyboard) {
+        if (this.choosingAction == true) {
+            switch (e.keyCode) {
+                case KeyCode.DIGIT_1:
+                    this.actionChosen = 1;
+                    break;
+                case KeyCode.DIGIT_2:
+                    this.actionChosen = 2;
+                    break;
+                case KeyCode.DIGIT_3:
+                    this.actionChosen = 3;
+                    break;
+                default:
+                    return;
+            }
+            if (!this.actionTile[this.player].includes(this.actionChosen)) {
+                console.log("You don't have this tile now, please choose another tile");
+                return;
+            }
+            this.choosingAction = false;
+
         //wait until the player chooses an action
-        return new Promise<void>(async (resolve) => {
-            this.printTile(this.player);
-            // console.log("Please choose an action: ");
-            this.actionPromise = new Promise((actionResolve) => {
-                this.actionResolve = actionResolve; //將resolve函數存入this.actionResolve
-            });
-            this.choosingAction = true;
-            await this.actionPromise; //等待直到玩家選擇完action，才繼續執行下面的程式碼
-            // console.log("You have chosen: "+ this.actionChosen);
-            //remove the chosen tile from the player's hand
-            this.actionTile[this.player].splice(this.actionTile[this.player].indexOf(this.actionChosen), 1);
-            this.stepLeft = this.actionChosen;
-            resolve();
-        });
+        // return new Promise<void>(async (resolve) => {
+        //     this.printTile(this.player);
+        //     // console.log("Please choose an action: ");
+        //     this.actionPromise = new Promise((actionResolve) => {
+        //         this.actionResolve = actionResolve; //將resolve函數存入this.actionResolve
+        //     });
+        //     this.choosingAction = true;
+        //     await this.actionPromise; //等待直到玩家選擇完action，才繼續執行下面的程式碼
+        //     // console.log("You have chosen: "+ this.actionChosen);
+        //     //remove the chosen tile from the player's hand
+        //     this.actionTile[this.player].splice(this.actionTile[this.player].indexOf(this.actionChosen), 1);
+        //     this.stepLeft = this.actionChosen;
+        //     resolve();
+        // });
     }
 
     async chooseDir() {
