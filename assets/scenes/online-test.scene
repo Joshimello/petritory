@@ -765,7 +765,7 @@
     "_id": "e6vzOHltdON6S/ShcsuM/d"
   },
   {
-    "__type__": "d8947qyCdVN85ziXMmMB7La",
+    "__type__": "f782aRlH2RPqL4anyOrYfMF",
     "_name": "",
     "_objFlags": 0,
     "__editorExtras__": {},
@@ -774,7 +774,8 @@
     },
     "_enabled": true,
     "__prefab": null,
-    "_id": "c4RFKp08BCbpRnodX9pFpn"
+    "DebugMode": true,
+    "_id": "76VnqtvRlHLqOetqPp8J69"
   },
   {
     "__type__": "cc.PrefabInfo",
