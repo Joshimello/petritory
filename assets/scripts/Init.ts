@@ -158,7 +158,7 @@ export default class Init extends Component {
         this.stopAllAudio();
        /*  firebase.database().ref("userData/" + this.userKey).update({ status: 1 });
         firebase.database().ref("currentUser").update({ status: 1 }); */
-        director.loadScene("online-test");
+        director.loadScene("Start");
     } 
 
     loadAIGame() {
