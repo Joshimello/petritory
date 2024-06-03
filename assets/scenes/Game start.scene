@@ -378,7 +378,7 @@
     "_priority": 1073741824,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 831.356783919598,
+    "_orthoHeight": 807.0243902439024,
     "_near": 1,
     "_far": 2000,
     "_color": {
@@ -495,9 +495,9 @@
     "_dstBlendFactor": 4,
     "_color": {
       "__type__": "cc.Color",
-      "r": 255,
-      "g": 255,
-      "b": 255,
+      "r": 0,
+      "g": 0,
+      "b": 0,
       "a": 255
     },
     "_spriteFrame": {
@@ -1923,10 +1923,7 @@
       "__expectedType__": "cc.Material"
     },
     "_gpuMaterial": null,
-    "_mainTexture": {
-      "__uuid__": "1a98d616-ee38-40fd-ac0b-4a361861a35c@6c48a",
-      "__expectedType__": "cc.Texture2D"
-    },
+    "_mainTexture": null,
     "_useGPU": false,
     "_alignSpace": 2
   },

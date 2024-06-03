@@ -2,31 +2,47 @@
   "ver": "1.0.2",
   "importer": "particle",
   "imported": true,
-  "uuid": "0ecf18e5-8361-4d64-8221-dc4a8865a0a7",
+  "uuid": "562e373b-43c0-40e3-b1ed-9ced734de8d4",
   "files": [
     ".json",
     ".plist"
   ],
   "subMetas": {},
   "userData": {
-    "totalParticles": 63,
+    "totalParticles": 210,
     "life": 0.78,
     "lifeVar": 0,
-    "emissionRate": 80.76923076923076,
+    "emissionRate": 269.2307692307692,
     "duration": 3.02,
     "srcBlendFactor": 770,
     "dstBlendFactor": 771,
     "startColor": {
-      "_val": 4294967193
+      "_val": 4294967193,
+      "r": 153,
+      "g": 255,
+      "b": 255,
+      "a": 255
     },
     "startColorVar": {
-      "_val": 2137417318
+      "_val": 2137417318,
+      "r": 102,
+      "g": 102,
+      "b": 102,
+      "a": 127.5
     },
     "endColor": {
-      "_val": 4284907519
+      "_val": 4284907519,
+      "r": 255,
+      "g": 127.5,
+      "b": 102,
+      "a": 255
     },
     "endColorVar": {
-      "_val": 0
+      "_val": 0,
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 0
     },
     "startSize": 83,
     "startSizeVar": 26,

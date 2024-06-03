@@ -2,7 +2,7 @@
   "ver": "1.0.2",
   "importer": "particle",
   "imported": true,
-  "uuid": "c965960c-bddc-4f2b-8d8a-cb0446b698ce",
+  "uuid": "74018daf-ae53-46f4-bcb4-424c79080d74",
   "files": [
     ".json",
     ".plist"
@@ -17,16 +17,32 @@
     "srcBlendFactor": 770,
     "dstBlendFactor": 771,
     "startColor": {
-      "_val": 4294914867
+      "_val": 4294967193,
+      "r": 153,
+      "g": 255,
+      "b": 255,
+      "a": 255
     },
     "startColorVar": {
-      "_val": 2134061875
+      "_val": 2137417318,
+      "r": 102,
+      "g": 102,
+      "b": 102,
+      "a": 127.5
     },
     "endColor": {
-      "_val": 4278190080
+      "_val": 4294967193,
+      "r": 153,
+      "g": 255,
+      "b": 255,
+      "a": 255
     },
     "endColorVar": {
-      "_val": 0
+      "_val": 0,
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 0
     },
     "startSize": 83,
     "startSizeVar": 26,

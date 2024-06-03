@@ -2,34 +2,50 @@
   "ver": "1.0.2",
   "importer": "particle",
   "imported": true,
-  "uuid": "feaaa75c-6f95-4d95-8b76-c6c088983420",
+  "uuid": "dfd6de32-5d8b-4aea-93f7-021200dbf334",
   "files": [
     ".json",
     ".plist"
   ],
   "subMetas": {},
   "userData": {
-    "totalParticles": 17,
-    "life": 0.81,
+    "totalParticles": 289,
+    "life": 1.1,
     "lifeVar": 0.4,
-    "emissionRate": 20.98765432098765,
+    "emissionRate": 262.7272727272727,
     "duration": -1,
     "srcBlendFactor": 770,
     "dstBlendFactor": 1,
     "startColor": {
-      "_val": 4294954239
+      "_val": 4289685043,
+      "r": 51,
+      "g": 102,
+      "b": 175.95,
+      "a": 255
     },
     "startColorVar": {
-      "_val": 2132351257
+      "_val": 422772736,
+      "r": 0,
+      "g": 0,
+      "b": 51,
+      "a": 25.5
     },
     "endColor": {
-      "_val": 4294954239
+      "_val": 4278190080,
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 255
     },
     "endColorVar": {
-      "_val": 0
+      "_val": 0,
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 0
     },
-    "startSize": 400,
-    "startSizeVar": 400,
+    "startSize": 111,
+    "startSizeVar": 10,
     "endSize": 40,
     "endSizeVar": 0,
     "positionType": 0,
@@ -41,20 +57,20 @@
       "x": 10,
       "y": 15
     },
-    "angle": 46,
+    "angle": 138,
     "angleVar": 50,
     "startSpin": 720,
     "startSpinVar": 0,
     "endSpin": 0,
     "endSpinVar": 0,
-    "emitterMode": 1,
+    "emitterMode": 0,
     "gravity": {
-      "x": 0,
-      "y": 0
+      "x": -300,
+      "y": 1380
     },
-    "speed": 180,
-    "speedVar": 50,
-    "radialAccel": 80,
+    "speed": 587,
+    "speedVar": 5,
+    "radialAccel": 0,
     "radialAccelVar": 0,
     "tangentialAccel": 0,
     "tangentialAccelVar": 0,
