@@ -7,42 +7,56 @@ const { ccclass, property } = _decorator;
 @ccclass("GameManager")
 export class GameManager extends Component {
     @property()
+    Offline: boolean = false;
+    @property()
     DebugMode: boolean = false;
+    @property(State)
+    game: State = null!;
 
+    private player: PlayerType = PlayerType.NONE;
     private mode: GameMode = GameMode.NONE;
+    private isStarted: boolean = false;
 
-    private choosingAction: boolean = false;
-    private choosingDir: boolean = false;
-    private choosingHouse: boolean = false;
-    private actionChosen: number = -1;
-    private dirChosen: DIRECTION = -1;
-    private houseChosen: number = -1;
+    private roomPath: any;
+    private db: any;
+    private gameRef: any;
 
     onLoad(): void {
         // listen to game state change (online)
+        if (!this.Offline) {
+            this.db = firebase.database();
+        }
     }
-
     async start() {
-        this.mode = await this.requestGameMode();
-        this.runGame();
+        if (this.Offline) {
+            this.mode = await this.requestGameMode();
+            this.runGame();
+        } else {
+            this.mode = GameMode.PVP;
+        }
     }
 
-    runGame(): void {
+    runGame(player?: PlayerType): void {
         console.log("Game started");
-        let game: State = new State();
+        this.isStarted = true;
+
+        if (player != PlayerType.NONE) {
+            this.player = player;
+            this.logDebug("Player chose ", player == PlayerType.CAT ? "CAT" : "DOG");
+        }
 
         this.logDebug("Game mode: ", this.mode);
         switch (this.mode) {
             case GameMode.PVE:
-                this.versusAI(game);
+                this.versusAI();
                 break;
             case GameMode.PVP:
-                this.versusPlayer(game);
+                this.versusPlayer();
                 break;
         }
     }
-
-    async versusAI(game: State) {
+    // game mode
+    async versusAI() {
         const playerChosen = await this.requestPlayerSide();
         console.log("Player chose ", playerChosen == PlayerType.CAT ? "CAT" : "DOG");
 
@@ -51,51 +65,86 @@ export class GameManager extends Component {
         // ai plays first if player chose DOG
         if (ai.player == PlayerType.CAT) {
             console.log("AI plays first");
-            await this.moveAction(game, "AI", ai);
-            game.switchPlayer();
+            await this.moveAction("AI", ai);
+            this.game.switchPlayer();
         }
 
-        while (game.gameState != GameState.WIN) {
-            console.log("Player", game.player, "'s turn");
-            this.propertyLeft(game, playerChosen);
+        while (this.game.gameState != GameState.WIN) {
+            console.log("Player", this.game.player, "'s turn");
+            this.propertyLeft(playerChosen);
             // piece move
-            await this.moveAction(game, "Player");
-            if (this.gameEnd(game, "Player", playerChosen)) break;
+            await this.moveAction("Player");
+            if (this.gameEnd("Player", playerChosen)) break;
             // house building
-            await this.houseAction(game, "Player");
-            if (this.gameEnd(game, "Player", playerChosen)) break;
+            await this.houseAction("Player");
+            if (this.gameEnd("Player", playerChosen)) break;
 
             // switch player
-            game.switchPlayer();
+            this.game.switchPlayer();
 
             // AI's turn
-            this.propertyLeft(game, 1 - playerChosen);
-            await this.moveAction(game, "AI", ai);
-            if (this.gameEnd(game, "AI", 1 - playerChosen)) break;
-            await this.houseAction(game, "AI", ai);
-            if (this.gameEnd(game, "AI", 1 - playerChosen)) break;
+            this.propertyLeft(1 - playerChosen);
+            await this.moveAction("AI", ai);
+            if (this.gameEnd("AI", 1 - playerChosen)) break;
+            await this.houseAction("AI", ai);
+            if (this.gameEnd("AI", 1 - playerChosen)) break;
 
             // switch player
-            game.switchPlayer();
+            this.game.switchPlayer();
         }
     }
+    async versusPlayer() {
+        if (this.Offline) {
+            while (this.game.gameState != GameState.WIN) {
+                console.log("Player ", this.game.player, "'s turn");
+                this.propertyLeft(this.game.player);
+                // piece move
+                await this.moveAction("Player");
+                if (this.gameEnd("Player", this.game.player)) break;
+                // house building
+                await this.houseAction("Player");
+                if (this.gameEnd("Player", this.game.player)) break;
 
-    async versusPlayer(game: State) {
-        while (game.gameState != GameState.WIN) {
-            console.log("Player ", game.player, "'s turn");
-            this.propertyLeft(game, game.player);
-            // piece move
-            await this.moveAction(game, "Player");
-            if (this.gameEnd(game, "Player", game.player)) break;
-            // house building
-            await this.houseAction(game, "Player");
-            if (this.gameEnd(game, "Player", game.player)) break;
+                // switch player
+                this.game.switchPlayer();
+            }
+        } else {
+            // online mode
+            while (this.game.gameState != GameState.WIN && this.isStarted) {
+                console.log("this.player: ", this.player, "game.player: ", this.game.player)
+                if (this.player == this.game.player) {
+                    console.log("Your turn");
+                    this.propertyLeft(this.game.player);
+                    // piece move
+                    await this.moveAction("Player");
+                    if (this.gameEnd("Player", this.game.player)) break;
+                    // house building
+                    await this.houseAction("Player");
+                    if (this.gameEnd("Player", this.game.player)) break;
 
-            // switch player
-            game.switchPlayer();
+                    // switch player
+                    this.game.switchPlayer();
+                } else {
+                    console.log("Waiting for opponent's move...");
+                    await new Promise<void>((resolve) => {
+                        this.gameRef.on("value", (snapshot: any) => {
+                            const gameStats = snapshot.val();
+                            if (gameStats.playerTurn == this.player) {
+                                this.game.player = this.player;
+                                console.log(`${gameStats.playerTurn} ready to move`);
+                                resolve();
+                            } else if (gameStats.gameState == GameState.WIN) {
+                                this.gameEnd("Player", this.game.player);
+                                resolve();
+                            }
+                        });
+                    });
+                }
+            }
         }
     }
-
+    async turn() {}
+    // request input
     async requestKeyDown(): Promise<KeyCode> {
         return new Promise<KeyCode>((resolve) => {
             const keydownHandler = (event: EventKeyboard) => {
@@ -209,62 +258,74 @@ export class GameManager extends Component {
         }
     }
     // game progress
-    async moveAction(game: State, player: string, ai?: RandomPlayer): Promise<void> {
+    async moveAction(player: string, ai?: RandomPlayer): Promise<void> {
         if (player == "AI") {
             // AI move
-            let step = ai.getStep(game.actionTile[ai.player]);
-            game.tileUpdate(ai.player, step);
+            let step = ai.getStep(this.game.actionTile[ai.player]);
+            this.game.tileUpdate(ai.player, step);
 
             while (step--) {
                 this.logDebug("AI chose step: ", step + 1);
                 await new Promise((resolve) => setTimeout(resolve, 1000));
-                game.makeMove(ai.getMove(game));
+                this.game.makeMove(ai.getMove(this.game));
             }
         } else {
-            let step = await this.requestStep(game.actionTile[game.player]);
-            game.tileUpdate(game.player, step);
+            let step = await this.requestStep(this.game.actionTile[this.game.player]);
+            this.game.tileUpdate(this.game.player, step);
 
             while (step--) {
-                game.printState();
+                this.game.printState();
                 console.log(`You have ${step + 1} step left, please choose a direction using arrow keys:`);
 
-                game.getLegalMoves();
-                const move = await this.requestMove(game.legalMoves);
+                this.game.getLegalMoves();
+                const move = await this.requestMove(this.game.legalMoves);
                 this.logDebug("Player chose move: ", DIR_MAP[move]);
-                game.makeMove(move);
+                this.game.makeMove(move);
             }
         }
     }
-    async houseAction(game: State, player: string, ai?: RandomPlayer): Promise<void> {
-        const possibleHouse = game.checkHouse();
+    async houseAction(player: string, ai?: RandomPlayer): Promise<void> {
+        const possibleHouse = this.game.checkHouse();
         let houseChosen: number;
         if (possibleHouse.length == 0) return;
         if (player == "AI") {
             this.logDebug("AI's turn to build a house");
             houseChosen = ai.getHouseChoice(possibleHouse);
             await new Promise((resolve) => setTimeout(resolve, 1000));
-            this.logDebug("AI chose house: ", HOUSE_MAPPING[houseChosen])
-        }
-        else houseChosen = await this.requestHouse(possibleHouse);
+            this.logDebug("AI chose house: ", HOUSE_MAPPING[houseChosen]);
+        } else houseChosen = await this.requestHouse(possibleHouse);
 
-        this.logDebug("ready to build house")
-        game.buildHouse(possibleHouse, houseChosen);
+        this.logDebug("ready to build house");
+        this.game.buildHouse(possibleHouse, houseChosen);
     }
-    gameEnd(game: State, player: string, playerType: PlayerType): boolean {
-        if (game.checkGameEnd() == GameState.WIN) {
+    gameEnd(player: string, playerType: PlayerType): boolean {
+        if (this.game.checkGameEnd() == GameState.WIN) {
             let winner: string = playerType == PlayerType.CAT ? "Cat" : "Dog";
             console.log(`${winner} wins!`);
             return true;
         }
         return false;
     }
+    terminate(): void {
+        this.isStarted = false;
+        console.log("Game terminated");
+    }
     // misc
-    propertyLeft(game: State, player: PlayerType): void {
-        console.log(`Player ${player} has ${game.footprint[player]} footprints and ${game.house[player]} houses left!`);
+    propertyLeft(player: PlayerType): void {
+        console.log(
+            `Player ${player} has ${this.game.footprint[player]} footprints and ${this.game.house[player]} houses left!`
+        );
     }
     logDebug(...data: any[]): void {
         if (this.DebugMode) {
             console.log(data);
         }
+    }
+    checkStarted(): boolean {
+        return this.isStarted;
+    }
+    setRoomPath(path: any): void {
+        this.roomPath = path;
+        this.gameRef = this.db.ref(path + "/game");
     }
 }

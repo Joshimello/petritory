@@ -1,4 +1,4 @@
-import { _decorator, Component } from "cc";
+import { _decorator, Component, game } from "cc";
 import {
     PlayerType,
     GameState,
@@ -17,10 +17,19 @@ import {
     HOUSE_MAPPING,
 } from "./Constants";
 import { GameManager } from "./GameManager";
+import { Auth } from "../Auth";
 const { ccclass, property } = _decorator;
 
 @ccclass("State")
 export class State extends Component {
+    // @property(GameManager)
+    // gameMgr: GameManager = null!;
+    @property()
+    Offline: boolean = false;
+    @property(Auth)
+    auth: Auth = null!;
+
+    // game state
     public gameState: GameState = GameState.UNKNOWN;
     public board: BoxContent[][] = BOARD_INIT;
     public player: PlayerType = PlayerType.CAT;
@@ -36,11 +45,41 @@ export class State extends Component {
     public lastMove: DIRECTION = DIRECTION.NONE;
 
     // database
-    // private db: any = firebase.database();
-    // private boardRef: any = this.db.ref("game/board");
-    // private piecePosRef: any = this.db.ref("game/pawnPosition");
+    private db: any;
+    private gameRef: any;
+    private gameStateRef: any;
+    private boardRef: any;
+    private piecePosRef: any;
+    private actionTileRef: any;
+    private footprintRef: any;
+    private houseRef: any;
+    private playerTurnRef: any;
 
-    onLoad(): void {}
+    onLoad(): void {
+        // listen to game state change (online)
+        if (!this.Offline) {
+            this.databaseInit();
+
+            this.gameStateRef.on("value", (snapshot: any) => {
+                this.gameState = snapshot.val();
+            });
+            this.boardRef.on("value", (snapshot: any) => {
+                this.board = snapshot.val();
+            });
+            this.piecePosRef.on("value", (snapshot: any) => {
+                this.piecePos = snapshot.val();
+            });
+            this.actionTileRef.on("value", (snapshot: any) => {
+                this.actionTile = snapshot.val();
+            });
+            this.footprintRef.on("value", (snapshot: any) => {
+                this.footprint = snapshot.val();
+            });
+            this.houseRef.on("value", (snapshot: any) => {
+                this.house = snapshot.val();
+            });
+        }
+    }
 
     getLegalMoves(): void {
         this.gameState = GameState.NONE;
@@ -126,17 +165,17 @@ export class State extends Component {
         console.log("footprint: ", this.footprint);
         this.printState();
         // database update
-        // this.boardRef.set(this.board);
-        // this.piecePosRef.set(this.piecePos);
-
+        this.updateStats("board");
+        this.updateStats("piecePos");
+        this.updateStats("footprint");
         // check if the player wins
         this.checkGameEnd();
     }
-    buildHouse(possibleHouse:Point[], houseChosen: number): void {
+    buildHouse(possibleHouse: Point[], houseChosen: number): void {
         const housePos = possibleHouse[houseChosen];
         this.board[housePos.x][housePos.y].house = this.player;
         this.house[this.player] -= 1;
-        
+
         for (let i = 0; i < BOARD_SIZE; i++) {
             let x = possibleHouse[i].x;
             let y = possibleHouse[i].y;
@@ -147,8 +186,10 @@ export class State extends Component {
             }
         }
         // database update
-        // this.boardRef.set(this.board);
-        // this.piecePosRef.set(this.piecePos);
+        this.updateStats("board");
+        this.updateStats("house");
+        this.updateStats("footprint");
+
         this.printState();
     }
     tileUpdate(player: PlayerType, tile: number): void {
@@ -156,11 +197,13 @@ export class State extends Component {
         if (this.actionTile[player].length == 0) {
             this.actionTile[player] = [1, 2, 3];
         }
+        this.updateStats("actionTile");
     }
     switchPlayer(): void {
         this.lastMove = DIRECTION.NONE;
         this.lastPlayer = this.player;
         this.player = 1 - this.player;
+        this.updateStats("player");
     }
     // state checking
     checkHouse(): Point[] {
@@ -216,8 +259,10 @@ export class State extends Component {
     checkGameEnd(): GameState {
         if (this.footprint[this.player] == 0 || this.house[this.player] == 0) {
             this.gameState = GameState.WIN;
+            this.updateStats("gameState");
             return GameState.WIN;
         }
+        // set database win condition and winner
     }
     // output
     printTile(activePlayer: number) {
@@ -251,6 +296,58 @@ export class State extends Component {
             }
             rowString += j;
             console.log(rowString);
+        }
+    }
+
+    // database
+    databaseInit(): void {
+        this.db = firebase.database();
+        const room = this.auth.getRoomRef();
+        const roomPath = "rooms/" + room + "/game/";
+        this.gameRef = this.db.ref(roomPath);
+        this.gameRef.set({
+            gameState: this.gameState,
+            board: this.board,
+            piecePos: this.piecePos,
+            footprint: this.footprint,
+            house: this.house,
+            actionTile: this.actionTile,
+            playerTurn: this.player,
+        });
+
+        this.gameStateRef = this.db.ref(roomPath + "gameState");
+        this.boardRef = this.db.ref(roomPath + "board");
+        this.piecePosRef = this.db.ref(roomPath + "piecePos");
+        this.actionTileRef = this.db.ref(roomPath + "actionTile");
+        this.footprintRef = this.db.ref(roomPath + "footprint");
+        this.houseRef = this.db.ref(roomPath + "house");
+        this.playerTurnRef = this.db.ref(roomPath + "playerTurn");
+    }
+    updateStats(stats: string): void {
+        if (this.Offline) return;
+        switch (stats) {
+            case "gameState":
+                this.gameStateRef.set(this.gameState);
+                break;
+            case "board":
+                this.boardRef.set(this.board);
+                break;
+            case "piecePos":
+                this.piecePosRef.set(this.piecePos);
+                break;
+            case "actionTile":
+                this.actionTileRef.set(this.actionTile);
+                break;
+            case "footprint":
+                this.footprintRef.set(this.footprint);
+                break;
+            case "house":
+                this.houseRef.set(this.house);
+                break;
+            case "player":
+                console.log("set player: ", this.player);
+                this.playerTurnRef.set(this.player);
+                break;
         }
     }
 }
