@@ -80,11 +80,20 @@ export class GameManager extends Component {
         }
     }
 
-    // TODO
-    versusPlayer(game: State): void {
-        // while (game.gameState != GameState.WIN) {
-        //     console.log("Player ", game.player, "'s turn");
-        // }
+    async versusPlayer(game: State) {
+        while (game.gameState != GameState.WIN) {
+            console.log("Player ", game.player, "'s turn");
+            this.propertyLeft(game, game.player);
+            // piece move
+            await this.moveAction(game, "Player");
+            if (this.gameEnd(game, "Player", game.player)) break;
+            // house building
+            await this.houseAction(game, "Player");
+            if (this.gameEnd(game, "Player", game.player)) break;
+
+            // switch player
+            game.switchPlayer();
+        }
     }
 
     async requestKeyDown(): Promise<KeyCode> {
@@ -233,6 +242,7 @@ export class GameManager extends Component {
         if (player == "AI") {
             this.logDebug("AI's turn to build a house");
             houseChosen = ai.getHouseChoice(possibleHouse);
+            await new Promise((resolve) => setTimeout(resolve, 1000));
             this.logDebug("AI chose house: ", HOUSE_MAPPING[houseChosen])
         }
         else houseChosen = await this.requestHouse(possibleHouse);
