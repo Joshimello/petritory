@@ -1,6 +1,6 @@
 import { _decorator, Component, EventKeyboard, Input, input, KeyCode } from "cc";
 import { State } from "./State";
-import { DIR_MAP, DIRECTION, GameMode, GameState, PlayerType } from "./Constants";
+import { DIR_MAP, DIRECTION, GameMode, GameState, HOUSE_MAPPING, PlayerType, Point } from "./Constants";
 import { RandomPlayer } from "./ai/RandomPlayer";
 const { ccclass, property } = _decorator;
 
@@ -19,8 +19,7 @@ export class GameManager extends Component {
     private houseChosen: number = -1;
 
     onLoad(): void {
-        // listen to game state change
-
+        // listen to game state change (online)
     }
 
     async start() {
@@ -49,60 +48,51 @@ export class GameManager extends Component {
 
         const ai = new RandomPlayer();
         ai.player = 1 - playerChosen;
-
+        // ai plays first if player chose DOG
         if (ai.player == PlayerType.CAT) {
             console.log("AI plays first");
-            
-            let step = ai.getStep(game.actionTile[ai.player]);
-            game.tileUpdate(ai.player, step);
-            this.logDebug("AI chose step: ", step);
-            while (step--) {
-                game.makeMove(ai.getMove(game));
-            }
+            await this.moveAction(game, "AI", ai);
             game.switchPlayer();
         }
 
         while (game.gameState != GameState.WIN) {
             console.log("Player", game.player, "'s turn");
-
-            let step = await this.requestStep(game.actionTile[game.player]);
-            game.tileUpdate(game.player, step);
-            while (step--) {
-                game.printState();
-                console.log(`You have ${step + 1} step left, please choose a direction using arrow keys:`)
-
-                game.getLegalMoves();
-                const move = await this.requestMove(game.legalMoves);
-                this.logDebug("Player chose move: ", DIR_MAP[move]);
-                game.makeMove(move);
-            }
-            // win condition after move action
-            if (game.checkGameEnd() == GameState.WIN) {
-                console.log("Player ", game.player, " wins");
-                break;  
-            }
+            this.propertyLeft(game, playerChosen);
+            // piece move
+            await this.moveAction(game, "Player");
+            if (this.gameEnd(game, "Player", playerChosen)) break;
             // house building
+            await this.houseAction(game, "Player");
+            if (this.gameEnd(game, "Player", playerChosen)) break;
 
             // switch player
-            // AI's turn
             game.switchPlayer();
-            step = ai.getStep(game.actionTile[ai.player]);
-            game.tileUpdate(ai.player, step);
-            this.logDebug("AI chose step: ", step);
-            while (step--) {
-                game.makeMove(ai.getMove(game));
-            }
-            if (game.checkGameEnd() == GameState.WIN) {
-                console.log("AI wins");
-                break;
-            }
+
+            // AI's turn
+            this.propertyLeft(game, 1 - playerChosen);
+            await this.moveAction(game, "AI", ai);
+            if (this.gameEnd(game, "AI", 1 - playerChosen)) break;
+            await this.houseAction(game, "AI", ai);
+            if (this.gameEnd(game, "AI", 1 - playerChosen)) break;
+
+            // switch player
             game.switchPlayer();
         }
     }
 
-    versusPlayer(game: State): void {
+    async versusPlayer(game: State) {
         while (game.gameState != GameState.WIN) {
             console.log("Player ", game.player, "'s turn");
+            this.propertyLeft(game, game.player);
+            // piece move
+            await this.moveAction(game, "Player");
+            if (this.gameEnd(game, "Player", game.player)) break;
+            // house building
+            await this.houseAction(game, "Player");
+            if (this.gameEnd(game, "Player", game.player)) break;
+
+            // switch player
+            game.switchPlayer();
         }
     }
 
@@ -191,7 +181,87 @@ export class GameManager extends Component {
             console.log("Invalid input");
         }
     }
+    async requestHouse(possibleHouse: Point[]): Promise<number> {
+        while (true) {
+            const key = await this.requestKeyDown();
+            let houseChosen: number = -1;
+            switch (key) {
+                case KeyCode.KEY_A:
+                    houseChosen = HOUSE_MAPPING.indexOf("a");
+                    break;
+                case KeyCode.KEY_B:
+                    houseChosen = HOUSE_MAPPING.indexOf("b");
+                    break;
+                case KeyCode.KEY_C:
+                    houseChosen = HOUSE_MAPPING.indexOf("c");
+                    break;
+                case KeyCode.KEY_D:
+                    houseChosen = HOUSE_MAPPING.indexOf("d");
+                    break;
+                default:
+            }
+            if (houseChosen == -1 || possibleHouse[houseChosen].x == -1) {
+                // setting by state.checkHouse()
+                console.log("Invalid house choice");
+            } else {
+                return houseChosen;
+            }
+        }
+    }
+    // game progress
+    async moveAction(game: State, player: string, ai?: RandomPlayer): Promise<void> {
+        if (player == "AI") {
+            // AI move
+            let step = ai.getStep(game.actionTile[ai.player]);
+            game.tileUpdate(ai.player, step);
+
+            while (step--) {
+                this.logDebug("AI chose step: ", step + 1);
+                await new Promise((resolve) => setTimeout(resolve, 1000));
+                game.makeMove(ai.getMove(game));
+            }
+        } else {
+            let step = await this.requestStep(game.actionTile[game.player]);
+            game.tileUpdate(game.player, step);
+
+            while (step--) {
+                game.printState();
+                console.log(`You have ${step + 1} step left, please choose a direction using arrow keys:`);
+
+                game.getLegalMoves();
+                const move = await this.requestMove(game.legalMoves);
+                this.logDebug("Player chose move: ", DIR_MAP[move]);
+                game.makeMove(move);
+            }
+        }
+    }
+    async houseAction(game: State, player: string, ai?: RandomPlayer): Promise<void> {
+        const possibleHouse = game.checkHouse();
+        let houseChosen: number;
+        if (possibleHouse.length == 0) return;
+        if (player == "AI") {
+            this.logDebug("AI's turn to build a house");
+            houseChosen = ai.getHouseChoice(possibleHouse);
+            await new Promise((resolve) => setTimeout(resolve, 1000));
+            this.logDebug("AI chose house: ", HOUSE_MAPPING[houseChosen])
+        }
+        else houseChosen = await this.requestHouse(possibleHouse);
+
+        this.logDebug("ready to build house")
+        game.buildHouse(possibleHouse, houseChosen);
+    }
+    gameEnd(game: State, player: string, playerType: PlayerType): boolean {
+        if (game.checkGameEnd() == GameState.WIN) {
+            let winner: string = playerType == PlayerType.CAT ? "Cat" : "Dog";
+            console.log(`${winner} wins!`);
+            return true;
+        }
+        return false;
+    }
     // misc
+    propertyLeft(game: State, player: PlayerType): void {
+        console.log(`Player ${player} has ${game.footprint[player]} footprints and ${game.house[player]} houses left!`);
+    }
     logDebug(...data: any[]): void {
         if (this.DebugMode) {
             console.log(data);

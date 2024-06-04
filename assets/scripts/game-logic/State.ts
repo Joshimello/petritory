@@ -1,3 +1,4 @@
+import { _decorator, Component } from "cc";
 import {
     PlayerType,
     GameState,
@@ -12,10 +13,14 @@ import {
     HOUSE_NUM,
     FOOTPRINT_NUM,
     DIR_MAP,
+    PLAYER_NUM,
+    HOUSE_MAPPING,
 } from "./Constants";
 import { GameManager } from "./GameManager";
+const { ccclass, property } = _decorator;
 
-export class State {
+@ccclass("State")
+export class State extends Component {
     public gameState: GameState = GameState.UNKNOWN;
     public board: BoxContent[][] = BOARD_INIT;
     public player: PlayerType = PlayerType.CAT;
@@ -31,23 +36,11 @@ export class State {
     public lastMove: DIRECTION = DIRECTION.NONE;
 
     // database
-    private db: any = firebase.database();
-    private boardRef: any = this.db.ref("game/board");
-    private piecePosRef: any = this.db.ref("game/pawnPosition");
+    // private db: any = firebase.database();
+    // private boardRef: any = this.db.ref("game/board");
+    // private piecePosRef: any = this.db.ref("game/pawnPosition");
 
-    constructor(board?: BoxContent[][], player?: PlayerType) {
-        if (board) {
-            this.board = board;
-        } else {
-            this.board = BOARD_INIT
-        }
-        if (player) {
-            this.player = player;
-        } else {
-            this.player = PlayerType.CAT;
-        }
-        this.boardRef.set(this.board);
-    }
+    onLoad(): void {}
 
     getLegalMoves(): void {
         this.gameState = GameState.NONE;
@@ -127,16 +120,36 @@ export class State {
         let curBox = this.board[curPos.x][curPos.y];
         if (curBox.house == PlayerType.NONE) {
             if (curBox.footprint == 1 - this.player) this.footprint[1 - this.player] += 1;
+            if (curBox.footprint != this.player) this.footprint[this.player] -= 1;
             curBox.footprint = this.player;
-            this.footprint[this.player] -= 1;
         }
+        console.log("footprint: ", this.footprint);
         this.printState();
         // database update
-        this.boardRef.set(this.board);
-        this.piecePosRef.set(this.piecePos);
+        // this.boardRef.set(this.board);
+        // this.piecePosRef.set(this.piecePos);
 
         // check if the player wins
         this.checkGameEnd();
+    }
+    buildHouse(possibleHouse:Point[], houseChosen: number): void {
+        const housePos = possibleHouse[houseChosen];
+        this.board[housePos.x][housePos.y].house = this.player;
+        this.house[this.player] -= 1;
+        
+        for (let i = 0; i < BOARD_SIZE; i++) {
+            let x = possibleHouse[i].x;
+            let y = possibleHouse[i].y;
+            if (x == -1) continue;
+            else if (this.board[x][y].house == PlayerType.NONE) {
+                this.board[x][y].footprint = PlayerType.NONE;
+                this.footprint[this.player] += 1;
+            }
+        }
+        // database update
+        // this.boardRef.set(this.board);
+        // this.piecePosRef.set(this.piecePos);
+        this.printState();
     }
     tileUpdate(player: PlayerType, tile: number): void {
         this.actionTile[player].splice(this.actionTile[player].indexOf(tile), 1);
@@ -150,6 +163,56 @@ export class State {
         this.player = 1 - this.player;
     }
     // state checking
+    checkHouse(): Point[] {
+        let possibleHouse: Point[] = [];
+        for (let i = 0; i < BOARD_SIZE; i++) {
+            // check columms
+            if (
+                this.board[0][i].footprint == this.player &&
+                this.board[1][i].footprint == this.player &&
+                this.board[2][i].footprint == this.player &&
+                this.board[3][i].footprint == this.player
+            ) {
+                //不能連續比較
+                let houseString = "";
+                for (let j = 0; j < 4; j++) {
+                    if (this.board[j][i].house == -1) {
+                        //如果這個格子沒有房子
+                        possibleHouse.push({ x: j, y: i }); //就把這個格子的座標存進去
+                        houseString += HOUSE_MAPPING[j] + ": [" + j + "," + i + "] ";
+                    } else {
+                        possibleHouse.push({ x: -1, y: -1 }); //就算有房子，還是要push進去，讓 chooseHouse 時可以抓錯
+                    }
+                }
+                console.log(
+                    "You can build a house at site " + houseString + ", please choose a site using a, b, c, or d."
+                );
+                return possibleHouse;
+            }
+            // check rows
+            if (
+                this.board[i][0].footprint == this.player &&
+                this.board[i][1].footprint == this.player &&
+                this.board[i][2].footprint == this.player &&
+                this.board[i][3].footprint == this.player
+            ) {
+                let houseString = "";
+                for (let j = 0; j < 4; j++) {
+                    if (this.board[i][j].house == -1) {
+                        possibleHouse.push({ x: i, y: j });
+                        houseString += HOUSE_MAPPING[j] + ": [" + i + "," + j + "] ";
+                    } else {
+                        possibleHouse.push({ x: -1, y: -1 });
+                    }
+                }
+                console.log(
+                    "You can build a house at site " + houseString + ", please choose a site using a, b, c, or d."
+                );
+                return possibleHouse;
+            }
+        }
+        return possibleHouse;
+    }
     checkGameEnd(): GameState {
         if (this.footprint[this.player] == 0 || this.house[this.player] == 0) {
             this.gameState = GameState.WIN;
