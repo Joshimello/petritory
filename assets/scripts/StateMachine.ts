@@ -1,4 +1,5 @@
 import { _decorator, Component, input, Input, EventKeyboard, KeyCode, Node, game } from "cc";
+import { ActorController } from "./ActorController";
 const { ccclass, property } = _decorator;
 
 type BoxContent = {
@@ -12,6 +13,10 @@ type state = BoxContent[][];
 
 @ccclass("StateMachine")
 export class StateMachine extends Component {
+
+    @property(ActorController)
+    actorCtrl: ActorController = null!;
+
     private gameState: any;
     private boardState: state = [];
     private isStarted: boolean = false; // both players are ready
@@ -197,7 +202,8 @@ export class StateMachine extends Component {
         let otherY = this.position[otherPlayer][1];
         let nowX = this.position[this.player][0];
         let nowY = this.position[this.player][1];
-        let noBackTrack = this.lastDir == 0 ? 1 : this.lastDir == 1 ? 0 : this.lastDir == 2 ? 3 : this.lastDir == 3 ? 2 : null; //不能走回頭路
+        let noBackTrack =
+            this.lastDir == 0 ? 1 : this.lastDir == 1 ? 0 : this.lastDir == 2 ? 3 : this.lastDir == 3 ? 2 : null; //不能走回頭路
         this.possibleDir = [];
         //if next step moves the player onto the same row or column as the other player, then the player should move one more step in that direction, provided that doen't move the player out of the board
         if (noBackTrack != 0) {
@@ -257,7 +263,9 @@ export class StateMachine extends Component {
                         this.possibleHouse.push([-1, -1]); //就算有房子，還是要push進去，讓 chooseHouse 時可以抓錯
                     }
                 }
-                console.log("You can build a house at site " + houseString + ", please choose a site using a, b, c, or d.");
+                console.log(
+                    "You can build a house at site " + houseString + ", please choose a site using a, b, c, or d."
+                );
                 await this.chooseHouse();
                 this.printState();
                 return;
@@ -278,7 +286,9 @@ export class StateMachine extends Component {
                         this.possibleHouse.push([-1, -1]);
                     }
                 }
-                console.log("You can build a house at site " + houseString + ", please choose a site using a, b, c, or d.");
+                console.log(
+                    "You can build a house at site " + houseString + ", please choose a site using a, b, c, or d."
+                );
                 await this.chooseHouse();
                 this.printState();
                 return;
@@ -293,10 +303,10 @@ export class StateMachine extends Component {
             this.gameState.winner = this.player;
             this.gameRef.set(this.gameState);
             this.gameEnding();
-        } 
+        }
     }
     gameEnding() {
-        console.log((this.gameState.winner == this.cat ? "Cat wins " : "Dog wins "));
+        console.log(this.gameState.winner == this.cat ? "Cat wins " : "Dog wins ");
     }
 
     async chooseAction() {
@@ -406,7 +416,8 @@ export class StateMachine extends Component {
             this.choosingHouse = true;
             await this.housePromise; //等待直到玩家選擇完house的位置，才繼續執行下面的程式碼
             // console.log("You have chosen to build at site ["+ this.possibleHouse[this.houseChosen]+"]");
-            this.boardState[this.possibleHouse[this.houseChosen][0]][this.possibleHouse[this.houseChosen][1]].h = this.player;
+            this.boardState[this.possibleHouse[this.houseChosen][0]][this.possibleHouse[this.houseChosen][1]].h =
+                this.player;
             this.house[this.player] -= 1;
             // console.log("You have "+this.house[this.player]+" houses left");
             //retrieve the footprints on the same row or column of the new house, provided that the square is not occupied by another house
@@ -428,7 +439,7 @@ export class StateMachine extends Component {
             };
             this.statusRef.set(newStatuses);
             this.boardRef.set(this.boardState);
-            
+
             this.possibleHouse = []; //reset possibleHouse
             this.houseChosen = null; //reset houseChosen
             this.checkGameEnd();
@@ -468,10 +479,9 @@ export class StateMachine extends Component {
             await new Promise<void>((resolve) => {
                 this.gameRef.on("value", (snapshot: any) => {
                     const tmp = snapshot.val();
-                    if (tmp.playerTurn == this.player){
+                    if (tmp.playerTurn == this.player) {
                         resolve();
-                    }
-                    else if (tmp.isEnd == true) {
+                    } else if (tmp.isEnd == true) {
                         this.gameEnding();
                         resolve();
                     }
@@ -483,7 +493,13 @@ export class StateMachine extends Component {
     async play() {
         while (this.gameState.isEnd == false) {
             console.log("Player " + this.player + "'s turn");
-            console.log("You have " + this.footprint[this.player] + " footprints and " + this.house[this.player] + " houses left.");
+            console.log(
+                "You have " +
+                    this.footprint[this.player] +
+                    " footprints and " +
+                    this.house[this.player] +
+                    " houses left."
+            );
             await this.turn();
         }
     }

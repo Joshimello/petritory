@@ -13,7 +13,7 @@ type state = BoxContent[][];
 @ccclass('State')
 export class State extends Component {
 
-    private state: state = [];
+    public state: state = [];
     private gameEnd: boolean = false;
     private activePlayer: number =0;
     private cat: number = 0;
@@ -459,10 +459,6 @@ export class State extends Component {
     }
 
     update(dt: number): void {
-        const boardRef = firebase.database().ref("board");
-        boardRef.on("value", (snapshot: any) => {
-            this.state = snapshot.val();
-        });  
     }
 
 }

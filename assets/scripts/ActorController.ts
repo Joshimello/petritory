@@ -17,8 +17,10 @@ const posTable = [-3.75, -1.25, 1.25, 3.75];
 
 @ccclass("ActorController")
 export class ActorController extends Component {
-    @property(Auth)
-    auth: Auth = null!;
+    @property(State)
+    state: State = null!;
+    @property()
+    offline: boolean = true;
     // char nodes
     @property(Node)
     plane: Node = null!;
@@ -40,18 +42,13 @@ export class ActorController extends Component {
     private gameRef: any = this.db.ref("game");
 
     onLoad(): void {
-        this.gameRef.on("value", (snapshot: any) => {
-            this.curState = snapshot.val().board;
-        });    
+        if (!this.offline)
+            this.gameRef.on("value", (snapshot: any) => {
+                this.curState = snapshot.val().board;
+            });
     }
 
     start() {
-        if (!this.auth) {
-            console.error("Auth component is not set");
-            return;
-        }
-        this.playerId = this.auth.getPlayerId();
-
         for (let j = 0; j < 4; j++) {
             for (let i = 0; i < 4; i++) {
                 let tile = instantiate(this.tile);
@@ -63,6 +60,7 @@ export class ActorController extends Component {
     }
 
     update(deltaTime: number) {
+        if (this.offline) this.curState = this.state.state;
         for (let j = 0; j < 4; j++) {
             // console.log(JSON.stringify(this.state[i])+" "+ i); // stringify是將物件轉成字串，可以印在同一行，+i 是為了不要讓一樣的兩行被省
             for (let i = 0; i < 4; i++) {
