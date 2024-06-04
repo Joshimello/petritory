@@ -169,27 +169,43 @@ export class CameraController extends Component {
     }
 
     rotateCameraAroundCenter(deltaX: number, deltaY: number) {
-        if (!this.mainCamera) return;
+    if (!this.mainCamera) return;
 
-        const cameraPos = this.mainCamera.node.getPosition();
-        const center = new Vec3(0, 0, 0);
+    const cameraNode = this.mainCamera.node;
+    const center = new Vec3(0, 0, 0);  // 假设棋盘中心点为世界坐标系的原点
 
-        const euler = this.mainCamera.node.eulerAngles.clone();
-        const sensitivity = 0.05;
-        euler.y -= deltaX * sensitivity;
-        euler.x -= deltaY * sensitivity;
-        euler.x = Math.max(-90, Math.min(90, euler.x));
-        const quat = new Quat();
-        Quat.fromEuler(quat, euler.x, euler.y, euler.z);
+    const sensitivity = 0.005; // 调整灵敏度
 
-        const offset = cameraPos.subtract(center);
-        const rotatedOffset = new Vec3();
-        Vec3.transformQuat(rotatedOffset, offset, quat);
-        const newPosition = center.add(rotatedOffset);
-        
-        this.mainCamera.node.setPosition(newPosition);
-        this.mainCamera.node.setRotation(quat);
+    // 绕Y轴旋转
+    this.rotateAround(center, new Vec3(0, 1, 0), deltaX * sensitivity);
+    // 绕相机左右方向向量旋转
+    const forward = cameraNode.forward.clone();
+    const right = cameraNode.right.clone();
+    this.rotateAround(center, right, deltaY * sensitivity);
+}
+
+rotateAround(center: Vec3, axis: Vec3, angle: number, isLimit: boolean = false) {
+    const cameraNode = this.mainCamera.node;
+    const pos = cameraNode.getPosition().clone();
+    const dir = Vec3.subtract(new Vec3(), pos, center);
+    const rot = Quat.fromAxisAngle(new Quat(), axis, angle);
+
+    Vec3.transformQuat(dir, dir, rot);
+    const newPos = Vec3.add(new Vec3(), center, dir);
+
+    const currentRot = cameraNode.getRotation().clone();
+    Quat.multiply(currentRot, rot, currentRot);
+
+    if (isLimit) {
+        const euler = new Vec3();
+        Quat.toEuler(euler, currentRot);
+        if (euler.x < -90 || euler.x > 90) return;
     }
+
+    cameraNode.setPosition(newPos);
+    cameraNode.setRotation(currentRot);
+}
+
 
     moveCameraAroundCenter(direction: Vec3) {
         if (!this.mainCamera) return;

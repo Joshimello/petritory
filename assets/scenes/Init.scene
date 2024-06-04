@@ -58,7 +58,7 @@
     },
     "autoReleaseAssets": false,
     "_globals": {
-      "__id__": 17
+      "__id__": 18
     },
     "_id": "58211d11-7f26-4ee7-8f70-6cbe5c536530"
   },
@@ -268,13 +268,13 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 14
-      },
-      {
         "__id__": 15
       },
       {
         "__id__": 16
+      },
+      {
+        "__id__": 17
       }
     ],
     "_prefab": null,
@@ -366,7 +366,7 @@
     "_priority": 1073741824,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 807.0243902439024,
+    "_orthoHeight": 638.7644787644788,
     "_near": 1,
     "_far": 2000,
     "_color": {
@@ -416,7 +416,7 @@
         "__id__": 12
       },
       {
-        "__id__": 13
+        "__id__": 14
       }
     ],
     "_prefab": null,
@@ -493,10 +493,22 @@
     "_playbackRate": 1,
     "_loop": false,
     "_fullScreenOnAwake": true,
-    "_stayOnBottom": false,
+    "_stayOnBottom": true,
     "_keepAspectRatio": false,
-    "videoPlayerEvent": [],
+    "videoPlayerEvent": [
+      {
+        "__id__": 13
+      }
+    ],
     "_id": "a9rPY5xWdDO5hv1IOIDZxz"
+  },
+  {
+    "__type__": "cc.ClickEvent",
+    "target": null,
+    "component": "",
+    "_componentId": "",
+    "handler": "",
+    "customEventData": ""
   },
   {
     "__type__": "5f7c3cwAnhDfYpt6/hhysMb",
@@ -584,28 +596,28 @@
   {
     "__type__": "cc.SceneGlobals",
     "ambient": {
-      "__id__": 18
-    },
-    "shadows": {
       "__id__": 19
     },
-    "_skybox": {
+    "shadows": {
       "__id__": 20
     },
-    "fog": {
+    "_skybox": {
       "__id__": 21
     },
-    "octree": {
+    "fog": {
       "__id__": 22
     },
-    "skin": {
+    "octree": {
       "__id__": 23
     },
-    "lightProbeInfo": {
+    "skin": {
       "__id__": 24
     },
-    "postSettings": {
+    "lightProbeInfo": {
       "__id__": 25
+    },
+    "postSettings": {
+      "__id__": 26
     },
     "bakedWithStationaryMainLight": false,
     "bakedWithHighpLightmap": false

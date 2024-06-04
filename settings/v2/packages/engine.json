@@ -1,3 +1,7 @@
 {
-  "__version__": "1.0.9"
+  "__version__": "1.0.9",
+  "macroConfig": {
+    "ENABLE_TRANSPARENT_CANVAS": false,
+    "ENABLE_WEBGL_ANTIALIAS": true
+  }
 }
