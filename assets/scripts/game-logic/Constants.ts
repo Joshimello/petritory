@@ -66,6 +66,7 @@ export enum DIRECTION {
     RIGHT,
 }
 export const DIR_MAP: string[] = ["↑", "↓", "←", "→"];
+export const HOUSE_MAPPING: string[] = ["a", "b", "c", "d"];
 export const BACKTRACK_DIR: DIRECTION[] = [DIRECTION.DOWN, DIRECTION.UP, DIRECTION.RIGHT, DIRECTION.LEFT];
 export enum GameMode {
     NONE = -1,

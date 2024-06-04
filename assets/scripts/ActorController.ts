@@ -1,17 +1,9 @@
 import { _decorator, Component, instantiate, Node, Prefab } from "cc";
 import { Auth } from "./Auth";
-import { State } from "./State";
-import { StateMachine } from "./StateMachine";
+import { State } from "./game-logic/State";
+import { BoxContent } from "./game-logic/Constants";
+import { GameManager } from "./game-logic/GameManager";
 const { ccclass, property } = _decorator;
-
-type BoxContent = {
-    p: number; //player
-    f: number; //footprint
-    h: number; //house
-};
-
-//state is an array of 16 elements, each element is an BoxContent object
-type state = BoxContent[][];
 
 const posTable = [-3.75, -1.25, 1.25, 3.75];
 
@@ -35,7 +27,7 @@ export class ActorController extends Component {
     private playerBId: number = 1;
     private playerId: number = 0;
     private tileList: Node[] = [];
-    private curState: state = [];
+    private boardState: BoxContent[][] = [];
 
     // database
     private db: any = firebase.database();
@@ -44,7 +36,7 @@ export class ActorController extends Component {
     onLoad(): void {
         if (!this.offline)
             this.gameRef.on("value", (snapshot: any) => {
-                this.curState = snapshot.val().board;
+                this.boardState = snapshot.val().board;
             });
     }
 
@@ -60,12 +52,12 @@ export class ActorController extends Component {
     }
 
     update(deltaTime: number) {
-        if (this.offline) this.curState = this.state.state;
+        if (this.offline) this.boardState = this.state.board;
         for (let j = 0; j < 4; j++) {
             // console.log(JSON.stringify(this.state[i])+" "+ i); // stringify是將物件轉成字串，可以印在同一行，+i 是為了不要讓一樣的兩行被省
             for (let i = 0; i < 4; i++) {
                 // set player position
-                switch (this.curState[i][j].p) {
+                switch (this.boardState[i][j].player) {
                     case this.playerAId:
                         this.playerA.setPosition(posTable[i], 1, posTable[j]);
                         break;
@@ -77,7 +69,7 @@ export class ActorController extends Component {
                 }
 
                 let tilePos = i + j * 4;
-                switch (this.curState[i][j].f) {
+                switch (this.boardState[i][j].footprint) {
                     case this.playerAId:
                         this.tileList[tilePos].getChildByName("FootprintA").active = true;
                         this.tileList[tilePos].getChildByName("FootprintB").active = false;
@@ -91,7 +83,7 @@ export class ActorController extends Component {
                         this.tileList[tilePos].getChildByName("FootprintB").active = false;
                         break;
                 }
-                switch (this.curState[i][j].h) {
+                switch (this.boardState[i][j].house) {
                     case this.playerAId:
                         this.tileList[tilePos].getChildByName("HouseA").active = true;
                         this.tileList[tilePos].getChildByName("HouseB").active = false;
