@@ -1,4 +1,5 @@
 import { _decorator, Component, input, Input, EventKeyboard, KeyCode, Node, game } from "cc";
+import { ActorController } from "./ActorController";
 const { ccclass, property } = _decorator;
 
 type BoxContent = {
@@ -12,6 +13,10 @@ type state = BoxContent[][];
 
 @ccclass("StateMachine")
 export class StateMachine extends Component {
+
+    @property(ActorController)
+    actorCtrl: ActorController = null!;
+
     private gameState: any;
     private boardState: state = [];
     private isStarted: boolean = false; // both players are ready
@@ -69,7 +74,6 @@ export class StateMachine extends Component {
 
         // listen to key down event
         input.on(Input.EventType.KEY_DOWN, this.onKeyDown, this);
-        input.on(Input.EventType.KEY_DOWN, this.chooseAction, this);
 
         // listen to game state change
         this.gameRef.on("value", (snapshot: any) => {

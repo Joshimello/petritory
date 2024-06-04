@@ -18,7 +18,10 @@ export class GameManager extends Component {
     private dirChosen: DIRECTION = -1;
     private houseChosen: number = -1;
 
-    onLoad(): void {}
+    onLoad(): void {
+        // listen to game state change
+
+    }
 
     async start() {
         this.mode = await this.requestGameMode();
@@ -78,6 +81,8 @@ export class GameManager extends Component {
                 console.log("Player ", game.player, " wins");
                 break;  
             }
+            // house building
+
             // switch player
             // AI's turn
             game.switchPlayer();

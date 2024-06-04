@@ -30,13 +30,23 @@ export class State {
     public legalMoves: DIRECTION[];
     public lastMove: DIRECTION = DIRECTION.NONE;
 
+    // database
+    private db: any = firebase.database();
+    private boardRef: any = this.db.ref("game/board");
+    private piecePosRef: any = this.db.ref("game/pawnPosition");
+
     constructor(board?: BoxContent[][], player?: PlayerType) {
         if (board) {
             this.board = board;
+        } else {
+            this.board = BOARD_INIT
         }
         if (player) {
             this.player = player;
+        } else {
+            this.player = PlayerType.CAT;
         }
+        this.boardRef.set(this.board);
     }
 
     getLegalMoves(): void {
@@ -121,6 +131,10 @@ export class State {
             this.footprint[this.player] -= 1;
         }
         this.printState();
+        // database update
+        this.boardRef.set(this.board);
+        this.piecePosRef.set(this.piecePos);
+
         // check if the player wins
         this.checkGameEnd();
     }
