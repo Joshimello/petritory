@@ -45,7 +45,7 @@ export class CameraController extends Component {
             this.isDragging = true;
         }
         this.lastMousePos.set(event.getLocationX(), event.getLocationY(), 0);
-        console.log('onMouseDown');
+        //console.log('onMouseDown');
     }
 
     onMouseMove(event: EventMouse) {
@@ -53,10 +53,10 @@ export class CameraController extends Component {
         const deltaY = event.getDeltaY();
 
         if (this.isAltPressed && this.isDragging) {
-            console.log(`Alt + Left Mouse Drag - deltaX: ${deltaX}, deltaY: ${deltaY}`);
+            //console.log(`Alt + Left Mouse Drag - deltaX: ${deltaX}, deltaY: ${deltaY}`);
             this.rotateCameraAroundCenter(deltaX, deltaY);
         } else if (this.isRightMousePressed) {
-            console.log(`Right Mouse Drag - deltaX: ${deltaX}, deltaY: ${deltaY}`);
+            //console.log(`Right Mouse Drag - deltaX: ${deltaX}, deltaY: ${deltaY}`);
             this.rotateCamera(deltaX, deltaY);
         }
 
@@ -70,7 +70,7 @@ export class CameraController extends Component {
         if (event.getButton() === EventMouse.BUTTON_LEFT) {
             this.isDragging = false;
         }
-        console.log('onMouseUp');
+        //console.log('onMouseUp');
     }
 
     onMouseWheel(event: EventMouse) {
