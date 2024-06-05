@@ -9,10 +9,12 @@ const posTable = [-3.75, -1.25, 1.25, 3.75];
 
 @ccclass("ActorController")
 export class ActorController extends Component {
+    @property(GameManager)
+    gameMgr: GameManager = null!;
     @property(State)
     state: State = null!;
-    @property()
-    offline: boolean = true;
+    @property(Auth)
+    auth?: Auth = null!;
     // char nodes
     @property(Node)
     plane: Node = null!;
@@ -30,14 +32,19 @@ export class ActorController extends Component {
     private boardState: BoxContent[][] = [];
 
     // database
-    private db: any = firebase.database();
-    private gameRef: any = this.db.ref("game");
+    private db: any;
+    private gameRef: any;
 
     onLoad(): void {
-        if (!this.offline)
+        // listen to game state change (online)
+        if (!this.gameMgr.Offline) {
+            this.db = firebase.database();
+            const roomPath = "rooms/" + this.auth.getRoomRef();
+            this.gameRef = this.db.ref(roomPath + "/game");
             this.gameRef.on("value", (snapshot: any) => {
                 this.boardState = snapshot.val().board;
             });
+        }
     }
 
     start() {
@@ -52,7 +59,7 @@ export class ActorController extends Component {
     }
 
     update(deltaTime: number) {
-        if (this.offline) this.boardState = this.state.board;
+        if (this.gameMgr.Offline) this.boardState = this.state.board;
         for (let j = 0; j < 4; j++) {
             // console.log(JSON.stringify(this.state[i])+" "+ i); // stringify是將物件轉成字串，可以印在同一行，+i 是為了不要讓一樣的兩行被省
             for (let i = 0; i < 4; i++) {

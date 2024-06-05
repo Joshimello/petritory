@@ -1,51 +1,72 @@
 import { _decorator, Component, find, Node } from "cc";
-import { State } from "./State";
+import { GameManager } from "./game-logic/GameManager";
 const { ccclass, property } = _decorator;
 
 @ccclass("Auth")
 export class Auth extends Component {
-    private isGameReady: any;
-    private playerId: number;
-    private activePlayers: number = 0;
+    @property(GameManager)
+    gameMgr: GameManager = null!;
 
-    // database
+    private roomRef: string = "test";
+    private isReady: boolean = false;
+    private isFull: boolean = false;
+    private playerId: number;
+    private playersNum: number = 0;
+
+    // database (using 'test' room)
     private db: any = firebase.database();
-    private activePlayersRef: any = this.db.ref("activePlayers/");
-    private playersRef: any = this.db.ref("players/");
-    private gameReadyRef: any = this.db.ref("game/isReady");
+    // private activePlayersRef: any = this.db.ref("activePlayers/");
+    private roomPlayersRef: any = this.db.ref("rooms/test/players");
+    private isReadyRef: any = this.db.ref("rooms/test/isReady");
+    private isFullRef: any = this.db.ref("rooms/test/isFull");
+    private isPlayingRef: any = this.db.ref("rooms/test/isPlaying");
 
     onLoad(): void {
         // database listeners
-        this.gameReadyRef.on("value", (snapshot: any) => {
-            this.isGameReady = snapshot.val();
-            console.log((this.isGameReady ? "Game ready." : "Waiting for another player to join."));
+        this.isReadyRef.on("value", (snapshot: any) => {
+            this.isReady = snapshot.val();
+            console.log(this.isReady ? "Game ready." : "Waiting for another player to join.");
+            
+            this.isPlayingRef.set(this.isReady);
+            if (this.isReady) {
+                this.gameMgr.setRoomPath("rooms/" + this.roomRef);
+
+                this.gameMgr.runGame(this.playerId);
+            }
+            else if (this.gameMgr.checkStarted()) {
+                this.gameMgr.terminate();
+                this.isFullRef.set(false);
+                this.isPlayingRef.set(false);
+            }
         });
 
-        this.playersRef.on("value", (snapshot: any) => {
+        this.roomPlayersRef.on("value", (snapshot: any) => {
             const players = snapshot.val();
-            this.activePlayers = Object.keys(players).length - 1; // exclude dummy
-            this.activePlayersRef.set(this.activePlayers);
+            this.playersNum = Object.keys(players).length - 1;     // exclude dummy
+            // this.activePlayersRef.set(this.activePlayers);
 
             // players left
-            this.isGameReady = this.activePlayers == 2 ? true : false;
-            this.gameReadyRef.set(this.isGameReady);
+            this.isReady = this.playersNum == 2 ? true : false;
+            // for ready action implementation
+            this.isReadyRef.set(this.isReady);
+            this.isFullRef.set(this.isReady);
         });
 
         // login
         firebase.auth().onAuthStateChanged(async (user: any) => {
             if (user) {
                 // check if room is full (limit to 2 players)
-                await this.activePlayersRef.once("value", (snapshot: any) => {
-                    this.activePlayers = snapshot.val();
+                await this.isFullRef.once("value", (snapshot: any) => {
+                    this.isFull = snapshot.val();
                 });
 
-                const playerRef = this.db.ref("players/" + user.uid);
-                if (this.activePlayers < 2) {
-                    this.playerId = this.activePlayers;
+                const playerRef = this.db.ref("rooms/test/players/" + user.uid);
+                if (!this.isFull) {
+                    this.playerId = this.playersNum;
                     console.log(`Player${this.playerId} has signed in.`);
                     playerRef.set({
-                        name: "Player" + this.activePlayers,
-                        id: this.activePlayers,
+                        name: "Player" + this.playersNum,
+                        id: this.playersNum,
                     });
                 } else console.log("Room is full.");
 
@@ -64,6 +85,9 @@ export class Auth extends Component {
             });
     }
 
+    getRoomRef(): string {
+        return this.roomRef;
+    }
     getPlayerId(): number {
         return this.playerId;
     }
