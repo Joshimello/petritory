@@ -78,6 +78,9 @@ export class State extends Component {
             this.houseRef.on("value", (snapshot: any) => {
                 this.house = snapshot.val();
             });
+            this.playerTurnRef.on("value", (snapshot: any) => {
+                this.player = snapshot.val();
+            });
         }
     }
 
