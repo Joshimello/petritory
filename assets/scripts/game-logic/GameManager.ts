@@ -1,4 +1,4 @@
-import { _decorator, Component, EventKeyboard, Input, input, KeyCode } from "cc";
+import { _decorator, Component, EventKeyboard, Input, input, KeyCode, Prefab, Node, Animation, geometry } from "cc";
 import { State } from "./State";
 import { DIR_MAP, DIRECTION, GameMode, GameState, HOUSE_MAPPING, PlayerType, Point } from "./Constants";
 import { RandomPlayer } from "./ai/RandomPlayer";
@@ -12,6 +12,12 @@ export class GameManager extends Component {
     DebugMode: boolean = false;
     @property(State)
     game: State = null!;
+    @property(Node)
+    playerA: Node = null!;
+    @property(Node)
+    playerB: Node = null!;
+    @property(Node)
+    canvas: Node = null!;
 
     private player: PlayerType = PlayerType.NONE;
     private mode: GameMode = GameMode.NONE;
@@ -29,14 +35,25 @@ export class GameManager extends Component {
     }
     async start() {
         if (this.Offline) {
-            this.mode = await this.requestGameMode();
-            this.runGame();
+            // this.mode = await this.requestGameMode();
+            // this.runGame();
         } else {
             this.mode = GameMode.PVP;
         }
     }
 
+    PVPButtonClick() {
+        this.mode = GameMode.PVP;
+        this.runGame();
+    }
+
+    PVEButtonClick() {
+        this.mode = GameMode.PVE;
+        this.runGame();
+    }
+
     runGame(player?: PlayerType): void {
+
         console.log("Game started");
         this.isStarted = true;
 
@@ -45,20 +62,39 @@ export class GameManager extends Component {
             this.logDebug("Player chose ", player == PlayerType.CAT ? "CAT" : "DOG");
         }
 
+        this.canvas.getChildByName('Menu').getComponent(Animation).play('UI fade')
+        setTimeout(() => {
+            this.canvas.getChildByName('Menu').destroy();
+        }, 500)
+
         this.logDebug("Game mode: ", this.mode);
         switch (this.mode) {
             case GameMode.PVE:
-                this.versusAI();
+                setTimeout(() => {
+                    this.canvas.getChildByName('3D Camera').getComponent(Animation).play('Camera1')
+                }, 500)
+                
+                // this.versusAI();
                 break;
             case GameMode.PVP:
+                setTimeout(() => {
+                    this.canvas.getChildByName('3D Camera').getComponent(Animation).play('Camera2')
+                }, 500)
+
                 this.versusPlayer();
                 break;
         }
     }
     // game mode
-    async versusAI() {
-        const playerChosen = await this.requestPlayerSide();
+    async versusAI(playerChosen: PlayerType = PlayerType.NONE) {
+        if (playerChosen == PlayerType.NONE) {
+            playerChosen = await this.requestPlayerSide();
+        }
         console.log("Player chose ", playerChosen == PlayerType.CAT ? "CAT" : "DOG");
+
+        setTimeout(() => {
+            this.canvas.getChildByName('3D Camera').getComponent(Animation).play('Camera3')
+        }, 500)
 
         const ai = new RandomPlayer();
         ai.player = 1 - playerChosen;
@@ -253,6 +289,7 @@ export class GameManager extends Component {
                 // setting by state.checkHouse()
                 console.log("Invalid house choice");
             } else {
+                
                 return houseChosen;
             }
         }

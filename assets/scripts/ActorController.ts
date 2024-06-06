@@ -1,4 +1,4 @@
-import { _decorator, Component, instantiate, Node, Prefab } from "cc";
+import { _decorator, Component, instantiate, math, Node, Prefab, SkeletalAnimation } from "cc";
 import { Auth } from "./Auth";
 import { State } from "./game-logic/State";
 import { BoxContent } from "./game-logic/Constants";
@@ -6,6 +6,15 @@ import { GameManager } from "./game-logic/GameManager";
 const { ccclass, property } = _decorator;
 
 const posTable = [-3.75, -1.25, 1.25, 3.75];
+const easeFactor = 0.1;
+
+function lerp(start, end, t) {
+    return start + t * (end - start);
+}
+
+function ease(t, ease) {
+    return -ease * t * t + (1 + ease) * t;
+}
 
 @ccclass("ActorController")
 export class ActorController extends Component {
@@ -30,6 +39,8 @@ export class ActorController extends Component {
     private playerId: number = 0;
     private tileList: Node[] = [];
     private boardState: BoxContent[][] = [];
+
+    private isArrive: boolean = false;
 
     // database
     private db: any;
@@ -63,13 +74,30 @@ export class ActorController extends Component {
         for (let j = 0; j < 4; j++) {
             // console.log(JSON.stringify(this.state[i])+" "+ i); // stringify是將物件轉成字串，可以印在同一行，+i 是為了不要讓一樣的兩行被省
             for (let i = 0; i < 4; i++) {
+                let targetX = posTable[i];
+                let targetZ = posTable[j];
+
                 // set player position
                 switch (this.boardState[i][j].player) {
                     case this.playerAId:
-                        this.playerA.setPosition(posTable[i], 1, posTable[j]);
+                        const currentPosA = this.playerA.position;
+                        const newX_A = lerp(currentPosA.x, targetX, easeFactor);
+                        const newZ_A = lerp(currentPosA.z, targetZ, easeFactor);
+                        this.playerA.setPosition(newX_A, 1, newZ_A);
+                        this.playerA.lookAt(this.playerB.position);
+
+                        // this.playerA.getChildByName('Atsuko').getComponent(SkeletalAnimation).play('Cafe_Walk');
+                        // set player rotation base on walking
+
                         break;
                     case this.playerBId:
-                        this.playerB.setPosition(posTable[i], 1, posTable[j]);
+                        const currentPosB = this.playerB.position;
+                        const newX_B = lerp(currentPosB.x, targetX, easeFactor);
+                        const newZ_B = lerp(currentPosB.z, targetZ, easeFactor);
+                        this.playerB.setPosition(newX_B, 1, newZ_B);
+                        this.playerB.lookAt(this.playerA.position);
+
+                        
                         break;
                     default:
                         break;

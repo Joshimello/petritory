@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "700702a7-8ad6-4ea3-9666-53baa6feb815",
+  "files": [],
+  "subMetas": {
+    "2f6d1": {
+      "importer": "gltf-mesh",
+      "uuid": "700702a7-8ad6-4ea3-9666-53baa6feb815@2f6d1",
+      "displayName": "",
+      "id": "2f6d1",
+      "name": "Cube.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 308
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b4e6b": {
+      "importer": "gltf-material",
+      "uuid": "700702a7-8ad6-4ea3-9666-53baa6feb815@b4e6b",
+      "displayName": "",
+      "id": "b4e6b",
+      "name": "Material.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "343f0": {
+      "importer": "gltf-scene",
+      "uuid": "700702a7-8ad6-4ea3-9666-53baa6feb815@343f0",
+      "displayName": "",
+      "id": "343f0",
+      "name": "frame.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "700702a7-8ad6-4ea3-9666-53baa6feb815@2f6d1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "700702a7-8ad6-4ea3-9666-53baa6feb815@b4e6b"
+      ],
+      "scenes": [
+        "700702a7-8ad6-4ea3-9666-53baa6feb815@343f0"
+      ]
+    }
+  }
+}
