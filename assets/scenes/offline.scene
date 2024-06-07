@@ -864,7 +864,7 @@
     "node": {
       "__id__": 22
     },
-    "_enabled": true,
+    "_enabled": false,
     "__prefab": null,
     "_material": null,
     "_isTrigger": false,
@@ -1094,7 +1094,7 @@
     "node": {
       "__id__": 20
     },
-    "_enabled": true,
+    "_enabled": false,
     "__prefab": null,
     "_material": null,
     "_isTrigger": false,

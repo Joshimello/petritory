@@ -10,8 +10,6 @@ export class ray extends Component {
     @property(Node)
     gameManager: Node = null!;
 
-    selected: boolean = false;
-
     start() {
 
         this.node.on(Node.EventType.MOUSE_DOWN, this.onMouseMove, this, true);
@@ -33,21 +31,16 @@ export class ray extends Component {
             const distance = raycastClosestResult.distance;       
             // console.log('hitPoint:', hitPoint);
 
-            if (collider.node.name == 'PlayerA' && !this.selected) {
-                collider.node.getChildByName('Atsuko')?.getComponent(SkeletalAnimation).play('Cafe_Reaction');
-                this.gameManager.getComponent(GameManager).versusAI(PlayerType.CAT);
-                this.selected = true;
-                setTimeout(() => {
-                    collider.node.getChildByName('Atsuko')?.getComponent(SkeletalAnimation).crossFade('Cafe_Idle');
-                }, 2000);
+            if (collider.node.name == 'PlayerA') {
+                this.gameManager.getComponent(GameManager).selectSide(PlayerType.CAT);
             }
-            else if (collider.node.name == 'PlayerB' && !this.selected) {
-                collider.node.getChildByName('Azusa')?.getComponent(SkeletalAnimation).play('Cafe_Reaction');
-                this.gameManager.getComponent(GameManager).versusAI(PlayerType.DOG);
-                this.selected = true;
-                setTimeout(() => {
-                    collider.node.getChildByName('Azusa')?.getComponent(SkeletalAnimation).crossFade('Cafe_Idle');
-                }, 2000);
+            else if (collider.node.name == 'PlayerB') {
+                this.gameManager.getComponent(GameManager).selectSide(PlayerType.DOG);
+            }
+            else if (collider.node.name == 'TileBody') {
+                const [x, y] = collider.node.parent.name.split('_')[1].split(':').map(Number);
+                // console.log('x:', x, 'y:', y);
+                this.gameManager.getComponent(GameManager).selectPos(x, y);
             }
         }
     }
