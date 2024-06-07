@@ -229,7 +229,7 @@
     },
     "_depth": 1,
     "_stencil": 0,
-    "_clearFlags": 14,
+    "_clearFlags": 6,
     "_rect": {
       "__type__": "cc.Rect",
       "x": 0,
@@ -241,7 +241,7 @@
     "_shutter": 7,
     "_iso": 0,
     "_screenScale": 1,
-    "_visibility": 1822425087,
+    "_visibility": 1083179008,
     "_targetTexture": null,
     "_postProcess": null,
     "_usePostProcess": false,
@@ -366,7 +366,7 @@
     "_priority": 1073741824,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 638.7644787644788,
+    "_orthoHeight": 831.356783919598,
     "_near": 1,
     "_far": 2000,
     "_color": {
@@ -493,7 +493,7 @@
     "_playbackRate": 1,
     "_loop": false,
     "_fullScreenOnAwake": true,
-    "_stayOnBottom": true,
+    "_stayOnBottom": false,
     "_keepAspectRatio": false,
     "videoPlayerEvent": [
       {
