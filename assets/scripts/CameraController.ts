@@ -17,6 +17,7 @@ export class CameraController extends Component {
 
     onEnable() {
         // 注册鼠标事件
+        console.log('CameraController enabled');
         input.on(Input.EventType.MOUSE_DOWN, this.onMouseDown, this);
         input.on(Input.EventType.MOUSE_MOVE, this.onMouseMove, this);
         input.on(Input.EventType.MOUSE_UP, this.onMouseUp, this);
@@ -28,6 +29,7 @@ export class CameraController extends Component {
 
     onDisable() {
         // 注销鼠标事件
+        console.log('CameraController disabled');
         input.off(Input.EventType.MOUSE_DOWN, this.onMouseDown, this);
         input.off(Input.EventType.MOUSE_MOVE, this.onMouseMove, this);
         input.off(Input.EventType.MOUSE_UP, this.onMouseUp, this);
@@ -38,6 +40,7 @@ export class CameraController extends Component {
     }
 
     onMouseDown(event: EventMouse) {
+        console.log('onMouseDown');
         if (event.getButton() === EventMouse.BUTTON_RIGHT) {
             this.isRightMousePressed = true;
         }
@@ -45,7 +48,6 @@ export class CameraController extends Component {
             this.isDragging = true;
         }
         this.lastMousePos.set(event.getLocationX(), event.getLocationY(), 0);
-        //console.log('onMouseDown');
     }
 
     onMouseMove(event: EventMouse) {
@@ -53,10 +55,10 @@ export class CameraController extends Component {
         const deltaY = event.getDeltaY();
 
         if (this.isAltPressed && this.isDragging) {
-            //console.log(`Alt + Left Mouse Drag - deltaX: ${deltaX}, deltaY: ${deltaY}`);
+            console.log(`Alt + Left Mouse Drag - deltaX: ${deltaX}, deltaY: ${deltaY}`);
             this.rotateCameraAroundCenter(deltaX, deltaY);
         } else if (this.isRightMousePressed) {
-            //console.log(`Right Mouse Drag - deltaX: ${deltaX}, deltaY: ${deltaY}`);
+            console.log(`Right Mouse Drag - deltaX: ${deltaX}, deltaY: ${deltaY}`);
             this.rotateCamera(deltaX, deltaY);
         }
 
@@ -64,13 +66,13 @@ export class CameraController extends Component {
     }
 
     onMouseUp(event: EventMouse) {
+        console.log('onMouseUp');
         if (event.getButton() === EventMouse.BUTTON_RIGHT) {
             this.isRightMousePressed = false;
         }
         if (event.getButton() === EventMouse.BUTTON_LEFT) {
             this.isDragging = false;
         }
-        //console.log('onMouseUp');
     }
 
     onMouseWheel(event: EventMouse) {
@@ -101,6 +103,7 @@ export class CameraController extends Component {
         switch (event.keyCode) {
             case KeyCode.KEY_W:
                 this.movement.z = -1;
+                console.log('W key pressed');
                 break;
             case KeyCode.KEY_S:
                 this.movement.z = 1;
@@ -120,6 +123,7 @@ export class CameraController extends Component {
             case KeyCode.ALT_LEFT:
             case KeyCode.ALT_RIGHT:
                 this.isAltPressed = true;
+                console.log('Alt key pressed');
                 break;
         }
     }
@@ -169,43 +173,41 @@ export class CameraController extends Component {
     }
 
     rotateCameraAroundCenter(deltaX: number, deltaY: number) {
-    if (!this.mainCamera) return;
+        if (!this.mainCamera) return;
 
-    const cameraNode = this.mainCamera.node;
-    const center = new Vec3(0, 0, 0);  // 假设棋盘中心点为世界坐标系的原点
+        const cameraNode = this.mainCamera.node;
+        const center = new Vec3(0, 0, 0);  // 假设棋盘中心点为世界坐标系的原点
 
-    const sensitivity = 0.005; // 调整灵敏度
+        const sensitivity = 0.005; // 调整灵敏度
 
-    // 绕Y轴旋转
-    this.rotateAround(center, new Vec3(0, 1, 0), deltaX * sensitivity);
-    // 绕相机左右方向向量旋转
-    const forward = cameraNode.forward.clone();
-    const right = cameraNode.right.clone();
-    this.rotateAround(center, right, deltaY * sensitivity);
-}
-
-rotateAround(center: Vec3, axis: Vec3, angle: number, isLimit: boolean = false) {
-    const cameraNode = this.mainCamera.node;
-    const pos = cameraNode.getPosition().clone();
-    const dir = Vec3.subtract(new Vec3(), pos, center);
-    const rot = Quat.fromAxisAngle(new Quat(), axis, angle);
-
-    Vec3.transformQuat(dir, dir, rot);
-    const newPos = Vec3.add(new Vec3(), center, dir);
-
-    const currentRot = cameraNode.getRotation().clone();
-    Quat.multiply(currentRot, rot, currentRot);
-
-    if (isLimit) {
-        const euler = new Vec3();
-        Quat.toEuler(euler, currentRot);
-        if (euler.x < -90 || euler.x > 90) return;
+        // 绕Y轴旋转
+        this.rotateAround(center, new Vec3(0, 1, 0), deltaX * sensitivity);
+        // 绕相机左右方向向量旋转
+        const right = cameraNode.right.clone();
+        this.rotateAround(center, right, deltaY * sensitivity);
     }
 
-    cameraNode.setPosition(newPos);
-    cameraNode.setRotation(currentRot);
-}
+    rotateAround(center: Vec3, axis: Vec3, angle: number, isLimit: boolean = false) {
+        const cameraNode = this.mainCamera.node;
+        const pos = cameraNode.getPosition().clone();
+        const dir = Vec3.subtract(new Vec3(), pos, center);
+        const rot = Quat.fromAxisAngle(new Quat(), axis, angle);
 
+        Vec3.transformQuat(dir, dir, rot);
+        const newPos = Vec3.add(new Vec3(), center, dir);
+
+        const currentRot = cameraNode.getRotation().clone();
+        Quat.multiply(currentRot, rot, currentRot);
+
+        if (isLimit) {
+            const euler = new Vec3();
+            Quat.toEuler(euler, currentRot);
+            if (euler.x < -90 || euler.x > 90) return;
+        }
+
+        cameraNode.setPosition(newPos);
+        cameraNode.setRotation(currentRot);
+    }
 
     moveCameraAroundCenter(direction: Vec3) {
         if (!this.mainCamera) return;

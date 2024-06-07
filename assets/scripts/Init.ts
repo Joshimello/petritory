@@ -71,6 +71,9 @@ export default class Init extends Component {
         else if (this.node.name == "close button 3") {
             this.addClickEvent("Canvas/Sign Up/close button 3", this.ReturnToMenu);
         }
+        else if (this.node.name == "Replay button") {
+            this.addClickEvent("Canvas/Replay button", this.ReturnToLobby);
+        }
     }
 
     addClickEvent(buttonPath: string, handler: () => void) {
