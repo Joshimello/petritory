@@ -11,6 +11,8 @@ import {
     geometry,
     Button,
     Label,
+    SkeletalAnimation,
+    BoxCollider,
     find,
 } from "cc";
 import { State } from "./State";
@@ -261,18 +263,51 @@ export class GameManager extends Component {
             console.log("Invalid input");
         }
     }
+
+    selectedSide = PlayerType.NONE;
+    selectSide(side: PlayerType) {
+        this.selectedSide = side;
+    }
+
     async requestPlayerSide(): Promise<PlayerType> {
-        while (true) {
-            console.log("Choose your side: 1. CAT (Move First), 2. DOG");
-            const key = await this.requestKeyDown();
-            switch (key) {
-                case KeyCode.DIGIT_1:
-                    return PlayerType.CAT;
-                case KeyCode.DIGIT_2:
-                    return PlayerType.DOG;
-            }
-            console.log("Invalid input");
+        this.selectedSide = PlayerType.NONE;
+        this.playerA.getComponent(BoxCollider).enabled = true;
+        this.playerB.getComponent(BoxCollider).enabled = true;
+
+        while (this.selectedSide == PlayerType.NONE) {
+            await new Promise((resolve) => setTimeout(resolve, 100));
         }
+        const selectedSide = this.selectedSide;
+
+        this.playerA.getComponent(BoxCollider).enabled = false;
+        this.playerB.getComponent(BoxCollider).enabled = false;
+        
+        if (selectedSide == PlayerType.CAT) {
+            this.playerA.getComponentInChildren(SkeletalAnimation).play('Cafe_Reaction');
+            setTimeout(() => {
+                this.playerA.getComponentInChildren(SkeletalAnimation).crossFade('Cafe_Idle', 1000);
+            }, 2000);
+        }
+        else {
+            this.playerB.getComponentInChildren(SkeletalAnimation).play('Cafe_Reaction');
+            setTimeout(() => {
+                this.playerB.getComponentInChildren(SkeletalAnimation).crossFade('Cafe_Idle', 1000);
+            }, 2000);
+        }
+        
+        this.selectedSide = PlayerType.NONE;
+        return selectedSide;
+        // while (true) {
+        //     console.log("Choose your side: 1. CAT (Move First), 2. DOG");
+        //     const key = await this.requestKeyDown();
+        //     switch (key) {
+        //         case KeyCode.DIGIT_1:
+        //             return PlayerType.CAT;
+        //         case KeyCode.DIGIT_2:
+        //             return PlayerType.DOG;
+        //     }
+        //     console.log("Invalid input");
+        // }
     }
     async requestStep(actionTile: number[]): Promise<number> {
         while (true) {
@@ -294,59 +329,171 @@ export class GameManager extends Component {
             console.log("Invalid input");
         }
     }
+
+    selectedPos: [number, number] = [-1, -1];
+    selectPos(x: number, y: number) {
+        this.selectedPos = [x, y];
+    }
+
     async requestMove(legalMoves: DIRECTION[]): Promise<DIRECTION> {
-        let legalMovesStr = legalMoves.map((dir) => DIR_MAP[dir]).join(", ");
-        while (true) {
-            console.log("Legal moves: ", legalMovesStr);
-            const key = await this.requestKeyDown();
-            switch (key) {
-                case KeyCode.ARROW_UP:
-                    if (legalMoves.includes(DIRECTION.UP)) {
-                        return DIRECTION.UP;
-                    }
-                    break;
-                case KeyCode.ARROW_DOWN:
-                    if (legalMoves.includes(DIRECTION.DOWN)) {
-                        return DIRECTION.DOWN;
-                    }
-                    break;
-                case KeyCode.ARROW_LEFT:
-                    if (legalMoves.includes(DIRECTION.LEFT)) {
-                        return DIRECTION.LEFT;
-                    }
-                    break;
-                case KeyCode.ARROW_RIGHT:
-                    if (legalMoves.includes(DIRECTION.RIGHT)) {
-                        return DIRECTION.RIGHT;
-                    }
-                    break;
+
+        const playerPos = this.game.piecePos[this.game.player]
+        const enemyPos = this.game.piecePos[1 - this.game.player]
+
+        const enemyAbove = enemyPos.y == playerPos.y - 1;
+        const enemyBelow = enemyPos.y == playerPos.y + 1;
+        const enemyLeft = enemyPos.x == playerPos.x - 1;
+        const enemyRight = enemyPos.x == playerPos.x + 1;
+
+        let legalPos: Record<number, string> = {}
+
+        legalMoves.forEach((dir) => {
+            if (dir == DIRECTION.UP) {
+                legalPos[dir] = `${playerPos.x}:${playerPos.y-1 - (enemyAbove ? 1 : 0)}`;
+                find(`Plane/Tile_${playerPos.x}:${playerPos.y-1 - (enemyAbove ? 1 : 0)}`)
+                    .getChildByName('Highlight').active = true;
+                console.log(legalPos)
             }
-            console.log("Invalid input");
+            else if (dir == DIRECTION.DOWN) {
+                legalPos[dir] = `${playerPos.x}:${playerPos.y+1 + (enemyBelow ? 1 : 0)}`;
+                find(`Plane/Tile_${playerPos.x}:${playerPos.y+1 + (enemyBelow ? 1 : 0)}`)
+                    .getChildByName('Highlight').active = true;
+            }
+            else if (dir == DIRECTION.LEFT) {
+                legalPos[dir] = `${playerPos.x-1 - (enemyLeft ? 1 : 0)}:${playerPos.y}`;
+                find(`Plane/Tile_${playerPos.x-1 - (enemyLeft ? 1 : 0)}:${playerPos.y}`)
+                    .getChildByName('Highlight').active = true;
+            }
+            else if (dir == DIRECTION.RIGHT) {
+                legalPos[dir] = `${playerPos.x+1 + (enemyRight ? 1 : 0)}:${playerPos.y}`;
+                find(`Plane/Tile_${playerPos.x+1 + (enemyRight ? 1 : 0)}:${playerPos.y}`)
+                    .getChildByName('Highlight').active = true;
+            }
+        })
+
+        let legalMovesStr = legalMoves.map((dir) => DIR_MAP[dir]).join(", ");
+        let selectedMove: DIRECTION = DIRECTION.NONE;
+        this.selectedPos = [-1, -1];
+
+        while (true) {
+
+            await new Promise((resolve) => setTimeout(resolve, 100));
+            
+            if (this.selectedPos[0] != -1) {
+                if (Object.values(legalPos).includes(`${this.selectedPos[0]}:${this.selectedPos[1]}`)) {
+                    const idx = Object.values(legalPos).indexOf(`${this.selectedPos[0]}:${this.selectedPos[1]}`);
+                    selectedMove = parseInt(Object.keys(legalPos)[idx]);
+                }
+                else {
+                    this.selectedPos = [-1, -1];
+                }
+            }
+
+            // console.log("Legal moves: ", legalMovesStr);
+            // const key = await this.requestKeyDown();
+            // switch (key) {
+            //     case KeyCode.ARROW_UP:
+            //         if (legalMoves.includes(DIRECTION.UP)) {
+            //             selectedMove = DIRECTION.UP;
+            //         }
+            //         break;
+            //     case KeyCode.ARROW_DOWN:
+            //         if (legalMoves.includes(DIRECTION.DOWN)) {
+            //             selectedMove = DIRECTION.DOWN;
+            //         }
+            //         break;
+            //     case KeyCode.ARROW_LEFT:
+            //         if (legalMoves.includes(DIRECTION.LEFT)) {
+            //             selectedMove = DIRECTION.LEFT;
+            //         }
+            //         break;
+            //     case KeyCode.ARROW_RIGHT:
+            //         if (legalMoves.includes(DIRECTION.RIGHT)) {
+            //             selectedMove = DIRECTION.RIGHT;
+            //         }
+            //         break;
+            // }
+            if (selectedMove == DIRECTION.NONE) {
+                console.log("Invalid input");
+            }
+            else {
+                break
+            }            
         }
+
+        legalMoves.forEach((dir) => {
+            if (dir == DIRECTION.UP) {
+                find(`Plane/Tile_${playerPos.x}:${playerPos.y-1 - (enemyAbove ? 1 : 0)}`)
+                    .getChildByName('Highlight').active = false;
+            }
+            else if (dir == DIRECTION.DOWN) {
+                find(`Plane/Tile_${playerPos.x}:${playerPos.y+1 + (enemyBelow ? 1 : 0)}`)
+                    .getChildByName('Highlight').active = false;
+            }
+            else if (dir == DIRECTION.LEFT) {
+                find(`Plane/Tile_${playerPos.x-1 - (enemyLeft ? 1 : 0)}:${playerPos.y}`)
+                    .getChildByName('Highlight').active = false;
+            }
+            else if (dir == DIRECTION.RIGHT) {
+                find(`Plane/Tile_${playerPos.x+1 + (enemyRight ? 1 : 0)}:${playerPos.y}`)
+                    .getChildByName('Highlight').active = false;
+            }
+        })
+
+        this.selectedPos = [-1, -1];
+        return selectedMove;
+
     }
     async requestHouse(possibleHouse: Point[]): Promise<number> {
-        while (true) {
-            const key = await this.requestKeyDown();
-            let houseChosen: number = -1;
-            switch (key) {
-                case KeyCode.KEY_A:
-                    houseChosen = HOUSE_MAPPING.indexOf("a");
-                    break;
-                case KeyCode.KEY_B:
-                    houseChosen = HOUSE_MAPPING.indexOf("b");
-                    break;
-                case KeyCode.KEY_C:
-                    houseChosen = HOUSE_MAPPING.indexOf("c");
-                    break;
-                case KeyCode.KEY_D:
-                    houseChosen = HOUSE_MAPPING.indexOf("d");
-                    break;
-                default:
+        for (let i = 0; i < possibleHouse.length; i++) {
+            if (possibleHouse[i].x != -1) {
+                find(`Plane/Tile_${possibleHouse[i].x}:${possibleHouse[i].y}`).getChildByName('Highlight').active = true;
             }
+        }
+
+        while (true) {
+
+            let houseChosen: number = -1;
+
+            await new Promise((resolve) => setTimeout(resolve, 100));
+
+            if (this.selectPos[0] != -1) {
+                for (let i = 0; i < possibleHouse.length; i++) {
+                    if (possibleHouse[i].x == this.selectedPos[0] && possibleHouse[i].y == this.selectedPos[1]) {
+                        houseChosen = i;
+                        break;
+                    }
+                }
+                if (houseChosen == -1) {
+                    this.selectedPos = [-1, -1];
+                }
+            }
+
+            // const key = await this.requestKeyDown();
+            // switch (key) {
+            //     case KeyCode.KEY_A:
+            //         houseChosen = HOUSE_MAPPING.indexOf("a");
+            //         break;
+            //     case KeyCode.KEY_B:
+            //         houseChosen = HOUSE_MAPPING.indexOf("b");
+            //         break;
+            //     case KeyCode.KEY_C:
+            //         houseChosen = HOUSE_MAPPING.indexOf("c");
+            //         break;
+            //     case KeyCode.KEY_D:
+            //         houseChosen = HOUSE_MAPPING.indexOf("d");
+            //         break;
+            //     default:
+            // }
             if (houseChosen == -1 || possibleHouse[houseChosen].x == -1) {
                 // setting by state.checkHouse()
                 console.log("Invalid house choice");
             } else {
+                for (let i = 0; i < possibleHouse.length; i++) {
+                    if (possibleHouse[i].x != -1) {
+                        find(`Plane/Tile_${possibleHouse[i].x}:${possibleHouse[i].y}`).getChildByName('Highlight').active = false;
+                    }
+                }
                 return houseChosen;
             }
         }

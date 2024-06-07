@@ -55,6 +55,7 @@ export class ActorController extends Component {
         for (let j = 0; j < 4; j++) {
             for (let i = 0; i < 4; i++) {
                 let tile = instantiate(this.tile);
+                tile.name = `Tile_${i}:${j}`;
                 tile.setPosition(posTable[i], 0, posTable[j]);
                 this.plane.addChild(tile);
                 this.tileList.push(tile);
