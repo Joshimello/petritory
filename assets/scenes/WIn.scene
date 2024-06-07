@@ -1,7 +1,7 @@
 [
   {
     "__type__": "cc.SceneAsset",
-    "_name": "Win",
+    "_name": "WIn",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_native": "",
@@ -65,7 +65,7 @@
     "_globals": {
       "__id__": 103
     },
-    "_id": "3ef678b7-82cd-4130-8da6-bba419aa9707"
+    "_id": "ae831d7b-2c1b-4e1d-ae59-592b3488b2e0"
   },
   {
     "__type__": "cc.Node",

@@ -18,6 +18,6 @@ export class VideoController extends Component {
 
     onVideoCompleted() {
         // 跳轉到主菜單場景
-        director.loadScene('mainMenu');
+        director.loadScene('offline');
     }
 }
