@@ -94,7 +94,7 @@ export class Select extends Component {
         globalThis.selectedCharacterIndex1 = selectedCharacterIndex1;
         globalThis.selectedCharacterIndex2 = selectedCharacterIndex2;
 
-        director.loadScene('offline-001');
+        director.loadScene('offline');
         console.log("play button clicked");
     }
 }

@@ -233,13 +233,14 @@ export class GameManager extends Component {
                                 resolve();
                             } else if (gameStats.gameState == GameState.WIN) {
                                 this.gameEnd("Player", this.game.player);
-                                
+                                director.loadScene("Lose");
                                 resolve();
-                            }
+                            } 
                         });
                     });
                 }
             }
+            director.loadScene("Win");
         }
     }
     // request input
