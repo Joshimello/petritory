@@ -211,7 +211,7 @@
     "_priority": 3,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 831.356783919598,
+    "_orthoHeight": 388.3568075117371,
     "_near": 1,
     "_far": 2000,
     "_color": {
@@ -5319,6 +5319,14 @@
       },
       {
         "__uuid__": "75c45d28-c675-45a7-9565-0213351dcef3@7b3c4",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@4baaf",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "f78e6f48-1187-4707-9c81-dd13edb27b82@cf3ca",
         "__expectedType__": "cc.Prefab"
       }
     ],

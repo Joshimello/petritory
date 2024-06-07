@@ -12,6 +12,7 @@ import {
     Button,
     Label,
     find,
+    director,
 } from "cc";
 import { State } from "./State";
 import { DIR_MAP, DIRECTION, GameMode, GameState, HOUSE_MAPPING, PlayerType, Point } from "./Constants";
@@ -230,6 +231,7 @@ export class GameManager extends Component {
                                 resolve();
                             } else if (gameStats.gameState == GameState.WIN) {
                                 this.gameEnd("Player", this.game.player);
+                                
                                 resolve();
                             }
                         });
@@ -453,7 +455,7 @@ export class GameManager extends Component {
             console.log(`${winner} wins!`);
 
             this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `${winner} wins!`;
-
+            
             return true;
         }
         return false;
