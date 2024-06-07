@@ -1,4 +1,4 @@
-import { _decorator, Component, EventKeyboard, Input, input, KeyCode, Prefab, Node, Animation, geometry } from "cc";
+import { _decorator, Component, EventKeyboard, Input, input, KeyCode, Prefab, Node, Animation, geometry, Button, Label } from "cc";
 import { State } from "./State";
 import { DIR_MAP, DIRECTION, GameMode, GameState, HOUSE_MAPPING, PlayerType, Point } from "./Constants";
 import { RandomPlayer } from "./ai/RandomPlayer";
@@ -64,8 +64,9 @@ export class GameManager extends Component {
 
         this.canvas.getChildByName('Menu').getComponent(Animation).play('UI fade')
         setTimeout(() => {
-            this.canvas.getChildByName('Menu').destroy();
-        }, 500)
+            this.canvas.getChildByName('Menu').active = false;
+            this.canvas.getChildByName('GameUI').active = true;
+        }, 750)
 
         this.logDebug("Game mode: ", this.mode);
         switch (this.mode) {
@@ -73,6 +74,7 @@ export class GameManager extends Component {
                 setTimeout(() => {
                     this.canvas.getChildByName('3D Camera').getComponent(Animation).play('Camera1')
                 }, 500)
+                this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Select your side by clicking the character:`;
                 
                 // this.versusAI();
                 break;
@@ -294,9 +296,17 @@ export class GameManager extends Component {
             }
         }
     }
+
+    clickedButton: number = -1;
+    buttonClick(event: any, customEventData: string) {
+        this.clickedButton = parseInt(customEventData);
+    }
+
     // game progress
     async moveAction(player: string, ai?: RandomPlayer): Promise<void> {
         if (player == "AI") {
+
+            this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Player ${this.game.player == 0 ? 'Cat' : 'Dog'}'s turn`;
             // AI move
             let step = ai.getStep(this.game.actionTile[ai.player]);
             this.game.tileUpdate(ai.player, step);
@@ -307,10 +317,36 @@ export class GameManager extends Component {
                 this.game.makeMove(ai.getMove(this.game));
             }
         } else {
-            let step = await this.requestStep(this.game.actionTile[this.game.player]);
+            
+            this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Player ${this.game.player == 0 ? 'Cat' : 'Dog'}'s turn, choose a step count:`;
+            await new Promise((resolve) => setTimeout(resolve, 1000));
+
+            this.canvas.getChildByName('GameUI').getComponentsInChildren(Button).forEach((element, idx) => {
+                if (this.game.actionTile[this.game.player].includes(idx+1)) {
+                    element.interactable = true;
+                } else {
+                    element.interactable = false;
+                }
+            });
+
+            while (this.clickedButton == -1) {
+                await new Promise((resolve) => setTimeout(resolve, 100));
+            }
+
+            let step = this.clickedButton;
+
+            this.clickedButton = -1;
+
+            this.canvas.getChildByName('GameUI').getComponentsInChildren(Button).forEach((element, idx) => {
+                element.interactable = false;
+            });
+
+            // let step = await this.requestStep(this.game.actionTile[this.game.player]);
             this.game.tileUpdate(this.game.player, step);
 
             while (step--) {
+                this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Player ${this.game.player == 0 ? 'Cat' : 'Dog'}'s turn, ${step + 1} step left, choose a direction using arrow keys:`;
+
                 this.game.printState();
                 console.log(`You have ${step + 1} step left, please choose a direction using arrow keys:`);
 
@@ -322,6 +358,9 @@ export class GameManager extends Component {
         }
     }
     async houseAction(player: string, ai?: RandomPlayer): Promise<void> {
+
+        this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Player ${this.game.player == 0 ? 'Cat' : 'Dog'}'s turn, choose a house to build:`;
+
         const possibleHouse = this.game.checkHouse();
         let houseChosen: number;
         if (possibleHouse.length == 0) return;
@@ -339,6 +378,9 @@ export class GameManager extends Component {
         if (this.game.checkGameEnd() == GameState.WIN) {
             let winner: string = playerType == PlayerType.CAT ? "Cat" : "Dog";
             console.log(`${winner} wins!`);
+
+            this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `${winner} wins!`;
+
             return true;
         }
         return false;
