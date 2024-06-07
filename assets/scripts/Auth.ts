@@ -23,6 +23,20 @@ export class Auth extends Component {
     private isFullRef: any = this.db.ref("rooms/test/isFull");
     private isPlayingRef: any = this.db.ref("rooms/test/isPlaying");
 
+    onLoad(): void {
+        this.roomPlayersRef.on("value", (snapshot: any) => {
+            const players = snapshot.val();
+            this.playersNum = Object.keys(players).length - 1;     // exclude dummy
+            // this.activePlayersRef.set(this.activePlayers);
+
+            // players left
+            this.isReady = this.playersNum == 2 ? true : false;
+            // for ready action implementation
+            this.isReadyRef.set(this.isReady);
+            this.isFullRef.set(this.isReady);
+        });
+    }
+
     onEnable(): void {
         // database listeners
         this.isReadyRef.on("value", (snapshot: any) => {
@@ -40,18 +54,6 @@ export class Auth extends Component {
                 this.isFullRef.set(false);
                 this.isPlayingRef.set(false);
             }
-        });
-
-        this.roomPlayersRef.on("value", (snapshot: any) => {
-            const players = snapshot.val();
-            this.playersNum = Object.keys(players).length - 1;     // exclude dummy
-            // this.activePlayersRef.set(this.activePlayers);
-
-            // players left
-            this.isReady = this.playersNum == 2 ? true : false;
-            // for ready action implementation
-            this.isReadyRef.set(this.isReady);
-            this.isFullRef.set(this.isReady);
         });
 
         // login
