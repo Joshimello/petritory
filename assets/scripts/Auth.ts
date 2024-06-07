@@ -1,4 +1,4 @@
-import { _decorator, Component, find, Node } from "cc";
+import { _decorator, Component, find, Label, Node } from "cc";
 import { GameManager } from "./game-logic/GameManager";
 const { ccclass, property } = _decorator;
 
@@ -6,6 +6,8 @@ const { ccclass, property } = _decorator;
 export class Auth extends Component {
     @property(GameManager)
     gameMgr: GameManager = null!;
+    @property(Label)
+    loadText: Label = null!;
 
     private roomRef: string = "test";
     private isReady: boolean = false;
@@ -21,11 +23,11 @@ export class Auth extends Component {
     private isFullRef: any = this.db.ref("rooms/test/isFull");
     private isPlayingRef: any = this.db.ref("rooms/test/isPlaying");
 
-    onLoad(): void {
+    onEnable(): void {
         // database listeners
         this.isReadyRef.on("value", (snapshot: any) => {
             this.isReady = snapshot.val();
-            console.log(this.isReady ? "Game ready." : "Waiting for another player to join.");
+            this.loadText.string = this.isReady ? "Game Ready." : "Waiting for another player to join.";
             
             this.isPlayingRef.set(this.isReady);
             if (this.isReady) {

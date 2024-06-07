@@ -1,4 +1,4 @@
-import { _decorator, Component, game } from "cc";
+import { _decorator, Component, find, game, Prefab } from "cc";
 import {
     PlayerType,
     GameState,
@@ -26,8 +26,6 @@ export class State extends Component {
     // gameMgr: GameManager = null!;
     @property()
     Offline: boolean = false;
-    @property(Auth)
-    auth: Auth = null!;
 
     // game state
     public gameState: GameState = GameState.UNKNOWN;
@@ -56,32 +54,6 @@ export class State extends Component {
     private playerTurnRef: any;
 
     onLoad(): void {
-        // listen to game state change (online)
-        if (!this.Offline) {
-            this.databaseInit();
-
-            this.gameStateRef.on("value", (snapshot: any) => {
-                this.gameState = snapshot.val();
-            });
-            this.boardRef.on("value", (snapshot: any) => {
-                this.board = snapshot.val();
-            });
-            this.piecePosRef.on("value", (snapshot: any) => {
-                this.piecePos = snapshot.val();
-            });
-            this.actionTileRef.on("value", (snapshot: any) => {
-                this.actionTile = snapshot.val();
-            });
-            this.footprintRef.on("value", (snapshot: any) => {
-                this.footprint = snapshot.val();
-            });
-            this.houseRef.on("value", (snapshot: any) => {
-                this.house = snapshot.val();
-            });
-            this.playerTurnRef.on("value", (snapshot: any) => {
-                this.player = snapshot.val();
-            });
-        }
     }
 
     getLegalMoves(): void {
@@ -304,8 +276,11 @@ export class State extends Component {
 
     // database
     databaseInit(): void {
+        this.Offline = false;
+        const auth = find("Auth").getComponent(Auth);
+
         this.db = firebase.database();
-        const room = this.auth.getRoomRef();
+        const room = auth.getRoomRef();
         const roomPath = "rooms/" + room + "/game/";
         this.gameRef = this.db.ref(roomPath);
         this.gameRef.set({
@@ -315,7 +290,7 @@ export class State extends Component {
             footprint: this.footprint,
             house: this.house,
             actionTile: this.actionTile,
-            playerTurn: this.player,
+            playerTurn: PlayerType.CAT,
         });
 
         this.gameStateRef = this.db.ref(roomPath + "gameState");
@@ -325,6 +300,29 @@ export class State extends Component {
         this.footprintRef = this.db.ref(roomPath + "footprint");
         this.houseRef = this.db.ref(roomPath + "house");
         this.playerTurnRef = this.db.ref(roomPath + "playerTurn");
+
+        
+        this.gameStateRef.on("value", (snapshot: any) => {
+            this.gameState = snapshot.val();
+        });
+        this.boardRef.on("value", (snapshot: any) => {
+            this.board = snapshot.val();
+        });
+        this.piecePosRef.on("value", (snapshot: any) => {
+            this.piecePos = snapshot.val();
+        });
+        this.actionTileRef.on("value", (snapshot: any) => {
+            this.actionTile = snapshot.val();
+        });
+        this.footprintRef.on("value", (snapshot: any) => {
+            this.footprint = snapshot.val();
+        });
+        this.houseRef.on("value", (snapshot: any) => {
+            this.house = snapshot.val();
+        });
+        this.playerTurnRef.on("value", (snapshot: any) => {
+            this.player = snapshot.val();
+        });
     }
     updateStats(stats: string): void {
         if (this.Offline) return;

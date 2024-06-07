@@ -70,7 +70,7 @@
   },
   {
     "__type__": "cc.animation.HierarchyPath",
-    "path": "Button/Label"
+    "path": "OnlineButton/Label"
   },
   {
     "__type__": "cc.animation.ComponentPath",
@@ -86,7 +86,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -111,7 +111,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       }
     ],
     "preExtrapolation": 1,
@@ -127,7 +129,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -152,7 +154,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       }
     ],
     "preExtrapolation": 1,
@@ -168,7 +172,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -193,7 +197,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       }
     ],
     "preExtrapolation": 1,
@@ -209,7 +215,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -234,7 +240,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       }
     ],
     "preExtrapolation": 1,
@@ -278,7 +286,7 @@
   },
   {
     "__type__": "cc.animation.HierarchyPath",
-    "path": "Button-001/Label"
+    "path": "OfflineButton/Label"
   },
   {
     "__type__": "cc.animation.ComponentPath",
@@ -294,7 +302,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -307,7 +315,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       },
       {
         "__type__": "cc.RealKeyframeValue",
@@ -319,7 +329,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       }
     ],
     "preExtrapolation": 1,
@@ -335,7 +347,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -348,7 +360,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       },
       {
         "__type__": "cc.RealKeyframeValue",
@@ -360,7 +374,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       }
     ],
     "preExtrapolation": 1,
@@ -376,7 +392,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -389,7 +405,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       },
       {
         "__type__": "cc.RealKeyframeValue",
@@ -401,7 +419,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       }
     ],
     "preExtrapolation": 1,
@@ -417,7 +437,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -430,7 +450,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       },
       {
         "__type__": "cc.RealKeyframeValue",
@@ -442,7 +464,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       }
     ],
     "preExtrapolation": 1,
@@ -486,7 +510,7 @@
   },
   {
     "__type__": "cc.animation.HierarchyPath",
-    "path": "RichText"
+    "path": "ModeLabel"
   },
   {
     "__type__": "cc.animation.ComponentPath",
@@ -502,7 +526,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -515,7 +539,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       },
       {
         "__type__": "cc.RealKeyframeValue",
@@ -545,7 +571,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -558,7 +584,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       },
       {
         "__type__": "cc.RealKeyframeValue",
@@ -588,7 +616,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -601,7 +629,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       },
       {
         "__type__": "cc.RealKeyframeValue",
@@ -631,7 +661,7 @@
     "__type__": "cc.RealCurve",
     "_times": [
       0,
-      0.8333333333333334
+      0.8333333134651184
     ],
     "_values": [
       {
@@ -644,7 +674,9 @@
         "leftTangent": 0,
         "leftTangentWeight": 1,
         "easingMethod": 0,
-        "__editorExtras__": null
+        "__editorExtras__": {
+          "tangentMode": 0
+        }
       },
       {
         "__type__": "cc.RealKeyframeValue",
