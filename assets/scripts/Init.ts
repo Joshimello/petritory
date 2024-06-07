@@ -77,6 +77,15 @@ export default class Init extends Component {
         else if (this.node.name == "switch button") {
             this.addClickEvent("Canvas/switch button", this.loadSignUpScene);
         }
+        else if (this.node.name == "LoginBtn") {
+            this.addClickEvent("Canvas/Menu/UIBtn/LoginBtn", this.loadSignInScene);
+        }
+        else if (this.node.name == "ScoreBtn") {
+            this.addClickEvent("Canvas/Menu/UIBtn/ScoreBtn", this.LeaderBoard);
+        }
+        else if (this.node.name == "CharBtn") {
+            this.addClickEvent("Canvas/Menu/UIBtn/CharBtn", this.ReturnToLobby);
+        }
     }
 
     addClickEvent(buttonPath: string, handler: () => void) {
@@ -197,7 +206,7 @@ export default class Init extends Component {
 
     ReturnToLobby() {
         this.stopAllAudio();
-        director.loadScene("Lobby");
+        director.loadScene("mainMenu");
     }
 
     ReturnToMenu() {
