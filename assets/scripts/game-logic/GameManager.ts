@@ -218,6 +218,7 @@ export class GameManager extends Component {
 
                     // switch player
                     this.game.switchPlayer();
+                    this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `Waiting for another player to move...`;
                 } else {
                     console.log("Waiting for opponent's move...");
                     await new Promise<void>((resolve) => {
@@ -430,7 +431,6 @@ export class GameManager extends Component {
         const possibleHouse = this.game.checkHouse();
         let houseChosen: number;
         if (possibleHouse.length == 0) {
-            this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `Waiting for another player to move...`;
             return;
         } 
             
