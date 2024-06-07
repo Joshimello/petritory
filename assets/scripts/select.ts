@@ -56,10 +56,9 @@ export class Select extends Component {
     }
 
     playDefaultAnimation(character: Node) {
-        // 假設 Animation 組件在角色節點上
         const animation = character.getComponent(Animation);
         if (animation) {
-            // 播放預設動畫（例如 "idle"）
+
             animation.play("Idle_A");
             console.log("play default animation");
         }

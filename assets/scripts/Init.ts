@@ -38,13 +38,13 @@ export default class Init extends Component {
             }
         }
 
-        if (this.node.name == "Sign In Button") {
+        /* if (this.node.name == "Sign In Button") {
             this.addClickEvent("Canvas/Start Menu/Sign In Button", this.loadSignInScene);
         }
         else if (this.node.name == "Sign Up Button") {
             this.addClickEvent("Canvas/Start Menu/Sign Up Button", this.loadSignUpScene);
-        }
-        else if (this.node.name == "Sign In Confirm Button") {
+        } */
+        if (this.node.name == "Sign In Confirm Button") {
             this.addClickEvent("Canvas/Sign In/Sign In Confirm Button", this.SignIn);
         }
         else if (this.node.name == "Sign Up Confirm Button") {
@@ -57,7 +57,7 @@ export default class Init extends Component {
             this.addClickEvent("Canvas/Sign Out", this.SignOut);
         }
         else if (this.node.name == "close button 1") {
-            this.addClickEvent("Canvas/Board/close button 1", this.ReturnToLobby);
+            this.addClickEvent("Canvas/Board/close button 1", this.ReturnToMenu);
         }
         else if (this.node.name == "close button 2") {
             this.addClickEvent("Canvas/Sign In/close button 2", this.ReturnToMenu);
@@ -66,10 +66,10 @@ export default class Init extends Component {
             this.addClickEvent("Canvas/Sign Up/close button 3", this.ReturnToMenu);
         }
         else if (this.node.name == "Replay button 1") {
-            this.addClickEvent("Canvas/Replay button 1", this.ReturnToLobby);
+            this.addClickEvent("Canvas/Replay button 1", this.ReturnToMenu);
         }
         else if (this.node.name == "Replay button 2") {
-            this.addClickEvent("Canvas/Replay button 2", this.ReturnToLobby);
+            this.addClickEvent("Canvas/Replay button 2", this.ReturnToMenu);
         }
         else if (this.node.name == "Play") {
             this.addClickEvent("Canvas/Play", this.loadGame);
@@ -85,6 +85,9 @@ export default class Init extends Component {
         }
         else if (this.node.name == "CharBtn") {
             this.addClickEvent("Canvas/Menu/UIBtn/CharBtn", this.ReturnToLobby);
+        }
+        else if (this.node.name == "SignoutBtn") {
+            this.addClickEvent("Canvas/Menu/UIBtn/SignOutBtn", this.SignOut);
         }
     }
 
@@ -128,10 +131,10 @@ export default class Init extends Component {
                 //firebase.database().ref().update({ currentUser: currentUserData });
                 //firebase.database().ref().update({ currentKey: currentKey });
                 this.stopAllAudio();
-                director.loadScene("Lobby-character");
+                director.loadScene("offline");
             });
         }).catch(e => alert(e)); 
-        director.loadScene("Lobby-character");
+        director.loadScene("offline");
     }
 
     SignUp() {
@@ -162,12 +165,12 @@ export default class Init extends Component {
                 //firebase.database().ref().update({ currentUser: data });
                 //firebase.database().ref().update({ currentKey: cur.key });
                 this.stopAllAudio();
-                director.loadScene("Lobby-character");
+                director.loadScene("offline");
             }).catch((err) => {
                 alert(err.message);
             });
         }).catch(e => alert(e.message)); 
-        director.loadScene("Lobby-character");
+        director.loadScene("offline");
     }
 
     /* loadOnlineGame() {
@@ -198,20 +201,22 @@ export default class Init extends Component {
     SignOut() {
         firebase.auth().signOut().then(() => {
             this.stopAllAudio();
-            director.loadScene("mainMenu");
+            //director.loadScene("mainMenu");
+            alert("Sign Out Successful!");
         }).catch((e) => { alert("error on signout") }); 
         this.stopAllAudio();
-        director.loadScene("mainMenu");
+        alert("Sign Out Successful!");
+        //director.loadScene("mainMenu");
     }
 
     ReturnToLobby() {
         this.stopAllAudio();
-        director.loadScene("mainMenu");
+        director.loadScene("Lobby-character");
     }
 
     ReturnToMenu() {
         this.stopAllAudio();
-        director.loadScene("mainMenu");
+        director.loadScene("offline");
     }
 
     stopAllAudio() {

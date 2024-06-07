@@ -41,16 +41,16 @@
         "__id__": 169
       },
       {
-        "__id__": 139
+        "__id__": 165
       },
       {
-        "__id__": 159
+        "__id__": 185
       }
     ],
     "_active": true,
     "_components": [],
     "_prefab": {
-      "__id__": 162
+      "__id__": 188
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -81,7 +81,7 @@
     },
     "autoReleaseAssets": false,
     "_globals": {
-      "__id__": 167
+      "__id__": 193
     },
     "_id": "ce4aa40b-cd25-4110-bc00-e25551ffe380"
   },
@@ -125,7 +125,7 @@
     "_prefab": null,
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": 640,
+      "x": 639.9999999999999,
       "y": 360,
       "z": 0
     },
@@ -211,7 +211,7 @@
     "_priority": 3,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 633.5678391959799,
+    "_orthoHeight": 360,
     "_near": 1,
     "_far": 2000,
     "_color": {
@@ -3743,7 +3743,9 @@
     "_disabledSprite": null,
     "_duration": 0.1,
     "_zoomScale": 1.2,
-    "_target": null,
+    "_target": {
+      "__id__": 114
+    },
     "_id": "b3moeS/cZNwokUkg+o8Rrv"
   },
   {
@@ -5251,7 +5253,7 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1280,
+      "width": 1279.9999999999998,
       "height": 720
     },
     "_anchorPoint": {
@@ -6214,7 +6216,7 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 160
+        "__id__": 186
       }
     ],
     "_prefab": null,
@@ -6245,7 +6247,7 @@
       "y": 0,
       "z": 0
     },
-    "_id": "60YM9QwPxPKKc1Jt0VzgQn"
+    "_id": "7eLH2BAKNEp6o80Hx2LaEm"
   },
   {
     "__type__": "cfd54MRG/pCopFaKJiilH4g",
@@ -6253,7 +6255,7 @@
     "_objFlags": 0,
     "__editorExtras__": {},
     "node": {
-      "__id__": 159
+      "__id__": 185
     },
     "_enabled": true,
     "__prefab": null,
@@ -6261,7 +6263,7 @@
       "__id__": 53
     },
     "characterDisplay2": {
-      "__id__": 161
+      "__id__": 187
     },
     "characterPrefabs": [
       {
@@ -6299,17 +6301,9 @@
       {
         "__uuid__": "75c45d28-c675-45a7-9565-0213351dcef3@7b3c4",
         "__expectedType__": "cc.Prefab"
-      },
-      {
-        "__uuid__": "d87bf87a-5b84-494b-9b45-63b87b6ba7d6@4baaf",
-        "__expectedType__": "cc.Prefab"
-      },
-      {
-        "__uuid__": "f78e6f48-1187-4707-9c81-dd13edb27b82@cf3ca",
-        "__expectedType__": "cc.Prefab"
       }
     ],
-    "_id": "0dG8y6oqRIJIKtb2bhfOje"
+    "_id": "daNRNunL9HqoMo3iDGeHud"
   },
   {
     "__type__": "cc.Node",
@@ -6323,10 +6317,10 @@
     "instance": null,
     "targetOverrides": [
       {
-        "__id__": 163
+        "__id__": 189
       },
       {
-        "__id__": 165
+        "__id__": 191
       }
     ],
     "nestedPrefabInstanceRoots": [
@@ -6341,7 +6335,7 @@
   {
     "__type__": "cc.TargetOverrideInfo",
     "source": {
-      "__id__": 160
+      "__id__": 186
     },
     "sourceInfo": null,
     "propertyPath": [
@@ -6351,7 +6345,7 @@
       "__id__": 20
     },
     "targetInfo": {
-      "__id__": 164
+      "__id__": 190
     }
   },
   {
@@ -6364,7 +6358,7 @@
   {
     "__type__": "cc.TargetOverrideInfo",
     "source": {
-      "__id__": 160
+      "__id__": 186
     },
     "sourceInfo": null,
     "propertyPath": [
@@ -6374,7 +6368,7 @@
       "__id__": 22
     },
     "targetInfo": {
-      "__id__": 166
+      "__id__": 192
     }
   },
   {
@@ -6387,28 +6381,28 @@
   {
     "__type__": "cc.SceneGlobals",
     "ambient": {
-      "__id__": 168
+      "__id__": 194
     },
     "shadows": {
-      "__id__": 169
+      "__id__": 195
     },
     "_skybox": {
-      "__id__": 170
+      "__id__": 196
     },
     "fog": {
-      "__id__": 171
+      "__id__": 197
     },
     "octree": {
-      "__id__": 172
+      "__id__": 198
     },
     "skin": {
-      "__id__": 173
+      "__id__": 199
     },
     "lightProbeInfo": {
-      "__id__": 174
+      "__id__": 200
     },
     "postSettings": {
-      "__id__": 175
+      "__id__": 201
     },
     "bakedWithStationaryMainLight": false,
     "bakedWithHighpLightmap": false
