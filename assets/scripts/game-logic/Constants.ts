@@ -2,7 +2,7 @@
 export interface BoxContent {
     player: PlayerType;
     footprint: PlayerType;
-    house: PlayerType;
+    house: PlayerType; // index to Point
 }
 export interface Point {
     x: number;
@@ -79,3 +79,22 @@ export enum GameState {
     HOUSEBUILD,
     NONE,
 }
+// index to Point
+export const POS_TABLE: Point[] = [
+    { x: 0, y: 0 }, // 0
+    { x: 1, y: 0 }, // 1
+    { x: 2, y: 0 }, // 2
+    { x: 3, y: 0 }, // 3
+    { x: 0, y: 1 }, // 4
+    { x: 1, y: 1 }, // 5
+    { x: 2, y: 1 }, // 6
+    { x: 3, y: 1 }, // 7
+    { x: 0, y: 2 }, // 8
+    { x: 1, y: 2 }, // 9
+    { x: 2, y: 2 }, // 10
+    { x: 3, y: 2 }, // 11
+    { x: 0, y: 3 }, // 12
+    { x: 1, y: 3 }, // 13
+    { x: 2, y: 3 }, // 14
+    { x: 3, y: 3 }, // 15
+];

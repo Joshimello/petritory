@@ -1,4 +1,18 @@
-import { _decorator, Component, EventKeyboard, Input, input, KeyCode, Prefab, Node, Animation, geometry, Button, Label } from "cc";
+import {
+    _decorator,
+    Component,
+    EventKeyboard,
+    Input,
+    input,
+    KeyCode,
+    Prefab,
+    Node,
+    Animation,
+    geometry,
+    Button,
+    Label,
+    find,
+} from "cc";
 import { State } from "./State";
 import { DIR_MAP, DIRECTION, GameMode, GameState, HOUSE_MAPPING, PlayerType, Point } from "./Constants";
 import { RandomPlayer } from "./ai/RandomPlayer";
@@ -29,9 +43,6 @@ export class GameManager extends Component {
 
     onLoad(): void {
         // listen to game state change (online)
-        if (!this.Offline) {
-            this.db = firebase.database();
-        }
     }
     async start() {
         if (this.Offline) {
@@ -39,6 +50,43 @@ export class GameManager extends Component {
             // this.runGame();
         } else {
             this.mode = GameMode.PVP;
+        }
+    }
+
+    onlineButtonClick() {
+        this.Offline = false;
+        const authNode = find("Auth");
+        authNode.active = true;
+        this.db = firebase.database();
+
+        // toggle online for other node
+
+        const phaseOne = this.canvas.getChildByName("Menu").getChildByName("Phase1");
+        this.mode = GameMode.PVP;
+        this.switchMode("online");
+    }
+
+    offlineButtonClick() {
+        this.Offline = true;
+        this.switchMode("offline");
+    }
+
+    switchMode(mode?: string) {
+        const phaseOne = this.canvas.getChildByName("Menu").getChildByName("Phase1");
+        const menu = this.canvas.getChildByName("Menu");
+        if (mode == "online") {
+            phaseOne.getComponent(Animation).play("UI fade-002");
+            phaseOne.getChildByName("OnlineButton").getComponent(Button).interactable = false;
+            phaseOne.getChildByName("OfflineButton").getComponent(Button).interactable = false;
+        } else if (mode == "offline") {
+            menu.getChildByName("Phase1").getComponent(Animation).play("UI fade");
+            setTimeout(() => {
+                menu.getChildByName("Phase1").active = false;
+            }, 750);
+            setTimeout(() => {
+                menu.getChildByName("Phase2").active = true;
+                menu.getChildByName("Phase2").getComponent(Animation).play("UI fade-in-001");
+            }, 750);
         }
     }
 
@@ -53,35 +101,42 @@ export class GameManager extends Component {
     }
 
     runGame(player?: PlayerType): void {
-
         console.log("Game started");
         this.isStarted = true;
+        if (!this.Offline) {
+            const phaseOne = this.canvas.getChildByName("Menu").getChildByName("Phase1");
+            phaseOne.active = false;
+        }
 
         if (player != PlayerType.NONE) {
             this.player = player;
             this.logDebug("Player chose ", player == PlayerType.CAT ? "CAT" : "DOG");
         }
 
-        this.canvas.getChildByName('Menu').getComponent(Animation).play('UI fade')
+        const phaseTwo = this.canvas.getChildByName("Menu").getChildByName("Phase2");
+        phaseTwo.getComponent(Animation).play("UI fade-001");
         setTimeout(() => {
-            this.canvas.getChildByName('Menu').active = false;
-            this.canvas.getChildByName('GameUI').active = true;
-        }, 750)
+            phaseTwo.active = false;
+            this.canvas.getChildByName("GameUI").active = true;
+        }, 750);
 
         this.logDebug("Game mode: ", this.mode);
         switch (this.mode) {
             case GameMode.PVE:
                 setTimeout(() => {
-                    this.canvas.getChildByName('3D Camera').getComponent(Animation).play('Camera1')
-                }, 500)
-                this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Select your side by clicking the character:`;
-                
-                // this.versusAI();
+                    this.canvas.getChildByName("3D Camera").getComponent(Animation).play("Camera1");
+                }, 500);
+                this.canvas
+                    .getChildByName("GameUI")
+                    .getChildByName("Tip")
+                    .getComponent(Label).string = `Select your side by clicking the character:`;
+
+                this.versusAI();
                 break;
             case GameMode.PVP:
                 setTimeout(() => {
-                    this.canvas.getChildByName('3D Camera').getComponent(Animation).play('Camera2')
-                }, 500)
+                    this.canvas.getChildByName("3D Camera").getComponent(Animation).play("Camera2");
+                }, 500);
 
                 this.versusPlayer();
                 break;
@@ -95,8 +150,8 @@ export class GameManager extends Component {
         console.log("Player chose ", playerChosen == PlayerType.CAT ? "CAT" : "DOG");
 
         setTimeout(() => {
-            this.canvas.getChildByName('3D Camera').getComponent(Animation).play('Camera3')
-        }, 500)
+            this.canvas.getChildByName("3D Camera").getComponent(Animation).play("Camera3");
+        }, 500);
 
         const ai = new RandomPlayer();
         ai.player = 1 - playerChosen;
@@ -148,8 +203,9 @@ export class GameManager extends Component {
             }
         } else {
             // online mode
+            this.game.databaseInit();
             while (this.game.gameState != GameState.WIN && this.isStarted) {
-                console.log("this.player: ", this.player, "game.player: ", this.game.player)
+                console.log("this.player: ", this.player, "game.player: ", this.game.player);
                 if (this.player == this.game.player) {
                     console.log("Your turn");
                     this.propertyLeft(this.game.player);
@@ -181,7 +237,6 @@ export class GameManager extends Component {
             }
         }
     }
-    async turn() {}
     // request input
     async requestKeyDown(): Promise<KeyCode> {
         return new Promise<KeyCode>((resolve) => {
@@ -291,7 +346,6 @@ export class GameManager extends Component {
                 // setting by state.checkHouse()
                 console.log("Invalid house choice");
             } else {
-                
                 return houseChosen;
             }
         }
@@ -305,8 +359,9 @@ export class GameManager extends Component {
     // game progress
     async moveAction(player: string, ai?: RandomPlayer): Promise<void> {
         if (player == "AI") {
-
-            this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Player ${this.game.player == 0 ? 'Cat' : 'Dog'}'s turn`;
+            this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `Player ${
+                this.game.player == 0 ? "Cat" : "Dog"
+            }'s turn`;
             // AI move
             let step = ai.getStep(this.game.actionTile[ai.player]);
             this.game.tileUpdate(ai.player, step);
@@ -315,19 +370,25 @@ export class GameManager extends Component {
                 this.logDebug("AI chose step: ", step + 1);
                 await new Promise((resolve) => setTimeout(resolve, 1000));
                 this.game.makeMove(ai.getMove(this.game));
+
+                if (this.gameEnd("AI", ai.player)) break;
             }
         } else {
-            
-            this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Player ${this.game.player == 0 ? 'Cat' : 'Dog'}'s turn, choose a step count:`;
+            this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `Player ${
+                this.game.player == 0 ? "Cat" : "Dog"
+            }'s turn, choose a step count:`;
             await new Promise((resolve) => setTimeout(resolve, 1000));
 
-            this.canvas.getChildByName('GameUI').getComponentsInChildren(Button).forEach((element, idx) => {
-                if (this.game.actionTile[this.game.player].includes(idx+1)) {
-                    element.interactable = true;
-                } else {
-                    element.interactable = false;
-                }
-            });
+            this.canvas
+                .getChildByName("GameUI")
+                .getComponentsInChildren(Button)
+                .forEach((element, idx) => {
+                    if (this.game.actionTile[this.game.player].includes(idx + 1)) {
+                        element.interactable = true;
+                    } else {
+                        element.interactable = false;
+                    }
+                });
 
             while (this.clickedButton == -1) {
                 await new Promise((resolve) => setTimeout(resolve, 100));
@@ -337,15 +398,20 @@ export class GameManager extends Component {
 
             this.clickedButton = -1;
 
-            this.canvas.getChildByName('GameUI').getComponentsInChildren(Button).forEach((element, idx) => {
-                element.interactable = false;
-            });
+            this.canvas
+                .getChildByName("GameUI")
+                .getComponentsInChildren(Button)
+                .forEach((element, idx) => {
+                    element.interactable = false;
+                });
 
             // let step = await this.requestStep(this.game.actionTile[this.game.player]);
             this.game.tileUpdate(this.game.player, step);
 
             while (step--) {
-                this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Player ${this.game.player == 0 ? 'Cat' : 'Dog'}'s turn, ${step + 1} step left, choose a direction using arrow keys:`;
+                this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `Player ${
+                    this.game.player == 0 ? "Cat" : "Dog"
+                }'s turn, ${step + 1} step left, choose a direction using arrow keys:`;
 
                 this.game.printState();
                 console.log(`You have ${step + 1} step left, please choose a direction using arrow keys:`);
@@ -354,16 +420,23 @@ export class GameManager extends Component {
                 const move = await this.requestMove(this.game.legalMoves);
                 this.logDebug("Player chose move: ", DIR_MAP[move]);
                 this.game.makeMove(move);
+
+                if (this.gameEnd("AI", this.game.player)) break;
             }
         }
     }
     async houseAction(player: string, ai?: RandomPlayer): Promise<void> {
-
-        this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `Player ${this.game.player == 0 ? 'Cat' : 'Dog'}'s turn, choose a house to build:`;
-
+        
         const possibleHouse = this.game.checkHouse();
         let houseChosen: number;
-        if (possibleHouse.length == 0) return;
+        if (possibleHouse.length == 0) {
+            this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `Waiting for another player to move...`;
+            return;
+        } 
+            
+        this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `Player ${
+            this.game.player == 0 ? "Cat" : "Dog"
+        }'s turn, choose a house to build:`;
         if (player == "AI") {
             this.logDebug("AI's turn to build a house");
             houseChosen = ai.getHouseChoice(possibleHouse);
@@ -379,7 +452,7 @@ export class GameManager extends Component {
             let winner: string = playerType == PlayerType.CAT ? "Cat" : "Dog";
             console.log(`${winner} wins!`);
 
-            this.canvas.getChildByName('GameUI').getChildByName('Tip').getComponent(Label).string = `${winner} wins!`;
+            this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `${winner} wins!`;
 
             return true;
         }
