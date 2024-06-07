@@ -87,16 +87,16 @@ export class Select extends Component {
     }
 
     onPlayButtonClicked() {
-        const selectedCharacterPrefab1 = this.characterPrefabs[this.currentCharacterIndex1];
-        const selectedCharacterPrefab2 = this.characterPrefabs[this.currentCharacterIndex2];
-        
-        director.loadScene('offline-character', () => {
-            const offlineScene = director.getScene();
-            const playerNode1 = offlineScene.getChildByName('Player1');
-            const playerNode2 = offlineScene.getChildByName('Player2');
+        const selectedCharacterIndex1 = this.currentCharacterIndex1;
+        const selectedCharacterIndex2 = this.currentCharacterIndex2;
 
-            playerNode1.getComponent('Player').setCharacter(selectedCharacterPrefab1);
-            playerNode2.getComponent('Player').setCharacter(selectedCharacterPrefab2);
-        });
+        // 保存選擇的角色索引到全局變量
+        globalThis.selectedCharacterIndex1 = selectedCharacterIndex1;
+        globalThis.selectedCharacterIndex2 = selectedCharacterIndex2;
+
+        director.loadScene('offline-001');
+        console.log("play button clicked");
     }
 }
+
+
