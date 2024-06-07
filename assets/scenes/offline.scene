@@ -211,7 +211,7 @@
     "_priority": 3,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 831.356783919598,
+    "_orthoHeight": 360,
     "_near": 1,
     "_far": 2000,
     "_color": {
@@ -690,6 +690,9 @@
     "canvas": {
       "__id__": 2
     },
+    "PlayAudio": {
+      "__id__": 29
+    },
     "_id": "adjZ8VCBZAb5ikwV4ihoVP"
   },
   {
@@ -1056,8 +1059,8 @@
       "__expectedType__": "cc.AudioClip"
     },
     "_loop": true,
-    "_playOnAwake": false,
-    "_volume": 1,
+    "_playOnAwake": true,
+    "_volume": 0.8,
     "_id": "27hWlfgC9F2ZIXf7/nnu5x"
   },
   {
@@ -1076,7 +1079,7 @@
     },
     "_loop": true,
     "_playOnAwake": false,
-    "_volume": 1,
+    "_volume": 0.7,
     "_id": "b5NVe8tjxH8ZSHOQCeaDoz"
   },
   {

@@ -172,7 +172,7 @@ export class State extends Component {
         this.updateStats("footprint");
 
         this.printState();
-        this.PlayAudio.playHouseSound();
+        this.PlayAudio.playFootstepSound();
     }
     tileUpdate(player: PlayerType, tile: number): void {
         this.actionTile[player].splice(this.actionTile[player].indexOf(tile), 1);
