@@ -1,4 +1,5 @@
 import { _decorator, Component, Label, AudioClip, find, Button, director, AudioSource, NodeEventType } from 'cc';
+import { GameManager } from './game-logic/GameManager';
 const { ccclass, property } = _decorator;
 declare const firebase: any;
 
@@ -88,6 +89,15 @@ export default class Init extends Component {
         }
         else if (this.node.name == "SignoutBtn") {
             this.addClickEvent("Canvas/Menu/UIBtn/SignOutBtn", this.SignOut);
+        } 
+        else if (this.node.name == "HelpBtn") {
+            this.addClickEvent("Canvas/GameUI/HelpBtn", this.showTutorial);
+        } 
+        else if (this.node.name == "return") {
+            this.addClickEvent("Canvas/GameUI/tutorial/return", this.hideTutorial);
+        }
+        else if (this.node.name == "QuitBtn") {
+            this.addClickEvent("Canvas/GameUI/QuitBtn", this.quitGame);
         }
     }
 
@@ -224,5 +234,20 @@ export default class Init extends Component {
         if (audioSource) {
             audioSource.stop();
         }
+    }
+
+    showTutorial() {
+        const tutorial = find("Canvas/GameUI/tutorial");
+        tutorial.active = true;
+    }
+    hideTutorial() {
+        const tutorial = find("Canvas/GameUI/tutorial");
+        tutorial.active = false;
+    }
+    quitGame() {
+        const gameMgr = find("GameManager");
+        gameMgr.getComponent(GameManager).terminate();
+        //TODO: make user out of players in room
+        director.loadScene("offline");
     }
 }
