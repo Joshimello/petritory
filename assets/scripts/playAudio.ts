@@ -3,7 +3,7 @@ const { ccclass, property } = _decorator;
 
 @ccclass("playAudio")
 export class playAudio extends Component { 
-    
+
     @property(AudioSource)
     public menu_bgm: AudioSource = null!
 
