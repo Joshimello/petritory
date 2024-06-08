@@ -132,11 +132,12 @@ export class GameManager extends Component {
 
         const phaseTwo = this.canvas.getChildByName("Menu").getChildByName("Phase2");
         phaseTwo.getComponent(Animation).play("UI fade-001");
+        this.canvas.getChildByName("Menu").getChildByName("UIBtn").getComponent(Animation).play("UI fade-003");
         setTimeout(() => {
-            phaseTwo.active = false;
+            this.canvas.getChildByName("Menu").active = false;
             this.canvas.getChildByName("GameUI").active = true;
-        }, 750);
-
+            }, 750);
+            
         this.logDebug("Game mode: ", this.mode);
         switch (this.mode) {
             case GameMode.PVE:
@@ -253,13 +254,14 @@ export class GameManager extends Component {
                                 resolve();
                             } else if (gameStats.gameState == GameState.WIN) {
                                 this.gameEnd("Player", this.game.player);
-                                
+                                director.loadScene("Lose");
                                 resolve();
-                            }
+                            } 
                         });
                     });
                 }
             }
+            director.loadScene("Win");
         }
     }
     // request input
@@ -639,6 +641,13 @@ export class GameManager extends Component {
     }
     // misc
     propertyLeft(player: PlayerType): void {
+        if (player == PlayerType.NONE) return;
+        if (player == PlayerType.CAT) {
+            this.canvas.getChildByName('GameUI').getChildByName('CatTip').getComponent(Label).string = `CAT \nFootprints left: ${this.game.footprint[player]} \nHouses left: ${this.game.house[player]}`;
+        }
+        else {
+            this.canvas.getChildByName('GameUI').getChildByName('DogTip').getComponent(Label).string = `DOG \nFootprints left: ${this.game.footprint[player]} \nHouses left: ${this.game.house[player]}`;
+        }
         console.log(
             `Player ${player} has ${this.game.footprint[player]} footprints and ${this.game.house[player]} houses left!`
         );

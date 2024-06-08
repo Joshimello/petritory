@@ -1,4 +1,5 @@
 import { _decorator, Component, Label, AudioClip, find, Button, director, AudioSource, NodeEventType } from 'cc';
+import { GameManager } from './game-logic/GameManager';
 const { ccclass, property } = _decorator;
 declare const firebase: any;
 
@@ -38,23 +39,17 @@ export default class Init extends Component {
             }
         }
 
-        if (this.node.name == "Sign In Button") {
+        /* if (this.node.name == "Sign In Button") {
             this.addClickEvent("Canvas/Start Menu/Sign In Button", this.loadSignInScene);
         }
         else if (this.node.name == "Sign Up Button") {
             this.addClickEvent("Canvas/Start Menu/Sign Up Button", this.loadSignUpScene);
-        }
-        else if (this.node.name == "Sign In Confirm Button") {
+        } */
+        if (this.node.name == "Sign In Confirm Button") {
             this.addClickEvent("Canvas/Sign In/Sign In Confirm Button", this.SignIn);
         }
         else if (this.node.name == "Sign Up Confirm Button") {
             this.addClickEvent("Canvas/Sign Up/Sign Up Confirm Button", this.SignUp);
-        }
-        else if (this.node.name == "Online") {
-            this.addClickEvent("Canvas/Online", this.loadOnlineGame);
-        }
-        else if (this.node.name == "AI") {
-            this.addClickEvent("Canvas/AI", this.loadAIGame);
         }
         else if (this.node.name == "Leader Board") {
             this.addClickEvent("Canvas/Leader Board", this.LeaderBoard);
@@ -63,7 +58,7 @@ export default class Init extends Component {
             this.addClickEvent("Canvas/Sign Out", this.SignOut);
         }
         else if (this.node.name == "close button 1") {
-            this.addClickEvent("Canvas/Board/close button 1", this.ReturnToLobby);
+            this.addClickEvent("Canvas/Board/close button 1", this.ReturnToMenu);
         }
         else if (this.node.name == "close button 2") {
             this.addClickEvent("Canvas/Sign In/close button 2", this.ReturnToMenu);
@@ -71,8 +66,38 @@ export default class Init extends Component {
         else if (this.node.name == "close button 3") {
             this.addClickEvent("Canvas/Sign Up/close button 3", this.ReturnToMenu);
         }
-        else if (this.node.name == "Replay button") {
-            this.addClickEvent("Canvas/Replay button", this.ReturnToLobby);
+        else if (this.node.name == "Replay button 1") {
+            this.addClickEvent("Canvas/Replay button 1", this.ReturnToMenu);
+        }
+        else if (this.node.name == "Replay button 2") {
+            this.addClickEvent("Canvas/Replay button 2", this.ReturnToMenu);
+        }
+        else if (this.node.name == "Play") {
+            this.addClickEvent("Canvas/Play", this.loadGame);
+        }
+        else if (this.node.name == "switch button") {
+            this.addClickEvent("Canvas/switch button", this.loadSignUpScene);
+        }
+        else if (this.node.name == "LoginBtn") {
+            this.addClickEvent("Canvas/Menu/UIBtn/LoginBtn", this.loadSignInScene);
+        }
+        else if (this.node.name == "ScoreBtn") {
+            this.addClickEvent("Canvas/Menu/UIBtn/ScoreBtn", this.LeaderBoard);
+        }
+        else if (this.node.name == "CharBtn") {
+            this.addClickEvent("Canvas/Menu/UIBtn/CharBtn", this.ReturnToLobby);
+        }
+        else if (this.node.name == "SignoutBtn") {
+            this.addClickEvent("Canvas/Menu/UIBtn/SignOutBtn", this.SignOut);
+        } 
+        else if (this.node.name == "HelpBtn") {
+            this.addClickEvent("Canvas/GameUI/HelpBtn", this.showTutorial);
+        } 
+        else if (this.node.name == "return") {
+            this.addClickEvent("Canvas/GameUI/tutorial/return", this.hideTutorial);
+        }
+        else if (this.node.name == "QuitBtn") {
+            this.addClickEvent("Canvas/GameUI/QuitBtn", this.quitGame);
         }
     }
 
@@ -97,7 +122,7 @@ export default class Init extends Component {
     }
 
     SignIn() {
-        /* console.log(this.EmailInput.string, this.PasswordInput.string);
+        console.log(this.EmailInput.string, this.PasswordInput.string);
         let email = this.EmailInput.string;
         let password = this.PasswordInput.string;
 
@@ -113,17 +138,17 @@ export default class Init extends Component {
                     }
                 });
             }).then(() => {
-                firebase.database().ref().update({ currentUser: currentUserData });
-                firebase.database().ref().update({ currentKey: currentKey });
+                //firebase.database().ref().update({ currentUser: currentUserData });
+                //firebase.database().ref().update({ currentKey: currentKey });
                 this.stopAllAudio();
-                director.loadScene("Lobby");
+                director.loadScene("offline");
             });
-        }).catch(e => alert(e)); */
-        director.loadScene("Lobby");
+        }).catch(e => alert(e)); 
+        director.loadScene("offline");
     }
 
     SignUp() {
-        /* console.log(this.EmailInput.string, this.PasswordInput.string, this.UserInput.string);
+        console.log(this.EmailInput.string, this.PasswordInput.string, this.UserInput.string);
         let email = this.EmailInput.string;
         let password = this.PasswordInput.string;
         let username = this.UserInput.string;
@@ -133,7 +158,8 @@ export default class Init extends Component {
             var data = {
                 Email: email,
                 Username: username,
-                life: 5,
+                scores: 0,
+                /*life: 5,
                 time: 300,
                 scores: 0,
                 clear1: 0,
@@ -142,29 +168,29 @@ export default class Init extends Component {
                 level2_score: 0,
                 highest_level2_score: 0,
                 highestScore: 0,
-                status: 0
+                status: 0*/
             };
 
             firebase.database().ref("userData").push(data).then((cur) => {
-                firebase.database().ref().update({ currentUser: data });
-                firebase.database().ref().update({ currentKey: cur.key });
+                //firebase.database().ref().update({ currentUser: data });
+                //firebase.database().ref().update({ currentKey: cur.key });
                 this.stopAllAudio();
-                director.loadScene("Level Select");
+                director.loadScene("offline");
             }).catch((err) => {
                 alert(err.message);
             });
-        }).catch(e => alert(e.message)); */
-        director.loadScene("Lobby");
+        }).catch(e => alert(e.message)); 
+        director.loadScene("offline");
     }
 
-    loadOnlineGame() {
+    /* loadOnlineGame() {
         this.stopAllAudio();
        /*  firebase.database().ref("userData/" + this.userKey).update({ status: 1 });
         firebase.database().ref("currentUser").update({ status: 1 }); */
-        director.loadScene("Start");
-    } 
+        /*director.loadScene("Start");
+    }  */
 
-    loadAIGame() {
+    loadGame() {
         /* if (this.userData.clear1 == 1) {
             this.stopAllAudio();
             firebase.database().ref("userData/" + this.userKey).update({ status: 2 });
@@ -174,7 +200,7 @@ export default class Init extends Component {
             alert("Please first clear level 1");
         } */
         this.stopAllAudio();
-        director.loadScene("online-test");
+        director.loadScene("offline");
     } 
 
     LeaderBoard() {
@@ -183,22 +209,24 @@ export default class Init extends Component {
     }
 
     SignOut() {
-        /* firebase.auth().signOut().then(() => {
+        firebase.auth().signOut().then(() => {
             this.stopAllAudio();
-            director.loadScene("Menu");
-        }).catch((e) => { alert("error on signout") }); */
+            //director.loadScene("mainMenu");
+            alert("Sign Out Successful!");
+        }).catch((e) => { alert("error on signout") }); 
         this.stopAllAudio();
-        director.loadScene("Menu");
+        alert("Sign Out Successful!");
+        //director.loadScene("mainMenu");
     }
 
     ReturnToLobby() {
         this.stopAllAudio();
-        director.loadScene("Lobby");
+        director.loadScene("Lobby-character");
     }
 
     ReturnToMenu() {
         this.stopAllAudio();
-        director.loadScene("Menu");
+        director.loadScene("offline");
     }
 
     stopAllAudio() {
@@ -206,5 +234,20 @@ export default class Init extends Component {
         if (audioSource) {
             audioSource.stop();
         }
+    }
+
+    showTutorial() {
+        const tutorial = find("Canvas/GameUI/tutorial");
+        tutorial.active = true;
+    }
+    hideTutorial() {
+        const tutorial = find("Canvas/GameUI/tutorial");
+        tutorial.active = false;
+    }
+    quitGame() {
+        const gameMgr = find("GameManager");
+        gameMgr.getComponent(GameManager).terminate();
+        //TODO: make user out of players in room
+        director.loadScene("offline");
     }
 }
