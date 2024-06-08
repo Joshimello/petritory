@@ -2,7 +2,6 @@ import { _decorator, Camera, Component, DirectionalLight, DirectionalLightCompon
 const { ccclass, property } = _decorator;
 import { GameManager } from './game-logic/GameManager';
 import { PlayerType } from './game-logic/Constants';
-import { OrbitControls } from './orbitcontrol';
 
 @ccclass('ray')
 export class ray extends Component {
