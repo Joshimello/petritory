@@ -81,13 +81,10 @@ export class playAudio extends Component {
         this.game_start.stop();
     }
 
-<<<<<<< HEAD
     // start() {
     //     this.stopAllAudio();
     // }
 
-=======
->>>>>>> d4648649712614a6e88d086255d3bd1228b51fb4
     // onKeyDown(event: EventKeyboard) {
     //     this.stopAllAudio();
     //     this.menu_bgm.stop();
