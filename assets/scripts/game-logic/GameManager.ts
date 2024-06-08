@@ -639,6 +639,13 @@ export class GameManager extends Component {
     }
     // misc
     propertyLeft(player: PlayerType): void {
+        if (player == PlayerType.NONE) return;
+        if (player == PlayerType.CAT) {
+            this.canvas.getChildByName('GameUI').getChildByName('CatTip').getComponent(Label).string = `CAT \nFootprints left: ${this.game.footprint[player]} \nHouses left: ${this.game.house[player]}`;
+        }
+        else {
+            this.canvas.getChildByName('GameUI').getChildByName('DogTip').getComponent(Label).string = `DOG \nFootprints left: ${this.game.footprint[player]} \nHouses left: ${this.game.house[player]}`;
+        }
         console.log(
             `Player ${player} has ${this.game.footprint[player]} footprints and ${this.game.house[player]} houses left!`
         );
