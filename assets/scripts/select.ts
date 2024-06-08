@@ -56,10 +56,9 @@ export class Select extends Component {
     }
 
     playDefaultAnimation(character: Node) {
-        // 假設 Animation 組件在角色節點上
         const animation = character.getComponent(Animation);
         if (animation) {
-            // 播放預設動畫（例如 "idle"）
+
             animation.play("Idle_A");
             console.log("play default animation");
         }
@@ -94,7 +93,7 @@ export class Select extends Component {
         globalThis.selectedCharacterIndex1 = selectedCharacterIndex1;
         globalThis.selectedCharacterIndex2 = selectedCharacterIndex2;
 
-        director.loadScene('offline-001');
+        director.loadScene('offline');
         console.log("play button clicked");
     }
 }

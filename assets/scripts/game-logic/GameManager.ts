@@ -132,11 +132,12 @@ export class GameManager extends Component {
 
         const phaseTwo = this.canvas.getChildByName("Menu").getChildByName("Phase2");
         phaseTwo.getComponent(Animation).play("UI fade-001");
+        this.canvas.getChildByName("Menu").getChildByName("UIBtn").getComponent(Animation).play("UI fade-003");
         setTimeout(() => {
-            phaseTwo.active = false;
+            this.canvas.getChildByName("Menu").active = false;
             this.canvas.getChildByName("GameUI").active = true;
-        }, 750);
-
+            }, 750);
+            
         this.logDebug("Game mode: ", this.mode);
         switch (this.mode) {
             case GameMode.PVE:
@@ -253,13 +254,14 @@ export class GameManager extends Component {
                                 resolve();
                             } else if (gameStats.gameState == GameState.WIN) {
                                 this.gameEnd("Player", this.game.player);
-                                
+                                director.loadScene("Lose");
                                 resolve();
-                            }
+                            } 
                         });
                     });
                 }
             }
+            director.loadScene("Win");
         }
     }
     // request input

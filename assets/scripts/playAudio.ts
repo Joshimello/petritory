@@ -1,8 +1,13 @@
 import { _decorator, Component, Node, AudioSource, assert,input,KeyCode, Input, SystemEvent, EventKeyboard } from 'cc';
 const { ccclass, property } = _decorator;
 
+<<<<<<< HEAD
 @ccclass("playAudio")
 export class playAudio extends Component { 
+=======
+@ccclass("AudioController")
+export class AudioController extends Component { 
+>>>>>>> d4648649712614a6e88d086255d3bd1228b51fb4
 
     @property(AudioSource)
     public menu_bgm: AudioSource = null!
@@ -81,10 +86,13 @@ export class playAudio extends Component {
         this.game_start.stop();
     }
 
+<<<<<<< HEAD
     // start() {
     //     this.stopAllAudio();
     // }
 
+=======
+>>>>>>> d4648649712614a6e88d086255d3bd1228b51fb4
     // onKeyDown(event: EventKeyboard) {
     //     this.stopAllAudio();
     //     this.menu_bgm.stop();
