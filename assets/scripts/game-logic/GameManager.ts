@@ -19,6 +19,7 @@ import {
 import { State } from "./State";
 import { DIR_MAP, DIRECTION, GameMode, GameState, HOUSE_MAPPING, PlayerType, Point } from "./Constants";
 import { RandomPlayer } from "./ai/RandomPlayer";
+import {playAudio} from "../playAudio";
 const { ccclass, property } = _decorator;
 
 @ccclass("GameManager")
@@ -35,6 +36,8 @@ export class GameManager extends Component {
     playerB: Node = null!;
     @property(Node)
     canvas: Node = null!;
+    @property(playAudio)
+    PlayAudio: playAudio = null!;
 
     private player: PlayerType = PlayerType.NONE;
     private mode: GameMode = GameMode.NONE;
@@ -57,6 +60,7 @@ export class GameManager extends Component {
     }
 
     onlineButtonClick() {
+        this.PlayAudio.playClickSound();
         this.Offline = false;
         const authNode = find("Auth");
         authNode.active = true;
@@ -70,6 +74,7 @@ export class GameManager extends Component {
     }
 
     offlineButtonClick() {
+        this.PlayAudio.playClickSound();
         this.Offline = true;
         this.switchMode("offline");
     }
@@ -94,17 +99,26 @@ export class GameManager extends Component {
     }
 
     PVPButtonClick() {
+        this.PlayAudio.playClickSound();
         this.mode = GameMode.PVP;
         this.runGame();
     }
 
     PVEButtonClick() {
+        this.PlayAudio.playClickSound();
         this.mode = GameMode.PVE;
         this.runGame();
     }
 
     runGame(player?: PlayerType): void {
         console.log("Game started");
+        this.PlayAudio.stopAllAudio();
+        this.PlayAudio.playGameStart();
+        //play bgm after 1 sec
+        setTimeout(() => {
+            this.PlayAudio.playGameBGM();
+        }, 1000);
+        
         this.isStarted = true;
         if (!this.Offline) {
             const phaseOne = this.canvas.getChildByName("Menu").getChildByName("Phase1");
@@ -166,6 +180,9 @@ export class GameManager extends Component {
         }
 
         while (this.game.gameState != GameState.WIN) {
+            setTimeout(() => {
+                this.PlayAudio.playHouseSound();
+            }, 500);
             console.log("Player", this.game.player, "'s turn");
             this.propertyLeft(playerChosen);
             // piece move
@@ -192,6 +209,9 @@ export class GameManager extends Component {
     async versusPlayer() {
         if (this.Offline) {
             while (this.game.gameState != GameState.WIN) {
+                setTimeout(() => {
+                    this.PlayAudio.playHouseSound();
+                }, 500);
                 console.log("Player ", this.game.player, "'s turn");
                 this.propertyLeft(this.game.player);
                 // piece move
@@ -279,6 +299,9 @@ export class GameManager extends Component {
         while (this.selectedSide == PlayerType.NONE) {
             await new Promise((resolve) => setTimeout(resolve, 100));
         }
+
+        this.PlayAudio.playGameStart();
+
         const selectedSide = this.selectedSide;
 
         this.playerA.getComponent(BoxCollider).enabled = false;
@@ -543,7 +566,7 @@ export class GameManager extends Component {
             while (this.clickedButton == -1) {
                 await new Promise((resolve) => setTimeout(resolve, 100));
             }
-
+            this.PlayAudio.playClickSound();
             let step = this.clickedButton;
 
             this.clickedButton = -1;
@@ -597,9 +620,12 @@ export class GameManager extends Component {
         this.game.buildHouse(possibleHouse, houseChosen);
     }
     gameEnd(player: string, playerType: PlayerType): boolean {
+        
         if (this.game.checkGameEnd() == GameState.WIN) {
             let winner: string = playerType == PlayerType.CAT ? "Cat" : "Dog";
             console.log(`${winner} wins!`);
+            this.PlayAudio.stopAllAudio();
+            this.PlayAudio.playGameOver();
 
             this.canvas.getChildByName("GameUI").getChildByName("Tip").getComponent(Label).string = `${winner} wins!`;
             

@@ -1,4 +1,5 @@
 import { _decorator, Component, find, game, Prefab } from "cc";
+import {playAudio} from "../playAudio";
 import {
     PlayerType,
     GameState,
@@ -27,6 +28,10 @@ export class State extends Component {
     @property()
     Offline: boolean = false;
 
+    @property(playAudio)
+    PlayAudio: playAudio = null!;
+
+
     // game state
     public gameState: GameState = GameState.UNKNOWN;
     public board: BoxContent[][] = BOARD_INIT;
@@ -53,8 +58,6 @@ export class State extends Component {
     private houseRef: any;
     private playerTurnRef: any;
 
-    onLoad(): void {
-    }
 
     getLegalMoves(): void {
         this.gameState = GameState.NONE;
@@ -110,6 +113,8 @@ export class State extends Component {
         let oppPos: Point = this.piecePos[1 - this.player];
 
         this.board[curPos.x][curPos.y].player = PlayerType.NONE;
+        console.log("playMusic");
+        this.PlayAudio.playMoveSound();
         switch (move) {
             case DIRECTION.UP:
                 curPos.y -= 1;
@@ -118,6 +123,7 @@ export class State extends Component {
             case DIRECTION.DOWN:
                 curPos.y += 1;
                 if (curPos.y == oppPos.y) curPos.y += 1;
+
                 break;
             case DIRECTION.LEFT:
                 curPos.x -= 1;
@@ -166,6 +172,7 @@ export class State extends Component {
         this.updateStats("footprint");
 
         this.printState();
+        this.PlayAudio.playFootstepSound();
     }
     tileUpdate(player: PlayerType, tile: number): void {
         this.actionTile[player].splice(this.actionTile[player].indexOf(tile), 1);
