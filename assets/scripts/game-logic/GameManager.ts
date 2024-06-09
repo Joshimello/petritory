@@ -20,6 +20,7 @@ import { State } from "./State";
 import { DIR_MAP, DIRECTION, GameMode, GameState, HOUSE_MAPPING, PlayerType, Point } from "./Constants";
 import { RandomPlayer } from "./ai/RandomPlayer";
 import {playAudio} from "../playAudio";
+import { ActorController } from "../ActorController";
 const { ccclass, property } = _decorator;
 
 @ccclass("GameManager")

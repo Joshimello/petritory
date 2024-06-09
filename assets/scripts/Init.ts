@@ -1,5 +1,6 @@
 import { _decorator, Component, Label, AudioClip, find, Button, director, AudioSource, NodeEventType } from 'cc';
 import { GameManager } from './game-logic/GameManager';
+import { BOARD_INIT, FOOTPRINT_NUM, GameState, HOUSE_NUM, PIECE_POS, PlayerType, TILE_INIT } from './game-logic/Constants';
 const { ccclass, property } = _decorator;
 declare const firebase: any;
 
@@ -13,7 +14,7 @@ export default class Init extends Component {
     PasswordInput: Label = null;
 
     @property(Label)
-    UserInput: Label = null;
+    UserInput: Label = null;z
 
     @property(AudioClip)
     BGM: AudioClip = null;
@@ -248,6 +249,9 @@ export default class Init extends Component {
         const gameMgr = find("GameManager");
         gameMgr.getComponent(GameManager).terminate();
         //TODO: make user out of players in room
-        director.loadScene("offline");
+        director.loadScene("Init");
+        setTimeout(() => {
+            director.loadScene("offline");
+        }, 1000);
     }
 }

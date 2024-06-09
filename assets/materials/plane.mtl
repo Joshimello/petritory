@@ -10,7 +10,9 @@
   },
   "_techIdx": 0,
   "_defines": [
-    {},
+    {
+      "USE_ALBEDO_MAP": true
+    },
     {},
     {},
     {},
@@ -82,10 +84,14 @@
         "b": 221,
         "a": 255
       },
-      "roughness": 0.119,
+      "roughness": 0.866,
       "specularIntensity": 0.59,
       "F0": 0.561,
-      "F90": 0.148
+      "F90": 0.148,
+      "mainTexture": {
+        "__uuid__": "2a4ae5e8-abf1-4afc-8920-014fd4f062fb@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      }
     },
     {},
     {},

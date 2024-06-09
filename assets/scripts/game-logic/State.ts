@@ -288,7 +288,7 @@ export class State extends Component {
 
         this.db = firebase.database();
         const room = auth.getRoomRef();
-        const roomPath = "rooms/" + room + "/game/";
+        const roomPath = "rooms/test/game/";
         this.gameRef = this.db.ref(roomPath);
         this.gameRef.set({
             gameState: this.gameState,
